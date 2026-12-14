@@ -1,0 +1,966 @@
+d_code,fuel_category,rin_year,production_month,feedstock,rins,d_code_txt,key
+3,Cellulosic Ethanol (EV 1.0),2012,12,All Other Feedstock,10068,D3,2012-3
+3,Cellulosic Ethanol (EV 1.0),2012,12,Cellulosic Biomass - Agricultural Residues,10001,D3,2012-3
+3,Cellulosic Ethanol (EV 1.0),2014,12,All Other Feedstock,27943,D3,2014-3
+3,Cellulosic Ethanol (EV 1.0),2014,12,All Other Feedstock,8439,D3,2014-3
+3,Cellulosic Ethanol (EV 1.0),2014,12,Cellulosic Biomass - Agricultural Residues,692127,D3,2014-3
+3,Cellulosic Ethanol (EV 1.0),2015,12,All Other Feedstock,86107,D3,2015-3
+3,Cellulosic Ethanol (EV 1.0),2015,12,All Other Feedstock,27137,D3,2015-3
+3,Cellulosic Ethanol (EV 1.0),2015,12,Cellulosic Biomass - Agricultural Residues,2067852,D3,2015-3
+3,Cellulosic Ethanol (EV 1.0),2016,12,All Other Feedstock,49049,D3,2016-3
+3,Cellulosic Ethanol (EV 1.0),2016,12,All Other Feedstock,803335,D3,2016-3
+3,Cellulosic Ethanol (EV 1.0),2016,12,Cellulosic Biomass - Agricultural Residues,2952862,D3,2016-3
+3,Cellulosic Ethanol (EV 1.0),2017,12,All Other Feedstock,2612695,D3,2017-3
+3,Cellulosic Ethanol (EV 1.0),2017,12,Cellulosic Biomass - Agricultural Residues,7434339,D3,2017-3
+3,Cellulosic Ethanol (EV 1.0),2018,12,All Other Feedstock,3206929,D3,2018-3
+3,Cellulosic Ethanol (EV 1.0),2018,12,Cellulosic Biomass - Agricultural Residues,4951239,D3,2018-3
+3,Cellulosic Ethanol (EV 1.0),2019,12,All Other Feedstock,1855532,D3,2019-3
+3,Cellulosic Ethanol (EV 1.0),2019,12,Cellulosic Biomass - Agricultural Residues,7960309,D3,2019-3
+3,Cellulosic Ethanol (EV 1.0),2020,12,All Other Feedstock,58256,D3,2020-3
+3,Cellulosic Ethanol (EV 1.0),2020,12,Cellulosic Biomass - Agricultural Residues,1992916,D3,2020-3
+3,Cellulosic Ethanol (EV 1.0),2021,12,All Other Feedstock,11788,D3,2021-3
+3,Cellulosic Ethanol (EV 1.0),2021,12,Cellulosic Biomass - Agricultural Residues,573311,D3,2021-3
+3,Cellulosic Ethanol (EV 1.0),2022,12,Cellulosic Biomass - Agricultural Residues,1396503,D3,2022-3
+3,Cellulosic Ethanol (EV 1.0),2023,12,Cellulosic Biomass - Agricultural Residues,1294545,D3,2023-3
+3,Cellulosic Ethanol (EV 1.0),2024,12,Cellulosic Biomass - Agricultural Residues,43714475,D3,2024-3
+3,Cellulosic Ethanol (EV 1.0),2025,12,Cellulosic Biomass - Agricultural Residues,84361488,D3,2025-3
+3,Cellulosic Ethanol (EV 1.0),2026,12,Cellulosic Biomass - Agricultural Residues,81917859,D3,2026-3
+3,Cellulosic Renewable Gasoline Blendstock (EV application required),2013,12,All Other Feedstock,422740,D3,2013-3
+3,Cellulosic Renewable Gasoline Blendstock (EV application required),2014,12,All Other Feedstock,44168,D3,2014-3
+3,Renewable Compressed Natural Gas,2014,12,Biogas from agricultural digesters,182071,D3,2014-3
+3,Renewable Compressed Natural Gas,2014,12,Biogas from landfills,15025685,D3,2014-3
+3,Renewable Compressed Natural Gas,2014,12,Biogas from municipal wastewater treatment facility digesters,312,D3,2014-3
+3,Renewable Compressed Natural Gas,2015,12,Biogas from agricultural digesters,777353,D3,2015-3
+3,Renewable Compressed Natural Gas,2015,12,Biogas from landfills,80541755,D3,2015-3
+3,Renewable Compressed Natural Gas,2015,12,Biogas from municipal wastewater treatment facility digesters,171158,D3,2015-3
+3,Renewable Compressed Natural Gas,2016,12,Biogas from agricultural digesters,1902900,D3,2016-3
+3,Renewable Compressed Natural Gas,2016,12,Biogas from landfills,114328625,D3,2016-3
+3,Renewable Compressed Natural Gas,2016,12,Biogas from municipal wastewater treatment facility digesters,350983,D3,2016-3
+3,Renewable Compressed Natural Gas,2017,12,Biogas from agricultural digesters,2642501,D3,2017-3
+3,Renewable Compressed Natural Gas,2017,12,Biogas from landfills,149969229,D3,2017-3
+3,Renewable Compressed Natural Gas,2017,12,Biogas from municipal wastewater treatment facility digesters,4489026,D3,2017-3
+3,Renewable Compressed Natural Gas,2018,12,Biogas from agricultural digesters,3269652,D3,2018-3
+3,Renewable Compressed Natural Gas,2018,12,Biogas from landfills,210939549,D3,2018-3
+3,Renewable Compressed Natural Gas,2018,12,Biogas from municipal wastewater treatment facility digesters,7301054,D3,2018-3
+3,Renewable Compressed Natural Gas,2019,12,Biogas from agricultural digesters,12453897,D3,2019-3
+3,Renewable Compressed Natural Gas,2019,12,Biogas from landfills,307209658,D3,2019-3
+3,Renewable Compressed Natural Gas,2019,12,Biogas from municipal wastewater treatment facility digesters,8391040,D3,2019-3
+3,Renewable Compressed Natural Gas,2020,12,Biogas from agricultural digesters,35388809,D3,2020-3
+3,Renewable Compressed Natural Gas,2020,12,Biogas from landfills,361378867,D3,2020-3
+3,Renewable Compressed Natural Gas,2020,12,Biogas from municipal wastewater treatment facility digesters,15509259,D3,2020-3
+3,Renewable Compressed Natural Gas,2021,12,Biogas from agricultural digesters,73557927,D3,2021-3
+3,Renewable Compressed Natural Gas,2021,12,Biogas from landfills,392199822,D3,2021-3
+3,Renewable Compressed Natural Gas,2021,12,Biogas from municipal wastewater treatment facility digesters,17965295,D3,2021-3
+3,Renewable Compressed Natural Gas,2022,12,All Other Feedstock,1184452,D3,2022-3
+3,Renewable Compressed Natural Gas,2022,12,Biogas from agricultural digesters,131164815,D3,2022-3
+3,Renewable Compressed Natural Gas,2022,12,Biogas from landfills,424930450,D3,2022-3
+3,Renewable Compressed Natural Gas,2022,12,Biogas from municipal wastewater treatment facility digesters,19426688,D3,2022-3
+3,Renewable Compressed Natural Gas,2023,12,All Other Feedstock,1305436,D3,2023-3
+3,Renewable Compressed Natural Gas,2023,12,Biogas from agricultural digesters,182018723,D3,2023-3
+3,Renewable Compressed Natural Gas,2023,12,Biogas from landfills,484003870,D3,2023-3
+3,Renewable Compressed Natural Gas,2023,12,Biogas from municipal wastewater treatment facility digesters,20627272,D3,2023-3
+3,Renewable Compressed Natural Gas,2024,12,All Other Feedstock,842807,D3,2024-3
+3,Renewable Compressed Natural Gas,2024,12,Biogas from agricultural digesters,274483917,D3,2024-3
+3,Renewable Compressed Natural Gas,2024,12,Biogas from landfills,581089923,D3,2024-3
+3,Renewable Compressed Natural Gas,2024,12,Biogas from municipal wastewater treatment facility digesters,24544246,D3,2024-3
+3,Renewable Compressed Natural Gas,2025,12,Biogas from agricultural digesters,425870,D3,2025-3
+3,Renewable Compressed Natural Gas,2025,12,Biogas from landfills,1452531,D3,2025-3
+3,Renewable Compressed Natural Gas - CNG,2025,12,All Other Feedstock,724074,D3,2025-3
+3,Renewable Compressed Natural Gas - CNG,2026,12,All Other Feedstock,642603,D3,2026-3
+3,Renewable Liquefied Natural Gas,2014,12,Biogas from landfills,17379815,D3,2014-3
+3,Renewable Liquefied Natural Gas,2015,12,All Other Feedstock,680191,D3,2015-3
+3,Renewable Liquefied Natural Gas,2015,12,Biogas from landfills,57688688,D3,2015-3
+3,Renewable Liquefied Natural Gas,2016,12,All Other Feedstock,2091860,D3,2016-3
+3,Renewable Liquefied Natural Gas,2016,12,Biogas from landfills,69882181,D3,2016-3
+3,Renewable Liquefied Natural Gas,2017,12,All Other Feedstock,595838,D3,2017-3
+3,Renewable Liquefied Natural Gas,2017,12,Biogas from landfills,82880845,D3,2017-3
+3,Renewable Liquefied Natural Gas,2018,12,All Other Feedstock,19819,D3,2018-3
+3,Renewable Liquefied Natural Gas,2018,12,Biogas from landfills,82659956,D3,2018-3
+3,Renewable Liquefied Natural Gas,2019,12,All Other Feedstock,1318731,D3,2019-3
+3,Renewable Liquefied Natural Gas,2019,12,Biogas from agricultural digesters,1399739,D3,2019-3
+3,Renewable Liquefied Natural Gas,2019,12,Biogas from landfills,73533904,D3,2019-3
+3,Renewable Liquefied Natural Gas,2020,12,All Other Feedstock,1341032,D3,2020-3
+3,Renewable Liquefied Natural Gas,2020,12,Biogas from agricultural digesters,43871,D3,2020-3
+3,Renewable Liquefied Natural Gas,2020,12,Biogas from landfills,90159201,D3,2020-3
+3,Renewable Liquefied Natural Gas,2021,12,All Other Feedstock,47189,D3,2021-3
+3,Renewable Liquefied Natural Gas,2021,12,Biogas from agricultural digesters,77881,D3,2021-3
+3,Renewable Liquefied Natural Gas,2021,12,Biogas from landfills,83980941,D3,2021-3
+3,Renewable Liquefied Natural Gas,2022,12,All Other Feedstock,245792,D3,2022-3
+3,Renewable Liquefied Natural Gas,2022,12,Biogas from landfills,90272052,D3,2022-3
+3,Renewable Liquefied Natural Gas,2023,12,All Other Feedstock,499745,D3,2023-3
+3,Renewable Liquefied Natural Gas,2023,12,Biogas from agricultural digesters,9640,D3,2023-3
+3,Renewable Liquefied Natural Gas,2023,12,Biogas from landfills,84978705,D3,2023-3
+3,Renewable Liquefied Natural Gas,2024,12,All Other Feedstock,39066,D3,2024-3
+3,Renewable Liquefied Natural Gas,2024,12,Biogas from agricultural digesters,2969083,D3,2024-3
+3,Renewable Liquefied Natural Gas,2024,12,Biogas from landfills,79634035,D3,2024-3
+3,Renewable Natural Gas - RNG,2024,12,Biogas for Cellulosic Biofuel D3,9820158,D3,2024-3
+3,Renewable Natural Gas - RNG,2025,12,Biogas for Cellulosic Biofuel D3,1204647056,D3,2025-3
+3,Renewable Natural Gas - RNG,2026,12,Biogas for Cellulosic Biofuel D3,1062411940,D3,2026-3
+4,Biodiesel (EV 1.5),2010,12,All Other Feedstock,6689379,D4,2010-4
+4,Biodiesel (EV 1.5),2010,12,All Other Feedstock,37081,D4,2010-4
+4,Biodiesel (EV 1.5),2010,12,All Other Feedstock,21147,D4,2010-4
+4,Biodiesel (EV 1.5),2010,12,All Other Feedstock,3746710,D4,2010-4
+4,Biodiesel (EV 1.5),2010,12,All Other Feedstock,10671,D4,2010-4
+4,Biodiesel (EV 1.5),2010,12,Biogenic Waste Oils/Fats/Greases,160232814,D4,2010-4
+4,Biodiesel (EV 1.5),2010,12,Biogenic Waste Oils/Fats/Greases; Soybean Oil,3280967,D4,2010-4
+4,Biodiesel (EV 1.5),2010,12,Canola Oil,7835042,D4,2010-4
+4,Biodiesel (EV 1.5),2010,12,Soybean Oil,139815437,D4,2010-4
+4,Biodiesel (EV 1.5),2011,12,All Other Feedstock,39568577,D4,2011-4
+4,Biodiesel (EV 1.5),2011,12,All Other Feedstock,4241059,D4,2011-4
+4,Biodiesel (EV 1.5),2011,12,All Other Feedstock,946232,D4,2011-4
+4,Biodiesel (EV 1.5),2011,12,All Other Feedstock,15326,D4,2011-4
+4,Biodiesel (EV 1.5),2011,12,All Other Feedstock,37196,D4,2011-4
+4,Biodiesel (EV 1.5),2011,12,All Other Feedstock,79859,D4,2011-4
+4,Biodiesel (EV 1.5),2011,12,All Other Feedstock,364238,D4,2011-4
+4,Biodiesel (EV 1.5),2011,12,All Other Feedstock,16436698,D4,2011-4
+4,Biodiesel (EV 1.5),2011,12,All Other Feedstock,5418334,D4,2011-4
+4,Biodiesel (EV 1.5),2011,12,All Other Feedstock,60041,D4,2011-4
+4,Biodiesel (EV 1.5),2011,12,All Other Feedstock,4815,D4,2011-4
+4,Biodiesel (EV 1.5),2011,12,All Other Feedstock,632564,D4,2011-4
+4,Biodiesel (EV 1.5),2011,12,All Other Feedstock,845188,D4,2011-4
+4,Biodiesel (EV 1.5),2011,12,All Other Feedstock,7518,D4,2011-4
+4,Biodiesel (EV 1.5),2011,12,Biogenic Waste Oils/Fats/Greases,554666761,D4,2011-4
+4,Biodiesel (EV 1.5),2011,12,Biogenic Waste Oils/Fats/Greases; Soybean Oil,55467485,D4,2011-4
+4,Biodiesel (EV 1.5),2011,12,Canola Oil,86470801,D4,2011-4
+4,Biodiesel (EV 1.5),2011,12,Soybean Oil,850821669,D4,2011-4
+4,Biodiesel (EV 1.5),2012,12,All Other Feedstock,9062198,D4,2012-4
+4,Biodiesel (EV 1.5),2012,12,All Other Feedstock,226873,D4,2012-4
+4,Biodiesel (EV 1.5),2012,12,All Other Feedstock,557031,D4,2012-4
+4,Biodiesel (EV 1.5),2012,12,All Other Feedstock,10919,D4,2012-4
+4,Biodiesel (EV 1.5),2012,12,All Other Feedstock,262090,D4,2012-4
+4,Biodiesel (EV 1.5),2012,12,All Other Feedstock,23981856,D4,2012-4
+4,Biodiesel (EV 1.5),2012,12,All Other Feedstock,14428277,D4,2012-4
+4,Biodiesel (EV 1.5),2012,12,All Other Feedstock,3010165,D4,2012-4
+4,Biodiesel (EV 1.5),2012,12,All Other Feedstock,10800,D4,2012-4
+4,Biodiesel (EV 1.5),2012,12,All Other Feedstock,17830729,D4,2012-4
+4,Biodiesel (EV 1.5),2012,12,Biogenic Waste Oils/Fats/Greases,554922145,D4,2012-4
+4,Biodiesel (EV 1.5),2012,12,Biogenic Waste Oils/Fats/Greases; Soybean Oil,58087492,D4,2012-4
+4,Biodiesel (EV 1.5),2012,12,Canola Oil,137731857,D4,2012-4
+4,Biodiesel (EV 1.5),2012,12,Soybean Oil,764544312,D4,2012-4
+4,Biodiesel (EV 1.5),2013,12,All Other Feedstock,50318569,D4,2013-4
+4,Biodiesel (EV 1.5),2013,12,All Other Feedstock,13919267,D4,2013-4
+4,Biodiesel (EV 1.5),2013,12,All Other Feedstock,792114,D4,2013-4
+4,Biodiesel (EV 1.5),2013,12,All Other Feedstock,129460833,D4,2013-4
+4,Biodiesel (EV 1.5),2013,12,All Other Feedstock,5397920,D4,2013-4
+4,Biodiesel (EV 1.5),2013,12,All Other Feedstock,4774233,D4,2013-4
+4,Biodiesel (EV 1.5),2013,12,All Other Feedstock,5250,D4,2013-4
+4,Biodiesel (EV 1.5),2013,12,Biogenic Waste Oils/Fats/Greases,689157528,D4,2013-4
+4,Biodiesel (EV 1.5),2013,12,Biogenic Waste Oils/Fats/Greases; Soybean Oil,67554319,D4,2013-4
+4,Biodiesel (EV 1.5),2013,12,Canola Oil,117730475,D4,2013-4
+4,Biodiesel (EV 1.5),2013,12,Soybean Oil,1222520975,D4,2013-4
+4,Biodiesel (EV 1.5),2014,12,All Other Feedstock,78658952,D4,2014-4
+4,Biodiesel (EV 1.5),2014,12,All Other Feedstock,24137262,D4,2014-4
+4,Biodiesel (EV 1.5),2014,12,All Other Feedstock,8297743,D4,2014-4
+4,Biodiesel (EV 1.5),2014,12,All Other Feedstock,1747015,D4,2014-4
+4,Biodiesel (EV 1.5),2014,12,All Other Feedstock,1558880,D4,2014-4
+4,Biodiesel (EV 1.5),2014,12,All Other Feedstock,1598538,D4,2014-4
+4,Biodiesel (EV 1.5),2014,12,All Other Feedstock,151092155,D4,2014-4
+4,Biodiesel (EV 1.5),2014,12,All Other Feedstock,1163609,D4,2014-4
+4,Biodiesel (EV 1.5),2014,12,All Other Feedstock,2302370,D4,2014-4
+4,Biodiesel (EV 1.5),2014,12,All Other Feedstock,7238335,D4,2014-4
+4,Biodiesel (EV 1.5),2014,12,Biogenic Waste Oils/Fats/Greases,502995476,D4,2014-4
+4,Biodiesel (EV 1.5),2014,12,Biogenic Waste Oils/Fats/Greases; Soybean Oil,44282959,D4,2014-4
+4,Biodiesel (EV 1.5),2014,12,Canola Oil,295161783,D4,2014-4
+4,Biodiesel (EV 1.5),2014,12,Soybean Oil,1033101249,D4,2014-4
+4,Biodiesel (EV 1.5),2015,12,All Other Feedstock,125334533,D4,2015-4
+4,Biodiesel (EV 1.5),2015,12,All Other Feedstock,71426939,D4,2015-4
+4,Biodiesel (EV 1.5),2015,12,All Other Feedstock,1119485,D4,2015-4
+4,Biodiesel (EV 1.5),2015,12,All Other Feedstock,115141184,D4,2015-4
+4,Biodiesel (EV 1.5),2015,12,All Other Feedstock,4738141,D4,2015-4
+4,Biodiesel (EV 1.5),2015,12,All Other Feedstock,10317,D4,2015-4
+4,Biodiesel (EV 1.5),2015,12,All Other Feedstock,12642134,D4,2015-4
+4,Biodiesel (EV 1.5),2015,12,Biogenic Waste Oils/Fats/Greases,460717081,D4,2015-4
+4,Biodiesel (EV 1.5),2015,12,Biogenic Waste Oils/Fats/Greases; Soybean Oil,10121186,D4,2015-4
+4,Biodiesel (EV 1.5),2015,12,Canola Oil,241856001,D4,2015-4
+4,Biodiesel (EV 1.5),2015,12,Soybean Oil,1230144368,D4,2015-4
+4,Biodiesel (EV 1.5),2016,12,All Other Feedstock,188206167,D4,2016-4
+4,Biodiesel (EV 1.5),2016,12,All Other Feedstock,129965782,D4,2016-4
+4,Biodiesel (EV 1.5),2016,12,All Other Feedstock,157861,D4,2016-4
+4,Biodiesel (EV 1.5),2016,12,All Other Feedstock,7852830,D4,2016-4
+4,Biodiesel (EV 1.5),2016,12,All Other Feedstock,2554600,D4,2016-4
+4,Biodiesel (EV 1.5),2016,12,All Other Feedstock,13217747,D4,2016-4
+4,Biodiesel (EV 1.5),2016,12,All Other Feedstock,106450400,D4,2016-4
+4,Biodiesel (EV 1.5),2016,12,All Other Feedstock,4977544,D4,2016-4
+4,Biodiesel (EV 1.5),2016,12,All Other Feedstock,6283687,D4,2016-4
+4,Biodiesel (EV 1.5),2016,12,All Other Feedstock,57894990,D4,2016-4
+4,Biodiesel (EV 1.5),2016,12,Biogenic Waste Oils/Fats/Greases,468919580,D4,2016-4
+4,Biodiesel (EV 1.5),2016,12,Biogenic Waste Oils/Fats/Greases; Soybean Oil,39217198,D4,2016-4
+4,Biodiesel (EV 1.5),2016,12,Canola Oil,433432043,D4,2016-4
+4,Biodiesel (EV 1.5),2016,12,Soybean Oil,1832489513,D4,2016-4
+4,Biodiesel (EV 1.5),2017,12,All Other Feedstock,174008358,D4,2017-4
+4,Biodiesel (EV 1.5),2017,12,All Other Feedstock,77836586,D4,2017-4
+4,Biodiesel (EV 1.5),2017,12,All Other Feedstock,7132692,D4,2017-4
+4,Biodiesel (EV 1.5),2017,12,All Other Feedstock,394863,D4,2017-4
+4,Biodiesel (EV 1.5),2017,12,All Other Feedstock,12404127,D4,2017-4
+4,Biodiesel (EV 1.5),2017,12,All Other Feedstock,175223704,D4,2017-4
+4,Biodiesel (EV 1.5),2017,12,All Other Feedstock,1224356,D4,2017-4
+4,Biodiesel (EV 1.5),2017,12,All Other Feedstock,5323388,D4,2017-4
+4,Biodiesel (EV 1.5),2017,12,All Other Feedstock,180018123,D4,2017-4
+4,Biodiesel (EV 1.5),2017,12,All Other Feedstock,270079,D4,2017-4
+4,Biodiesel (EV 1.5),2017,12,Biogenic Waste Oils/Fats/Greases,402330619,D4,2017-4
+4,Biodiesel (EV 1.5),2017,12,Biogenic Waste Oils/Fats/Greases; Soybean Oil,60462405,D4,2017-4
+4,Biodiesel (EV 1.5),2017,12,Canola Oil,293115529,D4,2017-4
+4,Biodiesel (EV 1.5),2017,12,Soybean Oil,1685532570,D4,2017-4
+4,Biodiesel (EV 1.5),2018,12,All Other Feedstock,186015,D4,2018-4
+4,Biodiesel (EV 1.5),2018,12,All Other Feedstock,254582447,D4,2018-4
+4,Biodiesel (EV 1.5),2018,12,All Other Feedstock,15634725,D4,2018-4
+4,Biodiesel (EV 1.5),2018,12,All Other Feedstock,66475815,D4,2018-4
+4,Biodiesel (EV 1.5),2018,12,All Other Feedstock,409928,D4,2018-4
+4,Biodiesel (EV 1.5),2018,12,All Other Feedstock,34520964,D4,2018-4
+4,Biodiesel (EV 1.5),2018,12,All Other Feedstock,9695561,D4,2018-4
+4,Biodiesel (EV 1.5),2018,12,All Other Feedstock,14130274,D4,2018-4
+4,Biodiesel (EV 1.5),2018,12,All Other Feedstock,141408144,D4,2018-4
+4,Biodiesel (EV 1.5),2018,12,All Other Feedstock,964029,D4,2018-4
+4,Biodiesel (EV 1.5),2018,12,All Other Feedstock,752678,D4,2018-4
+4,Biodiesel (EV 1.5),2018,12,All Other Feedstock,692971,D4,2018-4
+4,Biodiesel (EV 1.5),2018,12,All Other Feedstock,80,D4,2018-4
+4,Biodiesel (EV 1.5),2018,12,All Other Feedstock,26439773,D4,2018-4
+4,Biodiesel (EV 1.5),2018,12,All Other Feedstock,390844,D4,2018-4
+4,Biodiesel (EV 1.5),2018,12,All Other Feedstock,89452295,D4,2018-4
+4,Biodiesel (EV 1.5),2018,12,Biogenic Waste Oils/Fats/Greases,462490879,D4,2018-4
+4,Biodiesel (EV 1.5),2018,12,Biogenic Waste Oils/Fats/Greases; Distillers corn oil; Soybean Oil,6748470,D4,2018-4
+4,Biodiesel (EV 1.5),2018,12,Biogenic Waste Oils/Fats/Greases; Soybean Oil,108548003,D4,2018-4
+4,Biodiesel (EV 1.5),2018,12,Canola Oil,255949507,D4,2018-4
+4,Biodiesel (EV 1.5),2018,12,Soybean Oil,1555956802,D4,2018-4
+4,Biodiesel (EV 1.5),2019,12,All Other Feedstock,3989334,D4,2019-4
+4,Biodiesel (EV 1.5),2019,12,All Other Feedstock,16500130,D4,2019-4
+4,Biodiesel (EV 1.5),2019,12,All Other Feedstock,168789121,D4,2019-4
+4,Biodiesel (EV 1.5),2019,12,All Other Feedstock,21088762,D4,2019-4
+4,Biodiesel (EV 1.5),2019,12,All Other Feedstock,11408944,D4,2019-4
+4,Biodiesel (EV 1.5),2019,12,All Other Feedstock,68679,D4,2019-4
+4,Biodiesel (EV 1.5),2019,12,All Other Feedstock,5805362,D4,2019-4
+4,Biodiesel (EV 1.5),2019,12,All Other Feedstock,23231225,D4,2019-4
+4,Biodiesel (EV 1.5),2019,12,All Other Feedstock,24508,D4,2019-4
+4,Biodiesel (EV 1.5),2019,12,All Other Feedstock,104720604,D4,2019-4
+4,Biodiesel (EV 1.5),2019,12,All Other Feedstock,301788,D4,2019-4
+4,Biodiesel (EV 1.5),2019,12,All Other Feedstock,8886007,D4,2019-4
+4,Biodiesel (EV 1.5),2019,12,All Other Feedstock,2675759,D4,2019-4
+4,Biodiesel (EV 1.5),2019,12,All Other Feedstock,2103579,D4,2019-4
+4,Biodiesel (EV 1.5),2019,12,All Other Feedstock,23395,D4,2019-4
+4,Biodiesel (EV 1.5),2019,12,All Other Feedstock,45802208,D4,2019-4
+4,Biodiesel (EV 1.5),2019,12,Biogenic Waste Oils/Fats/Greases,365497400,D4,2019-4
+4,Biodiesel (EV 1.5),2019,12,Biogenic Waste Oils/Fats/Greases; Distillers corn oil; Soybean Oil,171138531,D4,2019-4
+4,Biodiesel (EV 1.5),2019,12,Biogenic Waste Oils/Fats/Greases; Soybean Oil,95252872,D4,2019-4
+4,Biodiesel (EV 1.5),2019,12,Canola Oil,297139349,D4,2019-4
+4,Biodiesel (EV 1.5),2019,12,Soybean Oil,1503343377,D4,2019-4
+4,Biodiesel (EV 1.5),2020,12,All Other Feedstock,5261017,D4,2020-4
+4,Biodiesel (EV 1.5),2020,12,All Other Feedstock,209811925,D4,2020-4
+4,Biodiesel (EV 1.5),2020,12,All Other Feedstock,1854124,D4,2020-4
+4,Biodiesel (EV 1.5),2020,12,All Other Feedstock,489867,D4,2020-4
+4,Biodiesel (EV 1.5),2020,12,All Other Feedstock,303309,D4,2020-4
+4,Biodiesel (EV 1.5),2020,12,All Other Feedstock,8806451,D4,2020-4
+4,Biodiesel (EV 1.5),2020,12,All Other Feedstock,84382135,D4,2020-4
+4,Biodiesel (EV 1.5),2020,12,All Other Feedstock,16317409,D4,2020-4
+4,Biodiesel (EV 1.5),2020,12,All Other Feedstock,43214208,D4,2020-4
+4,Biodiesel (EV 1.5),2020,12,Biogenic Waste Oils/Fats/Greases,324194733,D4,2020-4
+4,Biodiesel (EV 1.5),2020,12,Biogenic Waste Oils/Fats/Greases; Distillers corn oil; Soybean Oil,207751557,D4,2020-4
+4,Biodiesel (EV 1.5),2020,12,Biogenic Waste Oils/Fats/Greases; Soybean Oil,87520840,D4,2020-4
+4,Biodiesel (EV 1.5),2020,12,Canola Oil,382538736,D4,2020-4
+4,Biodiesel (EV 1.5),2020,12,Soybean Oil,1679141877,D4,2020-4
+4,Biodiesel (EV 1.5),2021,12,All Other Feedstock,307214692,D4,2021-4
+4,Biodiesel (EV 1.5),2021,12,All Other Feedstock,8553842,D4,2021-4
+4,Biodiesel (EV 1.5),2021,12,All Other Feedstock,927684,D4,2021-4
+4,Biodiesel (EV 1.5),2021,12,All Other Feedstock,1079964,D4,2021-4
+4,Biodiesel (EV 1.5),2021,12,All Other Feedstock,61038,D4,2021-4
+4,Biodiesel (EV 1.5),2021,12,All Other Feedstock,82956637,D4,2021-4
+4,Biodiesel (EV 1.5),2021,12,All Other Feedstock,644573,D4,2021-4
+4,Biodiesel (EV 1.5),2021,12,All Other Feedstock,66273390,D4,2021-4
+4,Biodiesel (EV 1.5),2021,12,Biogenic Waste Oils/Fats/Greases,342622970,D4,2021-4
+4,Biodiesel (EV 1.5),2021,12,Biogenic Waste Oils/Fats/Greases; Distillers corn oil; Soybean Oil,161234873,D4,2021-4
+4,Biodiesel (EV 1.5),2021,12,Biogenic Waste Oils/Fats/Greases; Soybean Oil,72757481,D4,2021-4
+4,Biodiesel (EV 1.5),2021,12,Canola Oil,385269246,D4,2021-4
+4,Biodiesel (EV 1.5),2021,12,Soybean Oil,1440054711,D4,2021-4
+4,Biodiesel (EV 1.5),2022,12,All Other Feedstock,140378449,D4,2022-4
+4,Biodiesel (EV 1.5),2022,12,All Other Feedstock,564352,D4,2022-4
+4,Biodiesel (EV 1.5),2022,12,All Other Feedstock,2744637,D4,2022-4
+4,Biodiesel (EV 1.5),2022,12,All Other Feedstock,4291115,D4,2022-4
+4,Biodiesel (EV 1.5),2022,12,All Other Feedstock,6635454,D4,2022-4
+4,Biodiesel (EV 1.5),2022,12,All Other Feedstock,48464774,D4,2022-4
+4,Biodiesel (EV 1.5),2022,12,All Other Feedstock,12998208,D4,2022-4
+4,Biodiesel (EV 1.5),2022,12,All Other Feedstock,5107089,D4,2022-4
+4,Biodiesel (EV 1.5),2022,12,All Other Feedstock,57965417,D4,2022-4
+4,Biodiesel (EV 1.5),2022,12,Biogenic Waste Oils/Fats/Greases,299233879,D4,2022-4
+4,Biodiesel (EV 1.5),2022,12,Biogenic Waste Oils/Fats/Greases; Distillers corn oil; Soybean Oil,254314225,D4,2022-4
+4,Biodiesel (EV 1.5),2022,12,Biogenic Waste Oils/Fats/Greases; Soybean Oil,101074281,D4,2022-4
+4,Biodiesel (EV 1.5),2022,12,Canola Oil,387198206,D4,2022-4
+4,Biodiesel (EV 1.5),2022,12,Soybean Oil,1469994243,D4,2022-4
+4,Biodiesel (EV 1.5),2023,12,All Other Feedstock,10107,D4,2023-4
+4,Biodiesel (EV 1.5),2023,12,All Other Feedstock,75430423,D4,2023-4
+4,Biodiesel (EV 1.5),2023,12,All Other Feedstock,613789,D4,2023-4
+4,Biodiesel (EV 1.5),2023,12,All Other Feedstock,60624205,D4,2023-4
+4,Biodiesel (EV 1.5),2023,12,All Other Feedstock,36095767,D4,2023-4
+4,Biodiesel (EV 1.5),2023,12,All Other Feedstock,41255,D4,2023-4
+4,Biodiesel (EV 1.5),2023,12,All Other Feedstock,8072139,D4,2023-4
+4,Biodiesel (EV 1.5),2023,12,All Other Feedstock,203915,D4,2023-4
+4,Biodiesel (EV 1.5),2023,12,All Other Feedstock,77669552,D4,2023-4
+4,Biodiesel (EV 1.5),2023,12,All Other Feedstock,10267962,D4,2023-4
+4,Biodiesel (EV 1.5),2023,12,All Other Feedstock,14751470,D4,2023-4
+4,Biodiesel (EV 1.5),2023,12,All Other Feedstock,5354022,D4,2023-4
+4,Biodiesel (EV 1.5),2023,12,All Other Feedstock,153835573,D4,2023-4
+4,Biodiesel (EV 1.5),2023,12,All Other Feedstock,1053309,D4,2023-4
+4,Biodiesel (EV 1.5),2023,12,Biogenic Waste Oils/Fats/Greases,319961151,D4,2023-4
+4,Biodiesel (EV 1.5),2023,12,Biogenic Waste Oils/Fats/Greases; Distillers corn oil; Soybean Oil,177040757,D4,2023-4
+4,Biodiesel (EV 1.5),2023,12,Biogenic Waste Oils/Fats/Greases; Soybean Oil,112453999,D4,2023-4
+4,Biodiesel (EV 1.5),2023,12,Canola Oil,436626900,D4,2023-4
+4,Biodiesel (EV 1.5),2023,12,Soybean Oil,1776394063,D4,2023-4
+4,Biodiesel (EV 1.5),2024,12,All Other Feedstock,67015412,D4,2024-4
+4,Biodiesel (EV 1.5),2024,12,All Other Feedstock,29582264,D4,2024-4
+4,Biodiesel (EV 1.5),2024,12,All Other Feedstock,15342669,D4,2024-4
+4,Biodiesel (EV 1.5),2024,12,All Other Feedstock,1247965,D4,2024-4
+4,Biodiesel (EV 1.5),2024,12,All Other Feedstock,83564573,D4,2024-4
+4,Biodiesel (EV 1.5),2024,12,All Other Feedstock,8491525,D4,2024-4
+4,Biodiesel (EV 1.5),2024,12,All Other Feedstock,9374762,D4,2024-4
+4,Biodiesel (EV 1.5),2024,12,All Other Feedstock,3373769,D4,2024-4
+4,Biodiesel (EV 1.5),2024,12,All Other Feedstock,117552120,D4,2024-4
+4,Biodiesel (EV 1.5),2024,12,Biogenic Waste Oils/Fats/Greases,362851795,D4,2024-4
+4,Biodiesel (EV 1.5),2024,12,Biogenic Waste Oils/Fats/Greases; Distillers corn oil; Soybean Oil,159449858,D4,2024-4
+4,Biodiesel (EV 1.5),2024,12,Biogenic Waste Oils/Fats/Greases; Soybean Oil,81800577,D4,2024-4
+4,Biodiesel (EV 1.5),2024,12,Canola Oil,409908464,D4,2024-4
+4,Biodiesel (EV 1.5),2024,12,Soybean Oil,1747461215,D4,2024-4
+4,Biodiesel (EV 1.5),2025,12,All Other Feedstock,37171802,D4,2025-4
+4,Biodiesel (EV 1.5),2025,12,All Other Feedstock,675913,D4,2025-4
+4,Biodiesel (EV 1.5),2025,12,All Other Feedstock,35735133,D4,2025-4
+4,Biodiesel (EV 1.5),2025,12,All Other Feedstock,7136349,D4,2025-4
+4,Biodiesel (EV 1.5),2025,12,All Other Feedstock,9260548,D4,2025-4
+4,Biodiesel (EV 1.5),2025,12,Biogenic Waste Oils/Fats/Greases,165980335,D4,2025-4
+4,Biodiesel (EV 1.5),2025,12,Biogenic Waste Oils/Fats/Greases; Distillers corn oil; Soybean Oil,105216207,D4,2025-4
+4,Biodiesel (EV 1.5),2025,12,Biogenic Waste Oils/Fats/Greases; Soybean Oil,31791435,D4,2025-4
+4,Biodiesel (EV 1.5),2025,12,Canola Oil,149039039,D4,2025-4
+4,Biodiesel (EV 1.5),2025,12,Soybean Oil,1169013108,D4,2025-4
+4,Biodiesel (EV 1.5),2026,12,All Other Feedstock,2996009,D4,2026-4
+4,Biodiesel (EV 1.5),2026,12,All Other Feedstock,5512407,D4,2026-4
+4,Biodiesel (EV 1.5),2026,12,All Other Feedstock,40870257,D4,2026-4
+4,Biodiesel (EV 1.5),2026,12,All Other Feedstock,40618669,D4,2026-4
+4,Biodiesel (EV 1.5),2026,12,All Other Feedstock,3574874,D4,2026-4
+4,Biodiesel (EV 1.5),2026,12,All Other Feedstock,57162656,D4,2026-4
+4,Biodiesel (EV 1.5),2026,12,Biogenic Waste Oils/Fats/Greases,133380695,D4,2026-4
+4,Biodiesel (EV 1.5),2026,12,Biogenic Waste Oils/Fats/Greases; Distillers corn oil; Soybean Oil,100039178,D4,2026-4
+4,Biodiesel (EV 1.5),2026,12,Biogenic Waste Oils/Fats/Greases; Soybean Oil,113707179,D4,2026-4
+4,Biodiesel (EV 1.5),2026,12,Canola Oil,136875224,D4,2026-4
+4,Biodiesel (EV 1.5),2026,12,Soybean Oil,1322503646,D4,2026-4
+4,Non-ester Renewable Diesel (EV 1.5),2011,12,All Other Feedstock,210266,D4,2011-4
+4,Non-ester Renewable Diesel (EV 1.5),2012,12,All Other Feedstock,1438924,D4,2012-4
+4,Non-ester Renewable Diesel (EV 1.5),2013,12,All Other Feedstock,754403,D4,2013-4
+4,Non-ester Renewable Diesel (EV 1.5),2014,12,All Other Feedstock,307941,D4,2014-4
+4,Non-ester Renewable Diesel (EV 1.6),2010,12,All Other Feedstock,89431,D4,2010-4
+4,Non-ester Renewable Diesel (EV 1.6),2010,12,All Other Feedstock,285332,D4,2010-4
+4,Non-ester Renewable Diesel (EV 1.6),2010,12,All Other Feedstock,10000,D4,2010-4
+4,Non-ester Renewable Diesel (EV 1.6),2011,12,All Other Feedstock,4649995,D4,2011-4
+4,Non-ester Renewable Diesel (EV 1.6),2011,12,All Other Feedstock,18688514,D4,2011-4
+4,Non-ester Renewable Diesel (EV 1.6),2011,12,All Other Feedstock,488886,D4,2011-4
+4,Non-ester Renewable Diesel (EV 1.6),2012,12,All Other Feedstock,13768328,D4,2012-4
+4,Non-ester Renewable Diesel (EV 1.6),2012,12,All Other Feedstock,177220,D4,2012-4
+4,Non-ester Renewable Diesel (EV 1.6),2012,12,All Other Feedstock,30501,D4,2012-4
+4,Non-ester Renewable Diesel (EV 1.6),2012,12,All Other Feedstock,834006,D4,2012-4
+4,Non-ester Renewable Diesel (EV 1.6),2012,12,All Other Feedstock,185044,D4,2012-4
+4,Non-ester Renewable Diesel (EV 1.6),2013,12,All Other Feedstock,19255023,D4,2013-4
+4,Non-ester Renewable Diesel (EV 1.6),2013,12,All Other Feedstock,8398594,D4,2013-4
+4,Non-ester Renewable Diesel (EV 1.6),2013,12,All Other Feedstock,18184495,D4,2013-4
+4,Non-ester Renewable Diesel (EV 1.6),2013,12,All Other Feedstock,421509,D4,2013-4
+4,Non-ester Renewable Diesel (EV 1.6),2014,12,All Other Feedstock,9345546,D4,2014-4
+4,Non-ester Renewable Diesel (EV 1.6),2014,12,All Other Feedstock,267825,D4,2014-4
+4,Non-ester Renewable Diesel (EV 1.6),2014,12,All Other Feedstock,1706879,D4,2014-4
+4,Non-ester Renewable Diesel (EV 1.6),2014,12,All Other Feedstock,609853,D4,2014-4
+4,Non-ester Renewable Diesel (EV 1.6),2015,12,All Other Feedstock,6565487,D4,2015-4
+4,Non-ester Renewable Diesel (EV 1.6),2015,12,All Other Feedstock,218106,D4,2015-4
+4,Non-ester Renewable Diesel (EV 1.6),2015,12,All Other Feedstock,94156,D4,2015-4
+4,Non-ester Renewable Diesel (EV 1.6),2019,12,All Other Feedstock,3800968,D4,2019-4
+4,Non-ester Renewable Diesel (EV 1.6),2020,12,All Other Feedstock,3513181,D4,2020-4
+4,Non-ester Renewable Diesel (EV 1.6),2020,12,All Other Feedstock,1905344,D4,2020-4
+4,Non-ester Renewable Diesel (EV 1.6),2021,12,All Other Feedstock,29268920,D4,2021-4
+4,Non-ester Renewable Diesel (EV 1.6),2021,12,All Other Feedstock,1140980,D4,2021-4
+4,Non-ester Renewable Diesel (EV 1.6),2022,12,All Other Feedstock,86613389,D4,2022-4
+4,Non-ester Renewable Diesel (EV 1.6),2022,12,All Other Feedstock,4434077,D4,2022-4
+4,Non-ester Renewable Diesel (EV 1.6),2022,12,All Other Feedstock,1279266,D4,2022-4
+4,Non-ester Renewable Diesel (EV 1.6),2022,12,All Other Feedstock,3334583,D4,2022-4
+4,Non-ester Renewable Diesel (EV 1.6),2023,12,All Other Feedstock,808909646,D4,2023-4
+4,Non-ester Renewable Diesel (EV 1.6),2023,12,All Other Feedstock,7318332,D4,2023-4
+4,Non-ester Renewable Diesel (EV 1.6),2023,12,All Other Feedstock,5669,D4,2023-4
+4,Non-ester Renewable Diesel (EV 1.6),2023,12,All Other Feedstock,68300362,D4,2023-4
+4,Non-ester Renewable Diesel (EV 1.6),2023,12,All Other Feedstock,3630325,D4,2023-4
+4,Non-ester Renewable Diesel (EV 1.6),2024,12,All Other Feedstock,634647809,D4,2024-4
+4,Non-ester Renewable Diesel (EV 1.6),2024,12,All Other Feedstock,1308288,D4,2024-4
+4,Non-ester Renewable Diesel (EV 1.6),2024,12,All Other Feedstock,135618337,D4,2024-4
+4,Non-ester Renewable Diesel (EV 1.6),2024,12,All Other Feedstock,62924157,D4,2024-4
+4,Non-ester Renewable Diesel (EV 1.6),2024,12,All Other Feedstock,6155345,D4,2024-4
+4,Non-ester Renewable Diesel (EV 1.6),2025,12,All Other Feedstock,300233739,D4,2025-4
+4,Non-ester Renewable Diesel (EV 1.6),2025,12,All Other Feedstock,70003981,D4,2025-4
+4,Non-ester Renewable Diesel (EV 1.6),2025,12,All Other Feedstock,1601804,D4,2025-4
+4,Non-ester Renewable Diesel (EV 1.6),2025,12,All Other Feedstock,527999,D4,2025-4
+4,Non-ester Renewable Diesel (EV 1.7),2010,12,Biogenic Waste Oils/Fats/Greases,1222437,D4,2010-4
+4,Non-ester Renewable Diesel (EV 1.7),2011,12,Biogenic Waste Oils/Fats/Greases,51492002,D4,2011-4
+4,Non-ester Renewable Diesel (EV 1.7),2012,12,All Other Feedstock,42213376,D4,2012-4
+4,Non-ester Renewable Diesel (EV 1.7),2012,12,Biogenic Waste Oils/Fats/Greases,94019854,D4,2012-4
+4,Non-ester Renewable Diesel (EV 1.7),2013,12,All Other Feedstock,103288099,D4,2013-4
+4,Non-ester Renewable Diesel (EV 1.7),2013,12,All Other Feedstock,8066041,D4,2013-4
+4,Non-ester Renewable Diesel (EV 1.7),2013,12,All Other Feedstock,28439214,D4,2013-4
+4,Non-ester Renewable Diesel (EV 1.7),2013,12,Biogenic Waste Oils/Fats/Greases,241450132,D4,2013-4
+4,Non-ester Renewable Diesel (EV 1.7),2013,12,Soybean Oil,10585438,D4,2013-4
+4,Non-ester Renewable Diesel (EV 1.7),2014,12,All Other Feedstock,236402618,D4,2014-4
+4,Non-ester Renewable Diesel (EV 1.7),2014,12,All Other Feedstock,14742319,D4,2014-4
+4,Non-ester Renewable Diesel (EV 1.7),2014,12,All Other Feedstock,98232993,D4,2014-4
+4,Non-ester Renewable Diesel (EV 1.7),2014,12,Biogenic Waste Oils/Fats/Greases,177462104,D4,2014-4
+4,Non-ester Renewable Diesel (EV 1.7),2014,12,Soybean Oil,17558057,D4,2014-4
+4,Non-ester Renewable Diesel (EV 1.7),2015,12,All Other Feedstock,50159871,D4,2015-4
+4,Non-ester Renewable Diesel (EV 1.7),2015,12,All Other Feedstock,15187719,D4,2015-4
+4,Non-ester Renewable Diesel (EV 1.7),2015,12,All Other Feedstock,91805932,D4,2015-4
+4,Non-ester Renewable Diesel (EV 1.7),2015,12,Biogenic Waste Oils/Fats/Greases,357625567,D4,2015-4
+4,Non-ester Renewable Diesel (EV 1.7),2015,12,Soybean Oil,890158,D4,2015-4
+4,Non-ester Renewable Diesel (EV 1.7),2016,12,All Other Feedstock,285697693,D4,2016-4
+4,Non-ester Renewable Diesel (EV 1.7),2016,12,All Other Feedstock,51962419,D4,2016-4
+4,Non-ester Renewable Diesel (EV 1.7),2016,12,All Other Feedstock,2783106,D4,2016-4
+4,Non-ester Renewable Diesel (EV 1.7),2016,12,All Other Feedstock,103474657,D4,2016-4
+4,Non-ester Renewable Diesel (EV 1.7),2016,12,Biogenic Waste Oils/Fats/Greases,252888731,D4,2016-4
+4,Non-ester Renewable Diesel (EV 1.7),2016,12,Soybean Oil,18639363,D4,2016-4
+4,Non-ester Renewable Diesel (EV 1.7),2017,12,All Other Feedstock,347568149,D4,2017-4
+4,Non-ester Renewable Diesel (EV 1.7),2017,12,All Other Feedstock,15383402,D4,2017-4
+4,Non-ester Renewable Diesel (EV 1.7),2017,12,All Other Feedstock,5705416,D4,2017-4
+4,Non-ester Renewable Diesel (EV 1.7),2017,12,All Other Feedstock,97968095,D4,2017-4
+4,Non-ester Renewable Diesel (EV 1.7),2017,12,Biogenic Waste Oils/Fats/Greases,304234444,D4,2017-4
+4,Non-ester Renewable Diesel (EV 1.7),2017,12,Soybean Oil,38932,D4,2017-4
+4,Non-ester Renewable Diesel (EV 1.7),2018,12,All Other Feedstock,428531491,D4,2018-4
+4,Non-ester Renewable Diesel (EV 1.7),2018,12,All Other Feedstock,5335151,D4,2018-4
+4,Non-ester Renewable Diesel (EV 1.7),2018,12,All Other Feedstock,13563124,D4,2018-4
+4,Non-ester Renewable Diesel (EV 1.7),2018,12,All Other Feedstock,58559402,D4,2018-4
+4,Non-ester Renewable Diesel (EV 1.7),2018,12,All Other Feedstock,34298453,D4,2018-4
+4,Non-ester Renewable Diesel (EV 1.7),2018,12,Biogenic Waste Oils/Fats/Greases,248503624,D4,2018-4
+4,Non-ester Renewable Diesel (EV 1.7),2018,12,Soybean Oil,36073707,D4,2018-4
+4,Non-ester Renewable Diesel (EV 1.7),2019,12,All Other Feedstock,480336035,D4,2019-4
+4,Non-ester Renewable Diesel (EV 1.7),2019,12,All Other Feedstock,96327720,D4,2019-4
+4,Non-ester Renewable Diesel (EV 1.7),2019,12,All Other Feedstock,3404411,D4,2019-4
+4,Non-ester Renewable Diesel (EV 1.7),2019,12,All Other Feedstock,4607134,D4,2019-4
+4,Non-ester Renewable Diesel (EV 1.7),2019,12,All Other Feedstock,161924849,D4,2019-4
+4,Non-ester Renewable Diesel (EV 1.7),2019,12,Biogenic Waste Oils/Fats/Greases,412508781,D4,2019-4
+4,Non-ester Renewable Diesel (EV 1.7),2019,12,Soybean Oil,132020257,D4,2019-4
+4,Non-ester Renewable Diesel (EV 1.7),2020,12,All Other Feedstock,559108075,D4,2020-4
+4,Non-ester Renewable Diesel (EV 1.7),2020,12,All Other Feedstock,104469820,D4,2020-4
+4,Non-ester Renewable Diesel (EV 1.7),2020,12,All Other Feedstock,12918615,D4,2020-4
+4,Non-ester Renewable Diesel (EV 1.7),2020,12,All Other Feedstock,10444815,D4,2020-4
+4,Non-ester Renewable Diesel (EV 1.7),2020,12,All Other Feedstock,138539191,D4,2020-4
+4,Non-ester Renewable Diesel (EV 1.7),2020,12,Biogenic Waste Oils/Fats/Greases,447326713,D4,2020-4
+4,Non-ester Renewable Diesel (EV 1.7),2020,12,Soybean Oil,153044762,D4,2020-4
+4,Non-ester Renewable Diesel (EV 1.7),2021,12,All Other Feedstock,534873924,D4,2021-4
+4,Non-ester Renewable Diesel (EV 1.7),2021,12,All Other Feedstock,76776213,D4,2021-4
+4,Non-ester Renewable Diesel (EV 1.7),2021,12,All Other Feedstock,15259330,D4,2021-4
+4,Non-ester Renewable Diesel (EV 1.7),2021,12,All Other Feedstock,29857681,D4,2021-4
+4,Non-ester Renewable Diesel (EV 1.7),2021,12,All Other Feedstock,20058080,D4,2021-4
+4,Non-ester Renewable Diesel (EV 1.7),2021,12,All Other Feedstock,50403816,D4,2021-4
+4,Non-ester Renewable Diesel (EV 1.7),2021,12,All Other Feedstock,185169414,D4,2021-4
+4,Non-ester Renewable Diesel (EV 1.7),2021,12,All Other Feedstock,131676945,D4,2021-4
+4,Non-ester Renewable Diesel (EV 1.7),2021,12,All Other Feedstock,9482918,D4,2021-4
+4,Non-ester Renewable Diesel (EV 1.7),2021,12,Biogenic Waste Oils/Fats/Greases,619452148,D4,2021-4
+4,Non-ester Renewable Diesel (EV 1.7),2021,12,Soybean Oil,291804284,D4,2021-4
+4,Non-ester Renewable Diesel (EV 1.7),2022,12,All Other Feedstock,577957479,D4,2022-4
+4,Non-ester Renewable Diesel (EV 1.7),2022,12,All Other Feedstock,34934302,D4,2022-4
+4,Non-ester Renewable Diesel (EV 1.7),2022,12,All Other Feedstock,3608627,D4,2022-4
+4,Non-ester Renewable Diesel (EV 1.7),2022,12,All Other Feedstock,14314818,D4,2022-4
+4,Non-ester Renewable Diesel (EV 1.7),2022,12,All Other Feedstock,269482338,D4,2022-4
+4,Non-ester Renewable Diesel (EV 1.7),2022,12,All Other Feedstock,79945196,D4,2022-4
+4,Non-ester Renewable Diesel (EV 1.7),2022,12,All Other Feedstock,307698368,D4,2022-4
+4,Non-ester Renewable Diesel (EV 1.7),2022,12,All Other Feedstock,60194373,D4,2022-4
+4,Non-ester Renewable Diesel (EV 1.7),2022,12,All Other Feedstock,4806907,D4,2022-4
+4,Non-ester Renewable Diesel (EV 1.7),2022,12,Biogenic Waste Oils/Fats/Greases,1096953453,D4,2022-4
+4,Non-ester Renewable Diesel (EV 1.7),2022,12,Soybean Oil,424876063,D4,2022-4
+4,Non-ester Renewable Diesel (EV 1.7),2023,12,All Other Feedstock,344098752,D4,2023-4
+4,Non-ester Renewable Diesel (EV 1.7),2023,12,All Other Feedstock,106078538,D4,2023-4
+4,Non-ester Renewable Diesel (EV 1.7),2023,12,All Other Feedstock,176231356,D4,2023-4
+4,Non-ester Renewable Diesel (EV 1.7),2023,12,All Other Feedstock,156919428,D4,2023-4
+4,Non-ester Renewable Diesel (EV 1.7),2023,12,All Other Feedstock,13564834,D4,2023-4
+4,Non-ester Renewable Diesel (EV 1.7),2023,12,All Other Feedstock,150506500,D4,2023-4
+4,Non-ester Renewable Diesel (EV 1.7),2023,12,All Other Feedstock,290518738,D4,2023-4
+4,Non-ester Renewable Diesel (EV 1.7),2023,12,All Other Feedstock,8746236,D4,2023-4
+4,Non-ester Renewable Diesel (EV 1.7),2023,12,All Other Feedstock,161140164,D4,2023-4
+4,Non-ester Renewable Diesel (EV 1.7),2023,12,All Other Feedstock,4430668,D4,2023-4
+4,Non-ester Renewable Diesel (EV 1.7),2023,12,All Other Feedstock,19419545,D4,2023-4
+4,Non-ester Renewable Diesel (EV 1.7),2023,12,All Other Feedstock,171320471,D4,2023-4
+4,Non-ester Renewable Diesel (EV 1.7),2023,12,All Other Feedstock,123915678,D4,2023-4
+4,Non-ester Renewable Diesel (EV 1.7),2023,12,All Other Feedstock,5472137,D4,2023-4
+4,Non-ester Renewable Diesel (EV 1.7),2023,12,All Other Feedstock,15325048,D4,2023-4
+4,Non-ester Renewable Diesel (EV 1.7),2023,12,All Other Feedstock,5121939,D4,2023-4
+4,Non-ester Renewable Diesel (EV 1.7),2023,12,All Other Feedstock,957855,D4,2023-4
+4,Non-ester Renewable Diesel (EV 1.7),2023,12,All Other Feedstock,101220976,D4,2023-4
+4,Non-ester Renewable Diesel (EV 1.7),2023,12,All Other Feedstock,122432,D4,2023-4
+4,Non-ester Renewable Diesel (EV 1.7),2023,12,Biogenic Waste Oils/Fats/Greases,1423207106,D4,2023-4
+4,Non-ester Renewable Diesel (EV 1.7),2023,12,Soybean Oil,498181952,D4,2023-4
+4,Non-ester Renewable Diesel (EV 1.7),2024,12,All Other Feedstock,57284467,D4,2024-4
+4,Non-ester Renewable Diesel (EV 1.7),2024,12,All Other Feedstock,147686296,D4,2024-4
+4,Non-ester Renewable Diesel (EV 1.7),2024,12,All Other Feedstock,424461898,D4,2024-4
+4,Non-ester Renewable Diesel (EV 1.7),2024,12,All Other Feedstock,14157861,D4,2024-4
+4,Non-ester Renewable Diesel (EV 1.7),2024,12,All Other Feedstock,30294023,D4,2024-4
+4,Non-ester Renewable Diesel (EV 1.7),2024,12,All Other Feedstock,208902175,D4,2024-4
+4,Non-ester Renewable Diesel (EV 1.7),2024,12,All Other Feedstock,462418224,D4,2024-4
+4,Non-ester Renewable Diesel (EV 1.7),2024,12,All Other Feedstock,35094930,D4,2024-4
+4,Non-ester Renewable Diesel (EV 1.7),2024,12,All Other Feedstock,35340764,D4,2024-4
+4,Non-ester Renewable Diesel (EV 1.7),2024,12,All Other Feedstock,69386532,D4,2024-4
+4,Non-ester Renewable Diesel (EV 1.7),2024,12,All Other Feedstock,30547165,D4,2024-4
+4,Non-ester Renewable Diesel (EV 1.7),2024,12,All Other Feedstock,15628066,D4,2024-4
+4,Non-ester Renewable Diesel (EV 1.7),2024,12,All Other Feedstock,212439732,D4,2024-4
+4,Non-ester Renewable Diesel (EV 1.7),2024,12,All Other Feedstock,95873710,D4,2024-4
+4,Non-ester Renewable Diesel (EV 1.7),2024,12,All Other Feedstock,3555448,D4,2024-4
+4,Non-ester Renewable Diesel (EV 1.7),2024,12,All Other Feedstock,5122998,D4,2024-4
+4,Non-ester Renewable Diesel (EV 1.7),2024,12,All Other Feedstock,44927232,D4,2024-4
+4,Non-ester Renewable Diesel (EV 1.7),2024,12,All Other Feedstock,11573770,D4,2024-4
+4,Non-ester Renewable Diesel (EV 1.7),2024,12,All Other Feedstock,422703492,D4,2024-4
+4,Non-ester Renewable Diesel (EV 1.7),2024,12,All Other Feedstock,128798,D4,2024-4
+4,Non-ester Renewable Diesel (EV 1.7),2024,12,Biogenic Waste Oils/Fats/Greases,1937377745,D4,2024-4
+4,Non-ester Renewable Diesel (EV 1.7),2024,12,Soybean Oil,800375659,D4,2024-4
+4,Non-ester Renewable Diesel (EV 1.7),2025,12,All Other Feedstock,57801523,D4,2025-4
+4,Non-ester Renewable Diesel (EV 1.7),2025,12,All Other Feedstock,146918655,D4,2025-4
+4,Non-ester Renewable Diesel (EV 1.7),2025,12,All Other Feedstock,364512944,D4,2025-4
+4,Non-ester Renewable Diesel (EV 1.7),2025,12,All Other Feedstock,7045531,D4,2025-4
+4,Non-ester Renewable Diesel (EV 1.7),2025,12,All Other Feedstock,274931225,D4,2025-4
+4,Non-ester Renewable Diesel (EV 1.7),2025,12,All Other Feedstock,555547265,D4,2025-4
+4,Non-ester Renewable Diesel (EV 1.7),2025,12,All Other Feedstock,86124374,D4,2025-4
+4,Non-ester Renewable Diesel (EV 1.7),2025,12,All Other Feedstock,60018633,D4,2025-4
+4,Non-ester Renewable Diesel (EV 1.7),2025,12,All Other Feedstock,47820612,D4,2025-4
+4,Non-ester Renewable Diesel (EV 1.7),2025,12,All Other Feedstock,72226420,D4,2025-4
+4,Non-ester Renewable Diesel (EV 1.7),2025,12,All Other Feedstock,38202284,D4,2025-4
+4,Non-ester Renewable Diesel (EV 1.7),2025,12,All Other Feedstock,5749710,D4,2025-4
+4,Non-ester Renewable Diesel (EV 1.7),2025,12,All Other Feedstock,216920521,D4,2025-4
+4,Non-ester Renewable Diesel (EV 1.7),2025,12,All Other Feedstock,73852844,D4,2025-4
+4,Non-ester Renewable Diesel (EV 1.7),2025,12,All Other Feedstock,3748942,D4,2025-4
+4,Non-ester Renewable Diesel (EV 1.7),2025,12,All Other Feedstock,1962489,D4,2025-4
+4,Non-ester Renewable Diesel (EV 1.7),2025,12,All Other Feedstock,8219185,D4,2025-4
+4,Non-ester Renewable Diesel (EV 1.7),2025,12,All Other Feedstock,4994592,D4,2025-4
+4,Non-ester Renewable Diesel (EV 1.7),2025,12,All Other Feedstock,19024381,D4,2025-4
+4,Non-ester Renewable Diesel (EV 1.7),2025,12,All Other Feedstock,164168711,D4,2025-4
+4,Non-ester Renewable Diesel (EV 1.7),2025,12,All Other Feedstock,229339616,D4,2025-4
+4,Non-ester Renewable Diesel (EV 1.7),2025,12,Biogenic Waste Oils/Fats/Greases,1647608121,D4,2025-4
+4,Non-ester Renewable Diesel (EV 1.7),2025,12,Soybean Oil,504223721,D4,2025-4
+4,Non-ester Renewable Diesel (EV 1.7),2026,12,All Other Feedstock,123350171,D4,2026-4
+4,Non-ester Renewable Diesel (EV 1.7),2026,12,All Other Feedstock,4320499,D4,2026-4
+4,Non-ester Renewable Diesel (EV 1.7),2026,12,All Other Feedstock,255345431,D4,2026-4
+4,Non-ester Renewable Diesel (EV 1.7),2026,12,All Other Feedstock,411671686,D4,2026-4
+4,Non-ester Renewable Diesel (EV 1.7),2026,12,All Other Feedstock,3045858,D4,2026-4
+4,Non-ester Renewable Diesel (EV 1.7),2026,12,All Other Feedstock,20357972,D4,2026-4
+4,Non-ester Renewable Diesel (EV 1.7),2026,12,All Other Feedstock,662970337,D4,2026-4
+4,Non-ester Renewable Diesel (EV 1.7),2026,12,All Other Feedstock,84432423,D4,2026-4
+4,Non-ester Renewable Diesel (EV 1.7),2026,12,All Other Feedstock,11378869,D4,2026-4
+4,Non-ester Renewable Diesel (EV 1.7),2026,12,All Other Feedstock,107352461,D4,2026-4
+4,Non-ester Renewable Diesel (EV 1.7),2026,12,All Other Feedstock,91680166,D4,2026-4
+4,Non-ester Renewable Diesel (EV 1.7),2026,12,All Other Feedstock,36196121,D4,2026-4
+4,Non-ester Renewable Diesel (EV 1.7),2026,12,All Other Feedstock,370393328,D4,2026-4
+4,Non-ester Renewable Diesel (EV 1.7),2026,12,All Other Feedstock,252841,D4,2026-4
+4,Non-ester Renewable Diesel (EV 1.7),2026,12,All Other Feedstock,25805292,D4,2026-4
+4,Non-ester Renewable Diesel (EV 1.7),2026,12,All Other Feedstock,16918446,D4,2026-4
+4,Non-ester Renewable Diesel (EV 1.7),2026,12,All Other Feedstock,50926969,D4,2026-4
+4,Non-ester Renewable Diesel (EV 1.7),2026,12,All Other Feedstock,224754822,D4,2026-4
+4,Non-ester Renewable Diesel (EV 1.7),2026,12,Biogenic Waste Oils/Fats/Greases,1416563267,D4,2026-4
+4,Non-ester Renewable Diesel (EV 1.7),2026,12,Soybean Oil,628711840,D4,2026-4
+4,Renewable Heating Oil (EV 1.6),2019,12,All Other Feedstock,7704,D4,2019-4
+4,Renewable Heating Oil (EV 1.6),2020,12,All Other Feedstock,9384,D4,2020-4
+4,Renewable Heating Oil (EV 1.6),2021,12,All Other Feedstock,632688,D4,2021-4
+4,Renewable Heating Oil (EV 1.6),2022,12,All Other Feedstock,13963,D4,2022-4
+4,Renewable Heating Oil (EV 1.6),2022,12,All Other Feedstock,536237,D4,2022-4
+4,Renewable Heating Oil (EV 1.6),2023,12,All Other Feedstock,31631,D4,2023-4
+4,Renewable Heating Oil (EV 1.6),2023,12,All Other Feedstock,1085716,D4,2023-4
+4,Renewable Heating Oil (EV 1.6),2023,12,All Other Feedstock,74890,D4,2023-4
+4,Renewable Heating Oil (EV 1.6),2023,12,All Other Feedstock,5801,D4,2023-4
+4,Renewable Heating Oil (EV 1.6),2023,12,All Other Feedstock,11443,D4,2023-4
+4,Renewable Heating Oil (EV 1.6),2024,12,All Other Feedstock,27184,D4,2024-4
+4,Renewable Heating Oil (EV 1.6),2024,12,All Other Feedstock,90186,D4,2024-4
+4,Renewable Heating Oil (EV 1.6),2024,12,All Other Feedstock,40625,D4,2024-4
+4,Renewable Jet Fuel (EV 1.0),2016,12,All Other Feedstock,1082749,D4,2016-4
+4,Renewable Jet Fuel (EV 1.0),2016,12,All Other Feedstock,77322,D4,2016-4
+4,Renewable Jet Fuel (EV 1.6),2016,12,All Other Feedstock,1253834,D4,2016-4
+4,Renewable Jet Fuel (EV 1.6),2017,12,All Other Feedstock,2501099,D4,2017-4
+4,Renewable Jet Fuel (EV 1.6),2017,12,All Other Feedstock,236528,D4,2017-4
+4,Renewable Jet Fuel (EV 1.6),2018,12,All Other Feedstock,2925086,D4,2018-4
+4,Renewable Jet Fuel (EV 1.6),2019,12,All Other Feedstock,3885925,D4,2019-4
+4,Renewable Jet Fuel (EV 1.6),2020,12,All Other Feedstock,1380243,D4,2020-4
+4,Renewable Jet Fuel (EV 1.6),2020,12,All Other Feedstock,1473557,D4,2020-4
+4,Renewable Jet Fuel (EV 1.6),2020,12,All Other Feedstock,4519640,D4,2020-4
+4,Renewable Jet Fuel (EV 1.6),2021,12,All Other Feedstock,6138752,D4,2021-4
+4,Renewable Jet Fuel (EV 1.6),2021,12,All Other Feedstock,1989366,D4,2021-4
+4,Renewable Jet Fuel (EV 1.6),2022,12,All Other Feedstock,5772709,D4,2022-4
+4,Renewable Jet Fuel (EV 1.6),2022,12,All Other Feedstock,12682785,D4,2022-4
+4,Renewable Jet Fuel (EV 1.6),2022,12,All Other Feedstock,6856311,D4,2022-4
+4,Renewable Jet Fuel (EV 1.6),2023,12,All Other Feedstock,4568719,D4,2023-4
+4,Renewable Jet Fuel (EV 1.6),2023,12,All Other Feedstock,4086119,D4,2023-4
+4,Renewable Jet Fuel (EV 1.6),2023,12,All Other Feedstock,185258,D4,2023-4
+4,Renewable Jet Fuel (EV 1.6),2023,12,All Other Feedstock,637957,D4,2023-4
+4,Renewable Jet Fuel (EV 1.6),2023,12,All Other Feedstock,19654387,D4,2023-4
+4,Renewable Jet Fuel (EV 1.6),2023,12,All Other Feedstock,6320,D4,2023-4
+4,Renewable Jet Fuel (EV 1.6),2023,12,All Other Feedstock,3079394,D4,2023-4
+4,Renewable Jet Fuel (EV 1.6),2023,12,All Other Feedstock,6941499,D4,2023-4
+4,Renewable Jet Fuel (EV 1.6),2024,12,All Other Feedstock,136077838,D4,2024-4
+4,Renewable Jet Fuel (EV 1.6),2024,12,All Other Feedstock,3210636,D4,2024-4
+4,Renewable Jet Fuel (EV 1.6),2024,12,All Other Feedstock,9814928,D4,2024-4
+4,Renewable Jet Fuel (EV 1.6),2024,12,All Other Feedstock,6091837,D4,2024-4
+4,Renewable Jet Fuel (EV 1.6),2024,12,All Other Feedstock,1043272,D4,2024-4
+4,Renewable Jet Fuel (EV 1.6),2024,12,All Other Feedstock,5451583,D4,2024-4
+4,Renewable Jet Fuel (EV 1.6),2024,12,All Other Feedstock,640330,D4,2024-4
+4,Renewable Jet Fuel (EV 1.6),2024,12,All Other Feedstock,1265010,D4,2024-4
+4,Renewable Jet Fuel (EV 1.6),2024,12,All Other Feedstock,15308858,D4,2024-4
+4,Renewable Jet Fuel (EV 1.6),2024,12,All Other Feedstock,18691,D4,2024-4
+4,Renewable Jet Fuel (EV 1.6),2025,12,All Other Feedstock,356688819,D4,2025-4
+4,Renewable Jet Fuel (EV 1.6),2025,12,All Other Feedstock,23896763,D4,2025-4
+4,Renewable Jet Fuel (EV 1.6),2025,12,All Other Feedstock,6086153,D4,2025-4
+4,Renewable Jet Fuel (EV 1.6),2025,12,All Other Feedstock,1803744,D4,2025-4
+4,Renewable Jet Fuel (EV 1.6),2025,12,All Other Feedstock,49667760,D4,2025-4
+4,Renewable Jet Fuel (EV 1.6),2025,12,All Other Feedstock,11563793,D4,2025-4
+4,Renewable Jet Fuel (EV 1.6),2025,12,All Other Feedstock,1574089,D4,2025-4
+4,Renewable Jet Fuel (EV 1.6),2025,12,All Other Feedstock,9084502,D4,2025-4
+4,Renewable Jet Fuel (EV 1.6),2026,12,All Other Feedstock,306553953,D4,2026-4
+4,Renewable Jet Fuel (EV 1.6),2026,12,All Other Feedstock,40474038,D4,2026-4
+4,Renewable Jet Fuel (EV 1.6),2026,12,All Other Feedstock,62669706,D4,2026-4
+4,Renewable Jet Fuel (EV 1.6),2026,12,All Other Feedstock,602,D4,2026-4
+4,Renewable Jet Fuel (EV 1.6),2026,12,All Other Feedstock,10137581,D4,2026-4
+5,"Biogas (77,000 Btu LHV/1 gallon)",2011,12,Landfills,1423894,D5,2011-5
+5,"Biogas (77,000 Btu LHV/1 gallon)",2012,12,All Other Feedstock,125696,D5,2012-5
+5,"Biogas (77,000 Btu LHV/1 gallon)",2012,12,All Other Feedstock,27211,D5,2012-5
+5,"Biogas (77,000 Btu LHV/1 gallon)",2012,12,Landfills,2729102,D5,2012-5
+5,"Biogas (77,000 Btu LHV/1 gallon)",2013,12,All Other Feedstock,645013,D5,2013-5
+5,"Biogas (77,000 Btu LHV/1 gallon)",2013,12,All Other Feedstock,31994,D5,2013-5
+5,"Biogas (77,000 Btu LHV/1 gallon)",2013,12,Landfills,25257806,D5,2013-5
+5,"Biogas (77,000 Btu LHV/1 gallon)",2014,12,All Other Feedstock,204397,D5,2014-5
+5,"Biogas (77,000 Btu LHV/1 gallon)",2014,12,All Other Feedstock,30788,D5,2014-5
+5,"Biogas (77,000 Btu LHV/1 gallon)",2014,12,Landfills,20117506,D5,2014-5
+5,LPG (EV 1.1),2018,12,All Other Feedstock,726068,D5,2018-5
+5,LPG (EV 1.1),2019,12,All Other Feedstock,4630318,D5,2019-5
+5,LPG (EV 1.1),2020,12,All Other Feedstock,4737438,D5,2020-5
+5,LPG (EV 1.1),2021,12,All Other Feedstock,5049347,D5,2021-5
+5,LPG (EV 1.1),2022,12,All Other Feedstock,872696,D5,2022-5
+5,LPG (EV 1.1),2022,12,All Other Feedstock,4061079,D5,2022-5
+5,LPG (EV 1.1),2023,12,All Other Feedstock,1689564,D5,2023-5
+5,LPG (EV 1.1),2023,12,All Other Feedstock,3501818,D5,2023-5
+5,LPG (EV 1.1),2024,12,All Other Feedstock,356251,D5,2024-5
+5,LPG (EV 1.1),2024,12,All Other Feedstock,651462,D5,2024-5
+5,LPG (EV 1.1),2024,12,All Other Feedstock,15069,D5,2024-5
+5,LPG (EV 1.1),2025,12,All Other Feedstock,2058999,D5,2025-5
+5,LPG (EV 1.1),2025,12,All Other Feedstock,1545747,D5,2025-5
+5,LPG (EV 1.1),2025,12,All Other Feedstock,2409,D5,2025-5
+5,LPG (EV 1.1),2026,12,All Other Feedstock,3868,D5,2026-5
+5,LPG (EV 1.1),2026,12,All Other Feedstock,5578668,D5,2026-5
+5,LPG (EV 1.1),2026,12,All Other Feedstock,788517,D5,2026-5
+5,LPG (EV 1.1),2026,12,All Other Feedstock,297,D5,2026-5
+5,LPG (EV 1.1),2026,12,All Other Feedstock,11672,D5,2026-5
+5,Non-cellulosic Ethanol (EV 1.0),2010,12,Non-Cellulosic Portions of Separated Food Wastes,4043017,D5,2010-5
+5,Non-cellulosic Ethanol (EV 1.0),2011,12,Non-Cellulosic Portions of Separated Food Wastes,21323017,D5,2011-5
+5,Non-cellulosic Ethanol (EV 1.0),2011,12,Sugarcane,172425788,D5,2011-5
+5,Non-cellulosic Ethanol (EV 1.0),2012,12,Non-Cellulosic Portions of Separated Food Wastes,27668581,D5,2012-5
+5,Non-cellulosic Ethanol (EV 1.0),2012,12,Sugarcane,575793102,D5,2012-5
+5,Non-cellulosic Ethanol (EV 1.0),2013,12,Non-Cellulosic Portions of Separated Food Wastes,22937389,D5,2013-5
+5,Non-cellulosic Ethanol (EV 1.0),2013,12,Sugarcane,435313268,D5,2013-5
+5,Non-cellulosic Ethanol (EV 1.0),2014,12,Non-Cellulosic Portions of Separated Food Wastes,25823548,D5,2014-5
+5,Non-cellulosic Ethanol (EV 1.0),2014,12,Sugarcane,64474655,D5,2014-5
+5,Non-cellulosic Ethanol (EV 1.0),2015,12,Non-Cellulosic Portions of Separated Food Wastes,24830834,D5,2015-5
+5,Non-cellulosic Ethanol (EV 1.0),2015,12,Sugarcane,88954450,D5,2015-5
+5,Non-cellulosic Ethanol (EV 1.0),2016,12,Non-Cellulosic Portions of Separated Food Wastes,27055246,D5,2016-5
+5,Non-cellulosic Ethanol (EV 1.0),2016,12,Sugarcane,34404034,D5,2016-5
+5,Non-cellulosic Ethanol (EV 1.0),2017,12,Non-Cellulosic Portions of Separated Food Wastes,25503257,D5,2017-5
+5,Non-cellulosic Ethanol (EV 1.0),2017,12,Sugarcane,73889090,D5,2017-5
+5,Non-cellulosic Ethanol (EV 1.0),2018,12,Non-Cellulosic Portions of Separated Food Wastes,24713691,D5,2018-5
+5,Non-cellulosic Ethanol (EV 1.0),2018,12,Sugarcane,77668319,D5,2018-5
+5,Non-cellulosic Ethanol (EV 1.0),2019,12,Non-Cellulosic Portions of Separated Food Wastes,23892135,D5,2019-5
+5,Non-cellulosic Ethanol (EV 1.0),2019,12,Sugarcane,195603169,D5,2019-5
+5,Non-cellulosic Ethanol (EV 1.0),2020,12,Non-Cellulosic Portions of Separated Food Wastes,23451877,D5,2020-5
+5,Non-cellulosic Ethanol (EV 1.0),2020,12,Sugarcane,185186372,D5,2020-5
+5,Non-cellulosic Ethanol (EV 1.0),2021,12,Non-Cellulosic Portions of Separated Food Wastes,26071610,D5,2021-5
+5,Non-cellulosic Ethanol (EV 1.0),2021,12,Sugarcane,59514391,D5,2021-5
+5,Non-cellulosic Ethanol (EV 1.0),2022,12,Non-Cellulosic Portions of Separated Food Wastes,28925143,D5,2022-5
+5,Non-cellulosic Ethanol (EV 1.0),2022,12,Sugarcane,80546883,D5,2022-5
+5,Non-cellulosic Ethanol (EV 1.0),2023,12,Non-Cellulosic Portions of Separated Food Wastes,29934816,D5,2023-5
+5,Non-cellulosic Ethanol (EV 1.0),2023,12,Sugarcane,21239003,D5,2023-5
+5,Non-cellulosic Ethanol (EV 1.0),2024,12,Non-Cellulosic Portions of Separated Food Wastes,28685489,D5,2024-5
+5,Non-cellulosic Ethanol (EV 1.0),2025,12,Non-Cellulosic Portions of Separated Food Wastes,48891209,D5,2025-5
+5,Non-cellulosic Ethanol (EV 1.0),2026,12,Non-Cellulosic Portions of Separated Food Wastes,26570056,D5,2026-5
+5,Non-ester Renewable Diesel (EV 1.6),2010,12,All Other Feedstock,8280103,D5,2010-5
+5,Non-ester Renewable Diesel (EV 1.6),2011,12,All Other Feedstock,19493670,D5,2011-5
+5,Non-ester Renewable Diesel (EV 1.6),2012,12,All Other Feedstock,3467654,D5,2012-5
+5,Non-ester Renewable Diesel (EV 1.6),2013,12,All Other Feedstock,18579,D5,2013-5
+5,Non-ester Renewable Diesel (EV 1.6),2014,12,All Other Feedstock,480,D5,2014-5
+5,Non-ester Renewable Diesel (EV 1.7),2010,12,All Other Feedstock,2138488,D5,2010-5
+5,Non-ester Renewable Diesel (EV 1.7),2010,12,All Other Feedstock,2352855,D5,2010-5
+5,Non-ester Renewable Diesel (EV 1.7),2011,12,All Other Feedstock,3065931,D5,2011-5
+5,Non-ester Renewable Diesel (EV 1.7),2011,12,All Other Feedstock,4645341,D5,2011-5
+5,Non-ester Renewable Diesel (EV 1.7),2012,12,All Other Feedstock,5058910,D5,2012-5
+5,Non-ester Renewable Diesel (EV 1.7),2012,12,All Other Feedstock,12006309,D5,2012-5
+5,Non-ester Renewable Diesel (EV 1.7),2013,12,All Other Feedstock,6010902,D5,2013-5
+5,Non-ester Renewable Diesel (EV 1.7),2013,12,All Other Feedstock,64143000,D5,2013-5
+5,Non-ester Renewable Diesel (EV 1.7),2014,12,All Other Feedstock,7376726,D5,2014-5
+5,Non-ester Renewable Diesel (EV 1.7),2014,12,All Other Feedstock,7251322,D5,2014-5
+5,Non-ester Renewable Diesel (EV 1.7),2015,12,All Other Feedstock,6667231,D5,2015-5
+5,Non-ester Renewable Diesel (EV 1.7),2015,12,All Other Feedstock,1798392,D5,2015-5
+5,Non-ester Renewable Diesel (EV 1.7),2016,12,All Other Feedstock,7932226,D5,2016-5
+5,Non-ester Renewable Diesel (EV 1.7),2017,12,All Other Feedstock,8750305,D5,2017-5
+5,Non-ester Renewable Diesel (EV 1.7),2018,12,All Other Feedstock,36890061,D5,2018-5
+5,Non-ester Renewable Diesel (EV 1.7),2018,12,All Other Feedstock,3243354,D5,2018-5
+5,Non-ester Renewable Diesel (EV 1.7),2019,12,All Other Feedstock,52272024,D5,2019-5
+5,Non-ester Renewable Diesel (EV 1.7),2019,12,All Other Feedstock,5925890,D5,2019-5
+5,Non-ester Renewable Diesel (EV 1.7),2019,12,All Other Feedstock,101567,D5,2019-5
+5,Non-ester Renewable Diesel (EV 1.7),2020,12,All Other Feedstock,53412723,D5,2020-5
+5,Non-ester Renewable Diesel (EV 1.7),2020,12,All Other Feedstock,21524951,D5,2020-5
+5,Non-ester Renewable Diesel (EV 1.7),2020,12,All Other Feedstock,3681746,D5,2020-5
+5,Non-ester Renewable Diesel (EV 1.7),2020,12,All Other Feedstock,6547265,D5,2020-5
+5,Non-ester Renewable Diesel (EV 1.7),2020,12,All Other Feedstock,847671,D5,2020-5
+5,Non-ester Renewable Diesel (EV 1.7),2021,12,All Other Feedstock,54467956,D5,2021-5
+5,Non-ester Renewable Diesel (EV 1.7),2021,12,All Other Feedstock,17744040,D5,2021-5
+5,Non-ester Renewable Diesel (EV 1.7),2021,12,All Other Feedstock,9352242,D5,2021-5
+5,Non-ester Renewable Diesel (EV 1.7),2021,12,All Other Feedstock,24591942,D5,2021-5
+5,Non-ester Renewable Diesel (EV 1.7),2022,12,All Other Feedstock,18354777,D5,2022-5
+5,Non-ester Renewable Diesel (EV 1.7),2022,12,All Other Feedstock,406062,D5,2022-5
+5,Non-ester Renewable Diesel (EV 1.7),2022,12,All Other Feedstock,31461767,D5,2022-5
+5,Non-ester Renewable Diesel (EV 1.7),2022,12,All Other Feedstock,46020872,D5,2022-5
+5,Non-ester Renewable Diesel (EV 1.7),2022,12,All Other Feedstock,32900538,D5,2022-5
+5,Non-ester Renewable Diesel (EV 1.7),2023,12,All Other Feedstock,6986872,D5,2023-5
+5,Non-ester Renewable Diesel (EV 1.7),2023,12,All Other Feedstock,40120164,D5,2023-5
+5,Non-ester Renewable Diesel (EV 1.7),2023,12,All Other Feedstock,47866516,D5,2023-5
+5,Non-ester Renewable Diesel (EV 1.7),2023,12,All Other Feedstock,6973505,D5,2023-5
+5,Non-ester Renewable Diesel (EV 1.7),2023,12,All Other Feedstock,20643512,D5,2023-5
+5,Non-ester Renewable Diesel (EV 1.7),2023,12,All Other Feedstock,73464,D5,2023-5
+5,Non-ester Renewable Diesel (EV 1.7),2023,12,All Other Feedstock,9857,D5,2023-5
+5,Non-ester Renewable Diesel (EV 1.7),2024,12,All Other Feedstock,54130,D5,2024-5
+5,Non-ester Renewable Diesel (EV 1.7),2024,12,All Other Feedstock,3547846,D5,2024-5
+5,Non-ester Renewable Diesel (EV 1.7),2024,12,All Other Feedstock,110403885,D5,2024-5
+5,Non-ester Renewable Diesel (EV 1.7),2024,12,All Other Feedstock,40751,D5,2024-5
+5,Non-ester Renewable Diesel (EV 1.7),2024,12,All Other Feedstock,403519,D5,2024-5
+5,Non-ester Renewable Diesel (EV 1.7),2025,12,All Other Feedstock,263944,D5,2025-5
+5,Non-ester Renewable Diesel (EV 1.7),2025,12,All Other Feedstock,10940926,D5,2025-5
+5,Non-ester Renewable Diesel (EV 1.7),2025,12,All Other Feedstock,30122573,D5,2025-5
+5,Non-ester Renewable Diesel (EV 1.7),2025,12,All Other Feedstock,1992645,D5,2025-5
+5,Non-ester Renewable Diesel (EV 1.7),2025,12,All Other Feedstock,27383652,D5,2025-5
+5,Non-ester Renewable Diesel (EV 1.7),2026,12,All Other Feedstock,91141544,D5,2026-5
+5,Non-ester Renewable Diesel (EV 1.7),2026,12,All Other Feedstock,6902409,D5,2026-5
+5,Non-ester Renewable Diesel (EV 1.7),2026,12,All Other Feedstock,2133217,D5,2026-5
+5,Renewable Compressed Natural Gas,2014,12,Biogas from waste digesters,6344,D5,2014-5
+5,Renewable Compressed Natural Gas,2015,12,Biogas from waste digesters,5022,D5,2015-5
+5,Renewable Compressed Natural Gas,2017,12,Biogas from waste digesters,2018098,D5,2017-5
+5,Renewable Compressed Natural Gas,2018,12,Biogas from waste digesters,1160742,D5,2018-5
+5,Renewable Compressed Natural Gas,2019,12,Biogas from waste digesters,83027,D5,2019-5
+5,Renewable Compressed Natural Gas,2020,12,Biogas from waste digesters,85371,D5,2020-5
+5,Renewable Compressed Natural Gas,2021,12,Biogas from waste digesters,1659418,D5,2021-5
+5,Renewable Compressed Natural Gas,2022,12,Biogas from waste digesters,1053739,D5,2022-5
+5,Renewable Compressed Natural Gas,2023,12,Biogas from waste digesters,1553570,D5,2023-5
+5,Renewable Compressed Natural Gas,2024,12,Biogas from waste digesters,1252569,D5,2024-5
+5,Renewable Compressed Natural Gas,2025,12,Biogas from waste digesters,14085,D5,2025-5
+5,Renewable Compressed Natural Gas - CNG,2025,12,All Other Feedstock,616787,D5,2025-5
+5,Renewable Compressed Natural Gas - CNG,2026,12,All Other Feedstock,804667,D5,2026-5
+5,Renewable Heating Oil (EV 1.6),2010,12,Non-Cellulosic Portions of Separated Food Wastes,11797169,D5,2010-5
+5,Renewable Heating Oil (EV 1.6),2011,12,Non-Cellulosic Portions of Separated Food Wastes,6180377,D5,2011-5
+5,Renewable Heating Oil (EV 1.6),2012,12,Non-Cellulosic Portions of Separated Food Wastes,196124,D5,2012-5
+5,Renewable Heating Oil (EV 1.6),2014,12,Non-Cellulosic Portions of Separated Food Wastes,113884,D5,2014-5
+5,Renewable Heating Oil (EV 1.6),2015,12,Non-Cellulosic Portions of Separated Food Wastes,847149,D5,2015-5
+5,Renewable Heating Oil (EV 1.6),2016,12,Non-Cellulosic Portions of Separated Food Wastes,1544722,D5,2016-5
+5,Renewable Heating Oil (EV 1.6),2017,12,Non-Cellulosic Portions of Separated Food Wastes,1956751,D5,2017-5
+5,Renewable Heating Oil (EV 1.6),2018,12,Non-Cellulosic Portions of Separated Food Wastes,2822612,D5,2018-5
+5,Renewable Heating Oil (EV 1.6),2019,12,Non-Cellulosic Portions of Separated Food Wastes,3276020,D5,2019-5
+5,Renewable Heating Oil (EV 1.6),2020,12,Non-Cellulosic Portions of Separated Food Wastes,2868136,D5,2020-5
+5,Renewable Heating Oil (EV 1.6),2021,12,Non-Cellulosic Portions of Separated Food Wastes,2160903,D5,2021-5
+5,Renewable Heating Oil (EV 1.6),2022,12,Non-Cellulosic Portions of Separated Food Wastes,3042574,D5,2022-5
+5,Renewable Heating Oil (EV 1.6),2023,12,Non-Cellulosic Portions of Separated Food Wastes,3984191,D5,2023-5
+5,Renewable Heating Oil (EV 1.6),2024,12,Non-Cellulosic Portions of Separated Food Wastes,4449630,D5,2024-5
+5,Renewable Heating Oil (EV 1.6),2025,12,Non-Cellulosic Portions of Separated Food Wastes,3616032,D5,2025-5
+5,Renewable Heating Oil (EV 1.6),2026,12,Non-Cellulosic Portions of Separated Food Wastes,3508227,D5,2026-5
+5,Renewable Naphtha (EV 1.4),2019,12,All Other Feedstock,3466307,D5,2019-5
+5,Renewable Naphtha (EV 1.4),2020,12,All Other Feedstock,4749675,D5,2020-5
+5,Renewable Naphtha (EV 1.4),2021,12,All Other Feedstock,4913953,D5,2021-5
+5,Renewable Naphtha (EV 1.4),2022,12,All Other Feedstock,2269402,D5,2022-5
+5,Renewable Naphtha (EV 1.4),2023,12,All Other Feedstock,141662,D5,2023-5
+5,Renewable Naphtha (EV 1.4),2023,12,All Other Feedstock,1058116,D5,2023-5
+5,Renewable Naphtha (EV 1.4),2024,12,All Other Feedstock,269973,D5,2024-5
+5,Renewable Naphtha (EV 1.4),2024,12,All Other Feedstock,425506,D5,2024-5
+5,Renewable Naphtha (EV 1.4),2024,12,All Other Feedstock,4374459,D5,2024-5
+5,Renewable Naphtha (EV 1.4),2024,12,All Other Feedstock,23629,D5,2024-5
+5,Renewable Naphtha (EV 1.4),2024,12,All Other Feedstock,970506,D5,2024-5
+5,Renewable Naphtha (EV 1.4),2024,12,All Other Feedstock,22889242,D5,2024-5
+5,Renewable Naphtha (EV 1.4),2024,12,All Other Feedstock,3226354,D5,2024-5
+5,Renewable Naphtha (EV 1.4),2025,12,All Other Feedstock,833275,D5,2025-5
+5,Renewable Naphtha (EV 1.4),2025,12,All Other Feedstock,1811688,D5,2025-5
+5,Renewable Naphtha (EV 1.4),2025,12,All Other Feedstock,16467099,D5,2025-5
+5,Renewable Naphtha (EV 1.4),2025,12,All Other Feedstock,1206696,D5,2025-5
+5,Renewable Naphtha (EV 1.4),2025,12,All Other Feedstock,77440449,D5,2025-5
+5,Renewable Naphtha (EV 1.4),2025,12,All Other Feedstock,5360134,D5,2025-5
+5,Renewable Naphtha (EV 1.4),2026,12,All Other Feedstock,2498,D5,2026-5
+5,Renewable Naphtha (EV 1.4),2026,12,All Other Feedstock,2231508,D5,2026-5
+5,Renewable Naphtha (EV 1.4),2026,12,All Other Feedstock,345645,D5,2026-5
+5,Renewable Naphtha (EV 1.4),2026,12,All Other Feedstock,11723888,D5,2026-5
+5,Renewable Naphtha (EV 1.4),2026,12,All Other Feedstock,39843911,D5,2026-5
+5,Renewable Naphtha (EV 1.4),2026,12,All Other Feedstock,10154764,D5,2026-5
+5,Renewable Naphtha (EV 1.4),2026,12,All Other Feedstock,5668,D5,2026-5
+5,Renewable Naphtha (EV 1.5),2013,12,All Other Feedstock,418004,D5,2013-5
+5,Renewable Naphtha (EV 1.5),2013,12,Non-Cellulosic Portions of Separated Food Wastes,3048733,D5,2013-5
+5,Renewable Naphtha (EV 1.5),2014,12,All Other Feedstock,8834582,D5,2014-5
+5,Renewable Naphtha (EV 1.5),2014,12,Non-Cellulosic Portions of Separated Food Wastes,9306301,D5,2014-5
+5,Renewable Naphtha (EV 1.5),2015,12,All Other Feedstock,8077064,D5,2015-5
+5,Renewable Naphtha (EV 1.5),2015,12,Non-Cellulosic Portions of Separated Food Wastes,15911301,D5,2015-5
+5,Renewable Naphtha (EV 1.5),2016,12,All Other Feedstock,9398614,D5,2016-5
+5,Renewable Naphtha (EV 1.5),2016,12,Non-Cellulosic Portions of Separated Food Wastes,17768175,D5,2016-5
+5,Renewable Naphtha (EV 1.5),2017,12,All Other Feedstock,8918726,D5,2017-5
+5,Renewable Naphtha (EV 1.5),2017,12,Non-Cellulosic Portions of Separated Food Wastes,22610345,D5,2017-5
+5,Renewable Naphtha (EV 1.5),2018,12,All Other Feedstock,9014106,D5,2018-5
+5,Renewable Naphtha (EV 1.5),2018,12,Distillers corn oil,35732,D5,2018-5
+5,Renewable Naphtha (EV 1.5),2018,12,Non-Cellulosic Portions of Separated Food Wastes,23052096,D5,2018-5
+5,Renewable Naphtha (EV 1.5),2019,12,All Other Feedstock,9309914,D5,2019-5
+5,Renewable Naphtha (EV 1.5),2019,12,Distillers corn oil,50842,D5,2019-5
+5,Renewable Naphtha (EV 1.5),2019,12,Non-Cellulosic Portions of Separated Food Wastes,23732356,D5,2019-5
+5,Renewable Naphtha (EV 1.5),2020,12,All Other Feedstock,3341857,D5,2020-5
+5,Renewable Naphtha (EV 1.5),2020,12,Distillers corn oil,2997841,D5,2020-5
+5,Renewable Naphtha (EV 1.5),2020,12,Non-Cellulosic Portions of Separated Food Wastes,21803658,D5,2020-5
+5,Renewable Naphtha (EV 1.5),2021,12,All Other Feedstock,835976,D5,2021-5
+5,Renewable Naphtha (EV 1.5),2021,12,Distillers corn oil,7850497,D5,2021-5
+5,Renewable Naphtha (EV 1.5),2021,12,Non-Cellulosic Portions of Separated Food Wastes,19662862,D5,2021-5
+5,Renewable Naphtha (EV 1.5),2022,12,All Other Feedstock,3070649,D5,2022-5
+5,Renewable Naphtha (EV 1.5),2022,12,Distillers corn oil,20036632,D5,2022-5
+5,Renewable Naphtha (EV 1.5),2022,12,Non-Cellulosic Portions of Separated Food Wastes,70139049,D5,2022-5
+5,Renewable Naphtha (EV 1.5),2023,12,All Other Feedstock,3320306,D5,2023-5
+5,Renewable Naphtha (EV 1.5),2023,12,All Other Feedstock,583304,D5,2023-5
+5,Renewable Naphtha (EV 1.5),2023,12,All Other Feedstock,14975,D5,2023-5
+5,Renewable Naphtha (EV 1.5),2023,12,All Other Feedstock,1218468,D5,2023-5
+5,Renewable Naphtha (EV 1.5),2023,12,All Other Feedstock,1842339,D5,2023-5
+5,Renewable Naphtha (EV 1.5),2023,12,All Other Feedstock,2756,D5,2023-5
+5,Renewable Naphtha (EV 1.5),2023,12,Distillers corn oil,10487701,D5,2023-5
+5,Renewable Naphtha (EV 1.5),2023,12,Non-Cellulosic Portions of Separated Food Wastes,59828117,D5,2023-5
+5,Renewable Naphtha (EV 1.5),2024,12,All Other Feedstock,3530922,D5,2024-5
+5,Renewable Naphtha (EV 1.5),2024,12,All Other Feedstock,4587649,D5,2024-5
+5,Renewable Naphtha (EV 1.5),2024,12,All Other Feedstock,1187356,D5,2024-5
+5,Renewable Naphtha (EV 1.5),2024,12,All Other Feedstock,4860323,D5,2024-5
+5,Renewable Naphtha (EV 1.5),2024,12,All Other Feedstock,7123,D5,2024-5
+5,Renewable Naphtha (EV 1.5),2024,12,All Other Feedstock,3483,D5,2024-5
+5,Renewable Naphtha (EV 1.5),2024,12,Distillers corn oil,5380124,D5,2024-5
+5,Renewable Naphtha (EV 1.5),2024,12,Non-Cellulosic Portions of Separated Food Wastes,43137131,D5,2024-5
+5,Renewable Naphtha (EV 1.5),2025,12,All Other Feedstock,6336599,D5,2025-5
+5,Renewable Naphtha (EV 1.5),2025,12,All Other Feedstock,2603741,D5,2025-5
+5,Renewable Naphtha (EV 1.5),2025,12,All Other Feedstock,3097941,D5,2025-5
+5,Renewable Naphtha (EV 1.5),2025,12,All Other Feedstock,2828,D5,2025-5
+5,Renewable Naphtha (EV 1.5),2025,12,Distillers corn oil,3622552,D5,2025-5
+5,Renewable Naphtha (EV 1.5),2025,12,Non-Cellulosic Portions of Separated Food Wastes,32497171,D5,2025-5
+5,Renewable Naphtha (EV 1.5),2026,12,All Other Feedstock,3604685,D5,2026-5
+5,Renewable Naphtha (EV 1.5),2026,12,All Other Feedstock,2598303,D5,2026-5
+5,Renewable Naphtha (EV 1.5),2026,12,All Other Feedstock,1849019,D5,2026-5
+5,Renewable Naphtha (EV 1.5),2026,12,All Other Feedstock,640678,D5,2026-5
+5,Renewable Naphtha (EV 1.5),2026,12,Distillers corn oil,3754089,D5,2026-5
+5,Renewable Naphtha (EV 1.5),2026,12,Non-Cellulosic Portions of Separated Food Wastes,23336940,D5,2026-5
+5,Renewable Natural Gas - RNG,2025,12,All Other Feedstock,435391,D5,2025-5
+5,Renewable Natural Gas - RNG,2026,12,All Other Feedstock,430145,D5,2026-5
+6,Biodiesel (EV 1.5),2010,12,All Other Feedstock,18779478,D6,2010-6
+6,Biodiesel (EV 1.5),2011,12,All Other Feedstock,6258577,D6,2011-6
+6,Biodiesel (EV 1.5),2012,12,All Other Feedstock,1118519,D6,2012-6
+6,Biodiesel (EV 1.5),2013,12,All Other Feedstock,55168362,D6,2013-6
+6,Biodiesel (EV 1.5),2014,12,All Other Feedstock,79776819,D6,2014-6
+6,Biodiesel (EV 1.5),2015,12,All Other Feedstock,111679662,D6,2015-6
+6,Biodiesel (EV 1.5),2016,12,All Other Feedstock,169323780,D6,2016-6
+6,Biodiesel (EV 1.5),2018,12,All Other Feedstock,497892,D6,2018-6
+6,Biodiesel (EV 1.5),2019,12,All Other Feedstock,16767,D6,2019-6
+6,Biodiesel (EV 1.5),2023,12,All Other Feedstock,13966250,D6,2023-6
+6,Biodiesel (EV 1.5),2024,12,All Other Feedstock,22758501,D6,2024-6
+6,Biodiesel (EV 1.5),2025,12,All Other Feedstock,153911,D6,2025-6
+6,Butanol (EV 1.3),2013,12,All Other Feedstock,15198,D6,2013-6
+6,Butanol (EV 1.3),2016,12,All Other Feedstock,162942,D6,2016-6
+6,Butanol (EV 1.3),2020,12,All Other Feedstock,572,D6,2020-6
+6,Non-cellulosic Ethanol (EV 1.0),2010,12,All Other Feedstock,6115927,D6,2010-6
+6,Non-cellulosic Ethanol (EV 1.0),2010,12,Feedstock (Not Listed) - Used at a Grandfathered Facility,77752599,D6,2010-6
+6,Non-cellulosic Ethanol (EV 1.0),2010,12,Starch - Corn,6693439845,D6,2010-6
+6,Non-cellulosic Ethanol (EV 1.0),2011,12,All Other Feedstock,19177383,D6,2011-6
+6,Non-cellulosic Ethanol (EV 1.0),2011,12,Feedstock (Not Listed) - Used at a Grandfathered Facility,167472787,D6,2011-6
+6,Non-cellulosic Ethanol (EV 1.0),2011,12,Starch - Corn,13422406950,D6,2011-6
+6,Non-cellulosic Ethanol (EV 1.0),2012,12,All Other Feedstock,23079977,D6,2012-6
+6,Non-cellulosic Ethanol (EV 1.0),2012,12,Feedstock (Not Listed) - Used at a Grandfathered Facility,109961842,D6,2012-6
+6,Non-cellulosic Ethanol (EV 1.0),2012,12,Starch - Corn,12853681263,D6,2012-6
+6,Non-cellulosic Ethanol (EV 1.0),2013,12,All Other Feedstock,22848953,D6,2013-6
+6,Non-cellulosic Ethanol (EV 1.0),2013,12,All Other Feedstock,15750,D6,2013-6
+6,Non-cellulosic Ethanol (EV 1.0),2013,12,Feedstock (Not Listed) - Used at a Grandfathered Facility,130997715,D6,2013-6
+6,Non-cellulosic Ethanol (EV 1.0),2013,12,Grain Sorghum,43714752,D6,2013-6
+6,Non-cellulosic Ethanol (EV 1.0),2013,12,Starch - Corn,12901393766,D6,2013-6
+6,Non-cellulosic Ethanol (EV 1.0),2014,12,All Other Feedstock,32098283,D6,2014-6
+6,Non-cellulosic Ethanol (EV 1.0),2014,12,Feedstock (Not Listed) - Used at a Grandfathered Facility,130889560,D6,2014-6
+6,Non-cellulosic Ethanol (EV 1.0),2014,12,Grain Sorghum,87796546,D6,2014-6
+6,Non-cellulosic Ethanol (EV 1.0),2014,12,Starch - Corn,13771137006,D6,2014-6
+6,Non-cellulosic Ethanol (EV 1.0),2015,12,All Other Feedstock,3984845,D6,2015-6
+6,Non-cellulosic Ethanol (EV 1.0),2015,12,Feedstock (Not Listed) - Used at a Grandfathered Facility,42171839,D6,2015-6
+6,Non-cellulosic Ethanol (EV 1.0),2015,12,Grain Sorghum,21244014,D6,2015-6
+6,Non-cellulosic Ethanol (EV 1.0),2015,12,Starch - Corn,14325918242,D6,2015-6
+6,Non-cellulosic Ethanol (EV 1.0),2016,12,All Other Feedstock,53135349,D6,2016-6
+6,Non-cellulosic Ethanol (EV 1.0),2016,12,Feedstock (Not Listed) - Used at a Grandfathered Facility,188474492,D6,2016-6
+6,Non-cellulosic Ethanol (EV 1.0),2016,12,Grain Sorghum,70124634,D6,2016-6
+6,Non-cellulosic Ethanol (EV 1.0),2016,12,Starch - Corn,14412878820,D6,2016-6
+6,Non-cellulosic Ethanol (EV 1.0),2017,12,All Other Feedstock,28320833,D6,2017-6
+6,Non-cellulosic Ethanol (EV 1.0),2017,12,Feedstock (Not Listed) - Used at a Grandfathered Facility,120577765,D6,2017-6
+6,Non-cellulosic Ethanol (EV 1.0),2017,12,Grain Sorghum,90728468,D6,2017-6
+6,Non-cellulosic Ethanol (EV 1.0),2017,12,Starch - Corn,14624593180,D6,2017-6
+6,Non-cellulosic Ethanol (EV 1.0),2018,12,All Other Feedstock,37220297,D6,2018-6
+6,Non-cellulosic Ethanol (EV 1.0),2018,12,All Other Feedstock,1150214,D6,2018-6
+6,Non-cellulosic Ethanol (EV 1.0),2018,12,Feedstock (Not Listed) - Used at a Grandfathered Facility,96237309,D6,2018-6
+6,Non-cellulosic Ethanol (EV 1.0),2018,12,Grain Sorghum,55024123,D6,2018-6
+6,Non-cellulosic Ethanol (EV 1.0),2018,12,Starch - Corn,14777611407,D6,2018-6
+6,Non-cellulosic Ethanol (EV 1.0),2019,12,All Other Feedstock,37145756,D6,2019-6
+6,Non-cellulosic Ethanol (EV 1.0),2019,12,All Other Feedstock,1369850,D6,2019-6
+6,Non-cellulosic Ethanol (EV 1.0),2019,12,Feedstock (Not Listed) - Used at a Grandfathered Facility,147899753,D6,2019-6
+6,Non-cellulosic Ethanol (EV 1.0),2019,12,Grain Sorghum,124773929,D6,2019-6
+6,Non-cellulosic Ethanol (EV 1.0),2019,12,Starch - Corn,14419204324,D6,2019-6
+6,Non-cellulosic Ethanol (EV 1.0),2020,12,All Other Feedstock,34367537,D6,2020-6
+6,Non-cellulosic Ethanol (EV 1.0),2020,12,All Other Feedstock,974191,D6,2020-6
+6,Non-cellulosic Ethanol (EV 1.0),2020,12,Feedstock (Not Listed) - Used at a Grandfathered Facility,129968112,D6,2020-6
+6,Non-cellulosic Ethanol (EV 1.0),2020,12,Grain Sorghum,36283181,D6,2020-6
+6,Non-cellulosic Ethanol (EV 1.0),2020,12,Starch - Corn,12655628525,D6,2020-6
+6,Non-cellulosic Ethanol (EV 1.0),2021,12,All Other Feedstock,173543,D6,2021-6
+6,Non-cellulosic Ethanol (EV 1.0),2021,12,All Other Feedstock,2019066,D6,2021-6
+6,Non-cellulosic Ethanol (EV 1.0),2021,12,Feedstock (Not Listed) - Used at a Grandfathered Facility,133997151,D6,2021-6
+6,Non-cellulosic Ethanol (EV 1.0),2021,12,Grain Sorghum,8333770,D6,2021-6
+6,Non-cellulosic Ethanol (EV 1.0),2021,12,Starch - Corn,13980743222,D6,2021-6
+6,Non-cellulosic Ethanol (EV 1.0),2022,12,All Other Feedstock,3934748,D6,2022-6
+6,Non-cellulosic Ethanol (EV 1.0),2022,12,All Other Feedstock,2490920,D6,2022-6
+6,Non-cellulosic Ethanol (EV 1.0),2022,12,Feedstock (Not Listed) - Used at a Grandfathered Facility,131376449,D6,2022-6
+6,Non-cellulosic Ethanol (EV 1.0),2022,12,Grain Sorghum,76700307,D6,2022-6
+6,Non-cellulosic Ethanol (EV 1.0),2022,12,Starch - Corn,14209208375,D6,2022-6
+6,Non-cellulosic Ethanol (EV 1.0),2023,12,All Other Feedstock,6422148,D6,2023-6
+6,Non-cellulosic Ethanol (EV 1.0),2023,12,All Other Feedstock,1880592,D6,2023-6
+6,Non-cellulosic Ethanol (EV 1.0),2023,12,Feedstock (Not Listed) - Used at a Grandfathered Facility,152664045,D6,2023-6
+6,Non-cellulosic Ethanol (EV 1.0),2023,12,Grain Sorghum,40155301,D6,2023-6
+6,Non-cellulosic Ethanol (EV 1.0),2023,12,Starch - Corn,14482858481,D6,2023-6
+6,Non-cellulosic Ethanol (EV 1.0),2024,12,All Other Feedstock,41012,D6,2024-6
+6,Non-cellulosic Ethanol (EV 1.0),2024,12,All Other Feedstock,693893,D6,2024-6
+6,Non-cellulosic Ethanol (EV 1.0),2024,12,Feedstock (Not Listed) - Used at a Grandfathered Facility,114380946,D6,2024-6
+6,Non-cellulosic Ethanol (EV 1.0),2024,12,Grain Sorghum,45892055,D6,2024-6
+6,Non-cellulosic Ethanol (EV 1.0),2024,12,Starch - Corn,14718912281,D6,2024-6
+6,Non-cellulosic Ethanol (EV 1.0),2025,12,All Other Feedstock,9036187,D6,2025-6
+6,Non-cellulosic Ethanol (EV 1.0),2025,12,All Other Feedstock,142322,D6,2025-6
+6,Non-cellulosic Ethanol (EV 1.0),2025,12,Feedstock (Not Listed) - Used at a Grandfathered Facility,156866979,D6,2025-6
+6,Non-cellulosic Ethanol (EV 1.0),2025,12,Grain Sorghum,154424020,D6,2025-6
+6,Non-cellulosic Ethanol (EV 1.0),2025,12,Starch - Corn,14346075347,D6,2025-6
+6,Non-cellulosic Ethanol (EV 1.0),2026,12,All Other Feedstock,8981524,D6,2026-6
+6,Non-cellulosic Ethanol (EV 1.0),2026,12,Feedstock (Not Listed) - Used at a Grandfathered Facility,86837883,D6,2026-6
+6,Non-cellulosic Ethanol (EV 1.0),2026,12,Grain Sorghum,103195084,D6,2026-6
+6,Non-cellulosic Ethanol (EV 1.0),2026,12,Starch - Corn,12198376336,D6,2026-6
+6,Non-ester Renewable Diesel (EV 1.7),2013,12,All Other Feedstock,196357089,D6,2013-6
+6,Non-ester Renewable Diesel (EV 1.7),2014,12,All Other Feedstock,257366277,D6,2014-6
+6,Non-ester Renewable Diesel (EV 1.7),2015,12,All Other Feedstock,340903411,D6,2015-6
+6,Non-ester Renewable Diesel (EV 1.7),2016,12,All Other Feedstock,281617019,D6,2016-6
+6,Non-ester Renewable Diesel (EV 1.7),2017,12,All Other Feedstock,244982236,D6,2017-6
+6,Non-ester Renewable Diesel (EV 1.7),2018,12,All Other Feedstock,181065012,D6,2018-6
+6,Non-ester Renewable Diesel (EV 1.7),2019,12,All Other Feedstock,197800871,D6,2019-6
+6,Non-ester Renewable Diesel (EV 1.7),2020,12,All Other Feedstock,129657171,D6,2020-6
+6,Non-ester Renewable Diesel (EV 1.7),2021,12,All Other Feedstock,134670577,D6,2021-6
+6,Non-ester Renewable Diesel (EV 1.7),2022,12,All Other Feedstock,127436021,D6,2022-6
+6,Non-ester Renewable Diesel (EV 1.7),2023,12,All Other Feedstock,941847,D6,2023-6
+6,Non-ester Renewable Diesel (EV 1.7),2023,12,All Other Feedstock,101133009,D6,2023-6
+6,Non-ester Renewable Diesel (EV 1.7),2024,12,All Other Feedstock,250191,D6,2024-6
+6,Renewable Gasoline (EV 1.5),2023,12,All Other Feedstock,35915736,D6,2023-6
+6,Renewable Gasoline (EV 1.5),2024,12,All Other Feedstock,3930434,D6,2024-6
+6,Renewable Jet Fuel (EV 1.7),2023,12,All Other Feedstock,3103025,D6,2023-6
+6,Renewable Jet Fuel (EV 1.7),2024,12,All Other Feedstock,64809,D6,2024-6
+7,Cellulosic Diesel (EV application required),2012,12,All Other Feedstock,1741,D7,2012-7
+7,Cellulosic Diesel (EV application required),2013,12,All Other Feedstock,395777,D7,2013-7
+7,Cellulosic Diesel (EV application required),2014,12,All Other Feedstock,8859,D7,2014-7
+7,Cellulosic Diesel (EV application required),2017,12,All Other Feedstock,459,D7,2017-7
+7,Cellulosic Diesel (EV application required),2018,12,All Other Feedstock,11256,D7,2018-7
+7,Cellulosic Heating Oil (EV application required),2014,12,All Other Feedstock,46635,D7,2014-7
+7,Cellulosic Heating Oil (EV application required),2014,12,All Other Feedstock,3811,D7,2014-7
+7,Cellulosic Heating Oil (EV application required),2015,12,All Other Feedstock,275315,D7,2015-7
+7,Cellulosic Heating Oil (EV application required),2016,12,All Other Feedstock,456975,D7,2016-7
+7,Cellulosic Heating Oil (EV application required),2016,12,All Other Feedstock,47619,D7,2016-7
+7,Cellulosic Heating Oil (EV application required),2016,12,All Other Feedstock,29835,D7,2016-7
+7,Cellulosic Heating Oil (EV application required),2017,12,All Other Feedstock,194000,D7,2017-7
+7,Cellulosic Heating Oil (EV application required),2017,12,All Other Feedstock,1062926,D7,2017-7
+7,Cellulosic Heating Oil (EV application required),2017,12,All Other Feedstock,486509,D7,2017-7
+7,Cellulosic Heating Oil (EV application required),2018,12,All Other Feedstock,6548,D7,2018-7
+7,Cellulosic Heating Oil (EV application required),2018,12,All Other Feedstock,2433452,D7,2018-7
+7,Cellulosic Heating Oil (EV application required),2019,12,All Other Feedstock,39325,D7,2019-7
+7,Cellulosic Heating Oil (EV application required),2019,12,All Other Feedstock,1276618,D7,2019-7
+7,Cellulosic Heating Oil (EV application required),2020,12,All Other Feedstock,55892,D7,2020-7
+7,Cellulosic Heating Oil (EV application required),2021,12,All Other Feedstock,247518,D7,2021-7
+7,Cellulosic Heating Oil (EV application required),2022,12,All Other Feedstock,236352,D7,2022-7
+7,Cellulosic Heating Oil (EV application required),2023,12,All Other Feedstock,208643,D7,2023-7
+7,Cellulosic Heating Oil (EV application required),2024,12,All Other Feedstock,283259,D7,2024-7
+7,Cellulosic Heating Oil (EV application required),2025,12,All Other Feedstock,236790,D7,2025-7
+7,Cellulosic Heating Oil (EV application required),2026,12,All Other Feedstock,9226,D7,2026-7

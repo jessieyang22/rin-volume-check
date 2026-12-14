@@ -1,0 +1,666 @@
+rin_year,d_code,fuel,reason_code,reason,compliance_level,rins,d_code_txt,key
+2019,6,Renewable Fuel,20,Contaminated or spoiled fuel,,67264,D6,2019-6
+2018,6,Renewable Fuel,80,Demonstrate annual compliance,Refiner,14074146004,D6,2018-6
+2019,4,Biomass-Based Diesel,10,Reported spill,,329553,D4,2019-4
+2022,5,Advanced Biofuel,60,Volume error correction,,80757,D5,2022-5
+2023,6,Renewable Fuel,50,Invalid RIN or Credit,,8831181,D6,2023-6
+2023,6,Renewable Fuel,10,Reported spill,,109460,D6,2023-6
+2023,4,Biomass-Based Diesel,10,Reported spill,,286,D4,2023-4
+2024,4,Biomass-Based Diesel,130,Remediation of Invalid RIN or Credit Use for Compliance,,8611010,D4,2024-4
+2016,3,Cellulosic Biofuel,50,Invalid RIN or Credit,,2058045,D3,2016-3
+2022,6,Renewable Fuel,110,Remedial action - Retirement pursuant to 80.1431(c),,4826178,D6,2022-6
+2010,5,Advanced Biofuel,80,Demonstrate annual compliance,Refiner,26390833,D5,2010-5
+2011,5,Advanced Biofuel,50,Invalid RIN or Credit,,3535076,D5,2011-5
+2017,4,Biomass-Based Diesel,10,Reported spill,,9673,D4,2017-4
+2020,6,Renewable Fuel,110,Remedial action - Retirement pursuant to 80.1431(c),,10242828,D6,2020-6
+2018,4,Biomass-Based Diesel,160,Voluntary Retirement,,25370,D4,2018-4
+2016,7,Cellulosic Diesel,80,Demonstrate annual compliance,Refiner,480988,D7,2016-7
+2023,4,Biomass-Based Diesel,70,Enforcement Obligation,,65523,D4,2023-4
+2014,6,Renewable Fuel,50,Invalid RIN or Credit,,11513723,D6,2014-6
+2013,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Importer,93052527,D4,2013-4
+2020,4,Biomass-Based Diesel,120,Remedial Action - Retire for Compliance,,994757,D4,2020-4
+2023,4,Biomass-Based Diesel,170,Feedstock using renewable fuel with RINs,,37669250,D4,2023-4
+2024,7,Cellulosic Diesel,80,Demonstrate annual compliance,Refiner,259384,D7,2024-7
+2010,6,Renewable Fuel,40,Renewable fuel used in an ocean-going vessel,,1048792,D6,2010-6
+2016,5,Advanced Biofuel,80,Demonstrate annual compliance,Refiner,96969260,D5,2016-5
+2021,4,Biomass-Based Diesel,50,Invalid RIN or Credit,,3736568,D4,2021-4
+2013,6,Renewable Fuel,60,Volume error correction,,3183796,D6,2013-6
+2013,5,Advanced Biofuel,110,Remedial action - Retirement pursuant to 80.1431(c),,75065,D5,2013-5
+2018,7,Cellulosic Diesel,120,Remedial Action - Retire for Compliance,,5151,D7,2018-7
+2016,5,Advanced Biofuel,80,Demonstrate annual compliance,Exporter,10253,D5,2016-5
+2025,5,Advanced Biofuel,80,Demonstrate annual compliance,Importer,5026534,D5,2025-5
+2012,5,Advanced Biofuel,80,Demonstrate annual compliance,Importer,22972102,D5,2012-5
+2018,6,Renewable Fuel,160,Voluntary Retirement,,33695,D6,2018-6
+2020,3,Cellulosic Biofuel,80,Demonstrate annual compliance,Importer,17089332,D3,2020-3
+2022,4,Biomass-Based Diesel,40,Renewable fuel used in an ocean-going vessel,,40001,D4,2022-4
+2010,6,Renewable Fuel,20,Contaminated or spoiled fuel,,353963,D6,2010-6
+2010,4,Biomass-Based Diesel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,3718775,D4,2010-4
+2013,6,Renewable Fuel,80,Demonstrate annual compliance,Exporter,288358764,D6,2013-6
+2018,3,Cellulosic Biofuel,80,Demonstrate annual compliance,Refiner,300998671,D3,2018-3
+2022,4,Biomass-Based Diesel,150,2020 Small Refinery Alternative Compliance,,7720449,D4,2022-4
+2022,3,Cellulosic Biofuel,80,Demonstrate annual compliance,Exporter,0,D3,2022-3
+2023,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Importer,284474856,D4,2023-4
+2014,6,Renewable Fuel,20,Contaminated or spoiled fuel,,142152,D6,2014-6
+2019,6,Renewable Fuel,120,Remedial Action - Retire for Compliance,,90472518,D6,2019-6
+2011,6,Renewable Fuel,80,Demonstrate annual compliance,Refiner,10829809295,D6,2011-6
+2020,6,Renewable Fuel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,130741895,D6,2020-6
+2021,3,Cellulosic Biofuel,80,Demonstrate annual compliance,Importer,21715482,D3,2021-3
+2022,4,Biomass-Based Diesel,120,Remedial Action - Retire for Compliance,,567425,D4,2022-4
+2010,5,Advanced Biofuel,120,Remedial Action - Retire for Compliance,,101388,D5,2010-5
+2012,7,Cellulosic Diesel,80,Demonstrate annual compliance,Importer,123,D7,2012-7
+2012,6,Renewable Fuel,80,Demonstrate annual compliance,Refiner,12118569372,D6,2012-6
+2016,3,Cellulosic Biofuel,80,Demonstrate annual compliance,Importer,6212280,D3,2016-3
+2019,6,Renewable Fuel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,199239469,D6,2019-6
+2012,4,Biomass-Based Diesel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,40791273,D4,2012-4
+2022,4,Biomass-Based Diesel,20,Contaminated or spoiled fuel,,4023453,D4,2022-4
+2022,4,Biomass-Based Diesel,70,Enforcement Obligation,,1422,D4,2022-4
+2010,4,Biomass-Based Diesel,10,Reported spill,,76007,D4,2010-4
+2013,6,Renewable Fuel,10,Reported spill,,92960,D6,2013-6
+2011,5,Advanced Biofuel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,47792,D5,2011-5
+2014,6,Renewable Fuel,80,Demonstrate annual compliance,Exporter,390360956,D6,2014-6
+2018,7,Cellulosic Diesel,80,Demonstrate annual compliance,Importer,156655,D7,2018-7
+2023,5,Advanced Biofuel,80,Demonstrate annual compliance,Importer,10621621,D5,2023-5
+2015,6,Renewable Fuel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,194354946,D6,2015-6
+2012,4,Biomass-Based Diesel,110,Remedial action - Retirement pursuant to 80.1431(c),,399291,D4,2012-4
+2015,6,Renewable Fuel,10,Reported spill,,20327,D6,2015-6
+2014,3,Cellulosic Biofuel,80,Demonstrate annual compliance,Importer,491267,D3,2014-3
+2022,6,Renewable Fuel,10,Reported spill,,5502,D6,2022-6
+2025,4,Biomass-Based Diesel,40,Renewable fuel used in an ocean-going vessel,,3123362,D4,2025-4
+2016,6,Renewable Fuel,80,Demonstrate annual compliance,Exporter,422948346,D6,2016-6
+2010,4,Biomass-Based Diesel,60,Volume error correction,,770313,D4,2010-4
+2018,3,Cellulosic Biofuel,110,Remedial action - Retirement pursuant to 80.1431(c),,251839,D3,2018-3
+2025,3,Cellulosic Biofuel,60,Volume error correction,,49434,D3,2025-3
+2010,6,Renewable Fuel,80,Demonstrate annual compliance,Exporter,252953768,D6,2010-6
+2012,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Importer,48642564,D4,2012-4
+2016,7,Cellulosic Diesel,50,Invalid RIN or Credit,,53441,D7,2016-7
+2017,5,Advanced Biofuel,110,Remedial action - Retirement pursuant to 80.1431(c),,991,D5,2017-5
+2020,4,Biomass-Based Diesel,70,Enforcement Obligation,,16254262,D4,2020-4
+2018,6,Renewable Fuel,120,Remedial Action - Retire for Compliance,,25957741,D6,2018-6
+2020,6,Renewable Fuel,70,Enforcement Obligation,,4886308,D6,2020-6
+2011,5,Advanced Biofuel,120,Remedial Action - Retire for Compliance,,1635966,D5,2011-5
+2022,5,Advanced Biofuel,80,Demonstrate annual compliance,Importer,6903859,D5,2022-5
+2025,5,Advanced Biofuel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,4989233,D5,2025-5
+2024,6,Renewable Fuel,80,Demonstrate annual compliance,Refiner,13829990847,D6,2024-6
+2026,3,Cellulosic Biofuel,50,Invalid RIN or Credit,,600329,D3,2026-3
+2026,5,Advanced Biofuel,110,Remedial action - Retirement pursuant to 80.1431(c),,225743,D5,2026-5
+2013,6,Renewable Fuel,50,Invalid RIN or Credit,,21718069,D6,2013-6
+2016,6,Renewable Fuel,60,Volume error correction,,4425060,D6,2016-6
+2012,4,Biomass-Based Diesel,130,Remediation of Invalid RIN or Credit Use for Compliance,,40541739,D4,2012-4
+2024,4,Biomass-Based Diesel,70,Enforcement Obligation,,6293732,D4,2024-4
+2025,6,Renewable Fuel,80,Demonstrate annual compliance,Refiner,11603198769,D6,2025-6
+2011,5,Advanced Biofuel,80,Demonstrate annual compliance,Refiner,201490381,D5,2011-5
+2015,5,Advanced Biofuel,60,Volume error correction,,1,D5,2015-5
+2015,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Refiner,2536030684,D4,2015-4
+2021,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Importer,171819690,D4,2021-4
+2015,4,Biomass-Based Diesel,120,Remedial Action - Retire for Compliance,,6840,D4,2015-4
+2025,7,Cellulosic Diesel,30,Import volume correction,,11916,D7,2025-7
+2010,6,Renewable Fuel,50,Invalid RIN or Credit,,5364514,D6,2010-6
+2016,4,Biomass-Based Diesel,70,Enforcement Obligation,,65009875,D4,2016-4
+2018,6,Renewable Fuel,50,Invalid RIN or Credit,,5925383,D6,2018-6
+2022,4,Biomass-Based Diesel,110,Remedial action - Retirement pursuant to 80.1431(c),,4394238,D4,2022-4
+2024,3,Cellulosic Biofuel,80,Demonstrate annual compliance,Exporter,293026,D3,2024-3
+2013,4,Biomass-Based Diesel,120,Remedial Action - Retire for Compliance,,173330,D4,2013-4
+2011,6,Renewable Fuel,120,Remedial Action - Retire for Compliance,,296819853,D6,2011-6
+2016,6,Renewable Fuel,70,Enforcement Obligation,,0,D6,2016-6
+2011,4,Biomass-Based Diesel,30,Import volume correction,,6851,D4,2011-4
+2015,4,Biomass-Based Diesel,110,Remedial action - Retirement pursuant to 80.1431(c),,309110,D4,2015-4
+2015,6,Renewable Fuel,160,Voluntary Retirement,,73306,D6,2015-6
+2024,4,Biomass-Based Diesel,10,Reported spill,,1,D4,2024-4
+2026,6,Renewable Fuel,70,Enforcement Obligation,,20171,D6,2026-6
+2026,4,Biomass-Based Diesel,160,Voluntary Retirement,,176532,D4,2026-4
+2016,6,Renewable Fuel,160,Voluntary Retirement,,246,D6,2016-6
+2010,4,Biomass-Based Diesel,50,Invalid RIN or Credit,,13041810,D4,2010-4
+2012,6,Renewable Fuel,80,Demonstrate annual compliance,Exporter,335159158,D6,2012-6
+2014,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Refiner,2399058140,D4,2014-4
+2017,3,Cellulosic Biofuel,120,Remedial Action - Retire for Compliance,,758869,D3,2017-3
+2024,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Exporter,1034128782,D4,2024-4
+2025,4,Biomass-Based Diesel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,10454825,D4,2025-4
+2025,4,Biomass-Based Diesel,10,Reported spill,,76486,D4,2025-4
+2026,4,Biomass-Based Diesel,20,Contaminated or spoiled fuel,,283231,D4,2026-4
+2012,5,Advanced Biofuel,50,Invalid RIN or Credit,,29595838,D5,2012-5
+2016,6,Renewable Fuel,10,Reported spill,,367501,D6,2016-6
+2017,4,Biomass-Based Diesel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,10202154,D4,2017-4
+2026,4,Biomass-Based Diesel,110,Remedial action - Retirement pursuant to 80.1431(c),,35877,D4,2026-4
+2024,4,Biomass-Based Diesel,40,Renewable fuel used in an ocean-going vessel,,13822787,D4,2024-4
+2010,4,Biomass-Based Diesel,20,Contaminated or spoiled fuel,,77147,D4,2010-4
+2023,5,Advanced Biofuel,50,Invalid RIN or Credit,,2408129,D5,2023-5
+2013,5,Advanced Biofuel,50,Invalid RIN or Credit,,6222513,D5,2013-5
+2013,7,Cellulosic Diesel,50,Invalid RIN or Credit,,8332,D7,2013-7
+2015,4,Biomass-Based Diesel,20,Contaminated or spoiled fuel,,63042,D4,2015-4
+2017,5,Advanced Biofuel,120,Remedial Action - Retire for Compliance,,27528,D5,2017-5
+2010,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Refiner,211697915,D4,2010-4
+2016,3,Cellulosic Biofuel,110,Remedial action - Retirement pursuant to 80.1431(c),,309260,D3,2016-3
+2018,4,Biomass-Based Diesel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,46467227,D4,2018-4
+2021,6,Renewable Fuel,120,Remedial Action - Retire for Compliance,,87698,D6,2021-6
+2025,3,Cellulosic Biofuel,80,Demonstrate annual compliance,Importer,38038722,D3,2025-3
+2011,4,Biomass-Based Diesel,60,Volume error correction,,3975949,D4,2011-4
+2017,4,Biomass-Based Diesel,20,Contaminated or spoiled fuel,,2137671,D4,2017-4
+2017,5,Advanced Biofuel,50,Invalid RIN or Credit,,84468,D5,2017-5
+2024,4,Biomass-Based Diesel,60,Volume error correction,,14280,D4,2024-4
+2021,4,Biomass-Based Diesel,40,Renewable fuel used in an ocean-going vessel,,46179,D4,2021-4
+2022,5,Advanced Biofuel,20,Contaminated or spoiled fuel,,188045,D5,2022-5
+2023,6,Renewable Fuel,80,Demonstrate annual compliance,Exporter,465922534,D6,2023-6
+2022,5,Advanced Biofuel,110,Remedial action - Retirement pursuant to 80.1431(c),,3553774,D5,2022-5
+2024,3,Cellulosic Biofuel,80,Demonstrate annual compliance,Importer,35621018,D3,2024-3
+2013,3,Cellulosic Biofuel,80,Demonstrate annual compliance,Importer,495,D3,2013-3
+2012,6,Renewable Fuel,40,Renewable fuel used in an ocean-going vessel,,4827457,D6,2012-6
+2016,4,Biomass-Based Diesel,10,Reported spill,,109217,D4,2016-4
+2016,3,Cellulosic Biofuel,60,Volume error correction,,3933,D3,2016-3
+2018,5,Advanced Biofuel,110,Remedial action - Retirement pursuant to 80.1431(c),,2210,D5,2018-5
+2012,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Exporter,97022468,D4,2012-4
+2013,6,Renewable Fuel,80,Demonstrate annual compliance,Refiner,12491383941,D6,2013-6
+2014,6,Renewable Fuel,130,Remediation of Invalid RIN or Credit Use for Compliance,,371249,D6,2014-6
+2018,5,Advanced Biofuel,130,Remediation of Invalid RIN or Credit Use for Compliance,,7798,D5,2018-5
+2020,4,Biomass-Based Diesel,10,Reported spill,,15482,D4,2020-4
+2022,4,Biomass-Based Diesel,10,Reported spill,,23837,D4,2022-4
+2021,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Refiner,3928752930,D4,2021-4
+2022,6,Renewable Fuel,80,Demonstrate annual compliance,Importer,425114231,D6,2022-6
+2024,6,Renewable Fuel,10,Reported spill,,10996,D6,2024-6
+2015,6,Renewable Fuel,130,Remediation of Invalid RIN or Credit Use for Compliance,,422068,D6,2015-6
+2010,6,Renewable Fuel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,536185,D6,2010-6
+2012,6,Renewable Fuel,110,Remedial action - Retirement pursuant to 80.1431(c),,1654270,D6,2012-6
+2013,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Refiner,2408266612,D4,2013-4
+2014,3,Cellulosic Biofuel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,27943,D3,2014-3
+2017,4,Biomass-Based Diesel,60,Volume error correction,,2197172,D4,2017-4
+2020,6,Renewable Fuel,50,Invalid RIN or Credit,,2196957,D6,2020-6
+2021,3,Cellulosic Biofuel,80,Demonstrate annual compliance,Refiner,522265524,D3,2021-3
+2023,3,Cellulosic Biofuel,80,Demonstrate annual compliance,Importer,53951326,D3,2023-3
+2023,5,Advanced Biofuel,80,Demonstrate annual compliance,Refiner,182887365,D5,2023-5
+2025,5,Advanced Biofuel,110,Remedial action - Retirement pursuant to 80.1431(c),,403593,D5,2025-5
+2016,5,Advanced Biofuel,80,Demonstrate annual compliance,Importer,963446,D5,2016-5
+2018,6,Renewable Fuel,110,Remedial action - Retirement pursuant to 80.1431(c),,2384504,D6,2018-6
+2019,7,Cellulosic Diesel,110,Remedial action - Retirement pursuant to 80.1431(c),,6101,D7,2019-7
+2020,3,Cellulosic Biofuel,70,Enforcement Obligation,,79474,D3,2020-3
+2022,6,Renewable Fuel,150,2020 Small Refinery Alternative Compliance,,0,D6,2022-6
+2026,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Exporter,637653382,D4,2026-4
+2011,5,Advanced Biofuel,80,Demonstrate annual compliance,Exporter,21550,D5,2011-5
+2025,3,Cellulosic Biofuel,80,Demonstrate annual compliance,Refiner,1030979588,D3,2025-3
+2012,4,Biomass-Based Diesel,50,Invalid RIN or Credit,,7615391,D4,2012-4
+2012,4,Biomass-Based Diesel,30,Import volume correction,,6699,D4,2012-4
+2015,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Exporter,130339764,D4,2015-4
+2014,5,Advanced Biofuel,80,Demonstrate annual compliance,Refiner,138287420,D5,2014-5
+2016,6,Renewable Fuel,80,Demonstrate annual compliance,Refiner,14107648749,D6,2016-6
+2023,6,Renewable Fuel,80,Demonstrate annual compliance,Importer,397258412,D6,2023-6
+2016,6,Renewable Fuel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,206263834,D6,2016-6
+2025,3,Cellulosic Biofuel,10,Reported spill,,5085,D3,2025-3
+2015,6,Renewable Fuel,20,Contaminated or spoiled fuel,,618142,D6,2015-6
+2015,4,Biomass-Based Diesel,60,Volume error correction,,265641,D4,2015-4
+2014,4,Biomass-Based Diesel,70,Enforcement Obligation,,2184121,D4,2014-4
+2023,7,Cellulosic Diesel,80,Demonstrate annual compliance,Refiner,208643,D7,2023-7
+2025,6,Renewable Fuel,80,Demonstrate annual compliance,Exporter,494106450,D6,2025-6
+2025,5,Advanced Biofuel,20,Contaminated or spoiled fuel,,143124,D5,2025-5
+2010,5,Advanced Biofuel,50,Invalid RIN or Credit,,57876,D5,2010-5
+2010,6,Renewable Fuel,80,Demonstrate annual compliance,Importer,718674295,D6,2010-6
+2010,6,Renewable Fuel,120,Remedial Action - Retire for Compliance,,13849616,D6,2010-6
+2011,6,Renewable Fuel,30,Import volume correction,,70663,D6,2011-6
+2017,7,Cellulosic Diesel,80,Demonstrate annual compliance,Refiner,1517008,D7,2017-7
+2014,5,Advanced Biofuel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,93978,D5,2014-5
+2014,7,Cellulosic Diesel,80,Demonstrate annual compliance,Refiner,45449,D7,2014-7
+2015,6,Renewable Fuel,80,Demonstrate annual compliance,Importer,440953183,D6,2015-6
+2016,3,Cellulosic Biofuel,70,Enforcement Obligation,,0,D3,2016-3
+2019,6,Renewable Fuel,70,Enforcement Obligation,,971019,D6,2019-6
+2020,5,Advanced Biofuel,20,Contaminated or spoiled fuel,,4382,D5,2020-5
+2014,6,Renewable Fuel,60,Volume error correction,,2897050,D6,2014-6
+2015,6,Renewable Fuel,120,Remedial Action - Retire for Compliance,,17602,D6,2015-6
+2018,6,Renewable Fuel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,181771952,D6,2018-6
+2022,5,Advanced Biofuel,80,Demonstrate annual compliance,Exporter,21714860,D5,2022-5
+2024,5,Advanced Biofuel,80,Demonstrate annual compliance,Exporter,50776582,D5,2024-5
+2013,4,Biomass-Based Diesel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,79744083,D4,2013-4
+2021,4,Biomass-Based Diesel,60,Volume error correction,,329637,D4,2021-4
+2026,6,Renewable Fuel,110,Remedial action - Retirement pursuant to 80.1431(c),,4036363,D6,2026-6
+2010,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Exporter,31990817,D4,2010-4
+2011,4,Biomass-Based Diesel,20,Contaminated or spoiled fuel,,65977,D4,2011-4
+2012,6,Renewable Fuel,130,Remediation of Invalid RIN or Credit Use for Compliance,,450,D6,2012-6
+2017,4,Biomass-Based Diesel,70,Enforcement Obligation,,36004670,D4,2017-4
+2024,6,Renewable Fuel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,34753,D6,2024-6
+2024,3,Cellulosic Biofuel,70,Enforcement Obligation,,911668,D3,2024-3
+2019,3,Cellulosic Biofuel,120,Remedial Action - Retire for Compliance,,6756856,D3,2019-3
+2023,4,Biomass-Based Diesel,40,Renewable fuel used in an ocean-going vessel,,7134963,D4,2023-4
+2025,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Importer,174916351,D4,2025-4
+2014,4,Biomass-Based Diesel,60,Volume error correction,,183400,D4,2014-4
+2014,7,Cellulosic Diesel,50,Invalid RIN or Credit,,4997,D7,2014-7
+2017,6,Renewable Fuel,60,Volume error correction,,4893909,D6,2017-6
+2016,6,Renewable Fuel,120,Remedial Action - Retire for Compliance,,2713830,D6,2016-6
+2014,4,Biomass-Based Diesel,10,Reported spill,,50080,D4,2014-4
+2026,4,Biomass-Based Diesel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,3463113,D4,2026-4
+2012,5,Advanced Biofuel,80,Demonstrate annual compliance,Refiner,571462637,D5,2012-5
+2017,7,Cellulosic Diesel,50,Invalid RIN or Credit,,75602,D7,2017-7
+2019,4,Biomass-Based Diesel,110,Remedial action - Retirement pursuant to 80.1431(c),,3823605,D4,2019-4
+2021,4,Biomass-Based Diesel,10,Reported spill,,6277,D4,2021-4
+2022,6,Renewable Fuel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,127616314,D6,2022-6
+2025,6,Renewable Fuel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,5994507,D6,2025-6
+2025,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Refiner,4380542257,D4,2025-4
+2016,4,Biomass-Based Diesel,60,Volume error correction,,409103,D4,2016-4
+2013,5,Advanced Biofuel,80,Demonstrate annual compliance,Exporter,2454630,D5,2013-5
+2016,5,Advanced Biofuel,50,Invalid RIN or Credit,,124278,D5,2016-5
+2016,4,Biomass-Based Diesel,20,Contaminated or spoiled fuel,,1016216,D4,2016-4
+2015,5,Advanced Biofuel,80,Demonstrate annual compliance,Importer,7925878,D5,2015-5
+2019,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Exporter,344153901,D4,2019-4
+2020,4,Biomass-Based Diesel,60,Volume error correction,,21497,D4,2020-4
+2012,4,Biomass-Based Diesel,60,Volume error correction,,1326539,D4,2012-4
+2013,4,Biomass-Based Diesel,40,Renewable fuel used in an ocean-going vessel,,8946,D4,2013-4
+2014,5,Advanced Biofuel,110,Remedial action - Retirement pursuant to 80.1431(c),,1741,D5,2014-5
+2015,5,Advanced Biofuel,80,Demonstrate annual compliance,Refiner,137233601,D5,2015-5
+2021,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Exporter,545711955,D4,2021-4
+2011,6,Renewable Fuel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,1950301,D6,2011-6
+2011,5,Advanced Biofuel,30,Import volume correction,,64425,D5,2011-5
+2012,5,Advanced Biofuel,130,Remediation of Invalid RIN or Credit Use for Compliance,,26719,D5,2012-5
+2014,6,Renewable Fuel,120,Remedial Action - Retire for Compliance,,14428150,D6,2014-6
+2020,6,Renewable Fuel,10,Reported spill,,118151,D6,2020-6
+2022,6,Renewable Fuel,80,Demonstrate annual compliance,Exporter,373660194,D6,2022-6
+2023,5,Advanced Biofuel,130,Remediation of Invalid RIN or Credit Use for Compliance,,6686,D5,2023-5
+2016,6,Renewable Fuel,110,Remedial action - Retirement pursuant to 80.1431(c),,2947396,D6,2016-6
+2020,3,Cellulosic Biofuel,80,Demonstrate annual compliance,Refiner,477250248,D3,2020-3
+2020,5,Advanced Biofuel,150,2020 Small Refinery Alternative Compliance,,0,D5,2020-5
+2023,5,Advanced Biofuel,110,Remedial action - Retirement pursuant to 80.1431(c),,438316,D5,2023-5
+2024,6,Renewable Fuel,80,Demonstrate annual compliance,Exporter,567312525,D6,2024-6
+2012,7,Cellulosic Diesel,80,Demonstrate annual compliance,Refiner,1618,D7,2012-7
+2011,4,Biomass-Based Diesel,130,Remediation of Invalid RIN or Credit Use for Compliance,,42041159,D4,2011-4
+2013,6,Renewable Fuel,20,Contaminated or spoiled fuel,,629265,D6,2013-6
+2015,6,Renewable Fuel,80,Demonstrate annual compliance,Refiner,13781316472,D6,2015-6
+2017,3,Cellulosic Biofuel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,844,D3,2017-3
+2018,6,Renewable Fuel,80,Demonstrate annual compliance,Exporter,436003608,D6,2018-6
+2022,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Refiner,4692181344,D4,2022-4
+2022,3,Cellulosic Biofuel,120,Remedial Action - Retire for Compliance,,224485,D3,2022-3
+2016,4,Biomass-Based Diesel,130,Remediation of Invalid RIN or Credit Use for Compliance,,11664669,D4,2016-4
+2024,3,Cellulosic Biofuel,110,Remedial action - Retirement pursuant to 80.1431(c),,596313,D3,2024-3
+2012,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Refiner,1498311219,D4,2012-4
+2016,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Refiner,3536489628,D4,2016-4
+2023,3,Cellulosic Biofuel,120,Remedial Action - Retire for Compliance,,1100,D3,2023-3
+2024,4,Biomass-Based Diesel,110,Remedial action - Retirement pursuant to 80.1431(c),,1399167,D4,2024-4
+2025,6,Renewable Fuel,20,Contaminated or spoiled fuel,,73898,D6,2025-6
+2025,6,Renewable Fuel,130,Remediation of Invalid RIN or Credit Use for Compliance,,2750981,D6,2025-6
+2013,4,Biomass-Based Diesel,20,Contaminated or spoiled fuel,,172124,D4,2013-4
+2021,3,Cellulosic Biofuel,150,2020 Small Refinery Alternative Compliance,,1878404,D3,2021-3
+2024,4,Biomass-Based Diesel,50,Invalid RIN or Credit,,13561563,D4,2024-4
+2010,6,Renewable Fuel,130,Remediation of Invalid RIN or Credit Use for Compliance,,3831349,D6,2010-6
+2012,6,Renewable Fuel,70,Enforcement Obligation,,0,D6,2012-6
+2019,6,Renewable Fuel,80,Demonstrate annual compliance,Importer,448783605,D6,2019-6
+2022,6,Renewable Fuel,120,Remedial Action - Retire for Compliance,,2996345,D6,2022-6
+2014,5,Advanced Biofuel,60,Volume error correction,,1,D5,2014-5
+2016,5,Advanced Biofuel,60,Volume error correction,,8686,D5,2016-5
+2017,5,Advanced Biofuel,70,Enforcement Obligation,,5,D5,2017-5
+2020,4,Biomass-Based Diesel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,135046367,D4,2020-4
+2022,4,Biomass-Based Diesel,170,Feedstock using renewable fuel with RINs,,24699518,D4,2022-4
+2018,4,Biomass-Based Diesel,10,Reported spill,,113,D4,2018-4
+2021,5,Advanced Biofuel,110,Remedial action - Retirement pursuant to 80.1431(c),,105420,D5,2021-5
+2022,6,Renewable Fuel,130,Remediation of Invalid RIN or Credit Use for Compliance,,118807,D6,2022-6
+2022,5,Advanced Biofuel,80,Demonstrate annual compliance,Refiner,289044617,D5,2022-5
+2024,6,Renewable Fuel,50,Invalid RIN or Credit,,23915329,D6,2024-6
+2024,5,Advanced Biofuel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,2925918,D5,2024-5
+2011,6,Renewable Fuel,10,Reported spill,,78800,D6,2011-6
+2011,4,Biomass-Based Diesel,40,Renewable fuel used in an ocean-going vessel,,9000,D4,2011-4
+2013,6,Renewable Fuel,110,Remedial action - Retirement pursuant to 80.1431(c),,4123424,D6,2013-6
+2019,7,Cellulosic Diesel,80,Demonstrate annual compliance,Refiner,617370,D7,2019-7
+2020,5,Advanced Biofuel,80,Demonstrate annual compliance,Importer,7723718,D5,2020-5
+2017,3,Cellulosic Biofuel,160,Voluntary Retirement,,1388,D3,2017-3
+2026,6,Renewable Fuel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,102379,D6,2026-6
+2011,6,Renewable Fuel,110,Remedial action - Retirement pursuant to 80.1431(c),,638322,D6,2011-6
+2012,6,Renewable Fuel,20,Contaminated or spoiled fuel,,374636,D6,2012-6
+2022,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Importer,151152543,D4,2022-4
+2021,7,Cellulosic Diesel,80,Demonstrate annual compliance,Refiner,247518,D7,2021-7
+2022,5,Advanced Biofuel,150,2020 Small Refinery Alternative Compliance,,0,D5,2022-5
+2023,3,Cellulosic Biofuel,150,2020 Small Refinery Alternative Compliance,,1640228,D3,2023-3
+2011,6,Renewable Fuel,70,Enforcement Obligation,,235287,D6,2011-6
+2014,4,Biomass-Based Diesel,20,Contaminated or spoiled fuel,,915386,D4,2014-4
+2022,3,Cellulosic Biofuel,80,Demonstrate annual compliance,Refiner,623417268,D3,2022-3
+2026,3,Cellulosic Biofuel,80,Demonstrate annual compliance,Exporter,471619,D3,2026-3
+2023,4,Biomass-Based Diesel,20,Contaminated or spoiled fuel,,2356907,D4,2023-4
+2024,4,Biomass-Based Diesel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,21272483,D4,2024-4
+2024,4,Biomass-Based Diesel,20,Contaminated or spoiled fuel,,1982568,D4,2024-4
+2026,4,Biomass-Based Diesel,60,Volume error correction,,242363,D4,2026-4
+2010,5,Advanced Biofuel,60,Volume error correction,,7392,D5,2010-5
+2011,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Refiner,1296104634,D4,2011-4
+2019,6,Renewable Fuel,110,Remedial action - Retirement pursuant to 80.1431(c),,8507450,D6,2019-6
+2019,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Refiner,3433941360,D4,2019-4
+2025,4,Biomass-Based Diesel,110,Remedial action - Retirement pursuant to 80.1431(c),,111914,D4,2025-4
+2010,4,Biomass-Based Diesel,120,Remedial Action - Retire for Compliance,,2902905,D4,2010-4
+2011,6,Renewable Fuel,40,Renewable fuel used in an ocean-going vessel,,4195168,D6,2011-6
+2013,6,Renewable Fuel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,78269346,D6,2013-6
+2014,6,Renewable Fuel,10,Reported spill,,104154,D6,2014-6
+2014,3,Cellulosic Biofuel,50,Invalid RIN or Credit,,342326,D3,2014-3
+2021,6,Renewable Fuel,60,Volume error correction,,3728791,D6,2021-6
+2025,4,Biomass-Based Diesel,70,Enforcement Obligation,,5000,D4,2025-4
+2025,4,Biomass-Based Diesel,50,Invalid RIN or Credit,,13322116,D4,2025-4
+2026,6,Renewable Fuel,20,Contaminated or spoiled fuel,,117284,D6,2026-6
+2013,6,Renewable Fuel,120,Remedial Action - Retire for Compliance,,868794,D6,2013-6
+2017,5,Advanced Biofuel,60,Volume error correction,,8060,D5,2017-5
+2023,5,Advanced Biofuel,20,Contaminated or spoiled fuel,,187804,D5,2023-5
+2011,6,Renewable Fuel,80,Demonstrate annual compliance,Exporter,640894687,D6,2011-6
+2013,4,Biomass-Based Diesel,50,Invalid RIN or Credit,,4100053,D4,2013-4
+2014,4,Biomass-Based Diesel,110,Remedial action - Retirement pursuant to 80.1431(c),,1524529,D4,2014-4
+2014,6,Renewable Fuel,80,Demonstrate annual compliance,Importer,452621072,D6,2014-6
+2020,6,Renewable Fuel,80,Demonstrate annual compliance,Importer,429957750,D6,2020-6
+2023,4,Biomass-Based Diesel,30,Import volume correction,,5840918,D4,2023-4
+2023,5,Advanced Biofuel,60,Volume error correction,,77471,D5,2023-5
+2020,3,Cellulosic Biofuel,150,2020 Small Refinery Alternative Compliance,,620485,D3,2020-3
+2016,5,Advanced Biofuel,110,Remedial action - Retirement pursuant to 80.1431(c),,15077,D5,2016-5
+2015,7,Cellulosic Diesel,50,Invalid RIN or Credit,,27530,D7,2015-7
+2017,6,Renewable Fuel,110,Remedial action - Retirement pursuant to 80.1431(c),,2071283,D6,2017-6
+2018,5,Advanced Biofuel,80,Demonstrate annual compliance,Importer,2600689,D5,2018-5
+2022,3,Cellulosic Biofuel,70,Enforcement Obligation,,2907,D3,2022-3
+2025,6,Renewable Fuel,80,Demonstrate annual compliance,Importer,444944009,D6,2025-6
+2010,6,Renewable Fuel,100,Delayed RIN Retire per 40CFR 80.1426(g)(3) only,,6052340,D6,2010-6
+2012,5,Advanced Biofuel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,112018,D5,2012-5
+2016,6,Renewable Fuel,40,Renewable fuel used in an ocean-going vessel,,3000,D6,2016-6
+2019,5,Advanced Biofuel,60,Volume error correction,,15900,D5,2019-5
+2024,5,Advanced Biofuel,60,Volume error correction,,2103,D5,2024-5
+2026,6,Renewable Fuel,80,Demonstrate annual compliance,Exporter,459698286,D6,2026-6
+2010,6,Renewable Fuel,80,Demonstrate annual compliance,Refiner,5310840680,D6,2010-6
+2013,4,Biomass-Based Diesel,10,Reported spill,,46970,D4,2013-4
+2017,6,Renewable Fuel,20,Contaminated or spoiled fuel,,143454,D6,2017-6
+2018,3,Cellulosic Biofuel,80,Demonstrate annual compliance,Importer,8187742,D3,2018-3
+2025,3,Cellulosic Biofuel,110,Remedial action - Retirement pursuant to 80.1431(c),,1237205,D3,2025-3
+2012,5,Advanced Biofuel,110,Remedial action - Retirement pursuant to 80.1431(c),,55633,D5,2012-5
+2014,3,Cellulosic Biofuel,110,Remedial action - Retirement pursuant to 80.1431(c),,6647,D3,2014-3
+2022,4,Biomass-Based Diesel,50,Invalid RIN or Credit,,7866957,D4,2022-4
+2019,5,Advanced Biofuel,120,Remedial Action - Retire for Compliance,,2573638,D5,2019-5
+2020,4,Biomass-Based Diesel,150,2020 Small Refinery Alternative Compliance,,3866768,D4,2020-4
+2014,5,Advanced Biofuel,50,Invalid RIN or Credit,,124706,D5,2014-5
+2018,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Importer,106342336,D4,2018-4
+2018,5,Advanced Biofuel,80,Demonstrate annual compliance,Refiner,175535962,D5,2018-5
+2022,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Exporter,728710359,D4,2022-4
+2023,4,Biomass-Based Diesel,150,2020 Small Refinery Alternative Compliance,,532815,D4,2023-4
+2024,5,Advanced Biofuel,70,Enforcement Obligation,,343466,D5,2024-5
+2010,6,Renewable Fuel,70,Enforcement Obligation,,50061329,D6,2010-6
+2013,5,Advanced Biofuel,60,Volume error correction,,23656,D5,2013-5
+2014,6,Renewable Fuel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,254064945,D6,2014-6
+2015,3,Cellulosic Biofuel,50,Invalid RIN or Credit,,2024139,D3,2015-3
+2015,7,Cellulosic Diesel,80,Demonstrate annual compliance,Refiner,190000,D7,2015-7
+2023,4,Biomass-Based Diesel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,68136807,D4,2023-4
+2024,6,Renewable Fuel,80,Demonstrate annual compliance,Importer,457386885,D6,2024-6
+2011,6,Renewable Fuel,130,Remediation of Invalid RIN or Credit Use for Compliance,,15534810,D6,2011-6
+2016,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Importer,97944153,D4,2016-4
+2017,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Refiner,3382684786,D4,2017-4
+2019,6,Renewable Fuel,50,Invalid RIN or Credit,,4310506,D6,2019-6
+2021,6,Renewable Fuel,70,Enforcement Obligation,,621738,D6,2021-6
+2023,3,Cellulosic Biofuel,70,Enforcement Obligation,,219156,D3,2023-3
+2021,4,Biomass-Based Diesel,150,2020 Small Refinery Alternative Compliance,,19692888,D4,2021-4
+2011,4,Biomass-Based Diesel,10,Reported spill,,8,D4,2011-4
+2018,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Refiner,3437244663,D4,2018-4
+2023,6,Renewable Fuel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,101241955,D6,2023-6
+2025,3,Cellulosic Biofuel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,80767594,D3,2025-3
+2013,4,Biomass-Based Diesel,70,Enforcement Obligation,,7278935,D4,2013-4
+2023,6,Renewable Fuel,70,Enforcement Obligation,,8665,D6,2023-6
+2018,4,Biomass-Based Diesel,110,Remedial action - Retirement pursuant to 80.1431(c),,2923637,D4,2018-4
+2018,4,Biomass-Based Diesel,30,Import volume correction,,84383,D4,2018-4
+2026,6,Renewable Fuel,10,Reported spill,,22,D6,2026-6
+2021,5,Advanced Biofuel,20,Contaminated or spoiled fuel,,36820,D5,2021-5
+2012,6,Renewable Fuel,80,Demonstrate annual compliance,Importer,506571724,D6,2012-6
+2013,6,Renewable Fuel,40,Renewable fuel used in an ocean-going vessel,,171191,D6,2013-6
+2020,3,Cellulosic Biofuel,50,Invalid RIN or Credit,,713562,D3,2020-3
+2022,6,Renewable Fuel,60,Volume error correction,,762235,D6,2022-6
+2022,7,Cellulosic Diesel,80,Demonstrate annual compliance,Refiner,236352,D7,2022-7
+2012,4,Biomass-Based Diesel,20,Contaminated or spoiled fuel,,108545,D4,2012-4
+2011,5,Advanced Biofuel,110,Remedial action - Retirement pursuant to 80.1431(c),,25792,D5,2011-5
+2017,6,Renewable Fuel,80,Demonstrate annual compliance,Refiner,13980701606,D6,2017-6
+2012,5,Advanced Biofuel,80,Demonstrate annual compliance,Exporter,1308704,D5,2012-5
+2017,3,Cellulosic Biofuel,80,Demonstrate annual compliance,Refiner,238832917,D3,2017-3
+2021,5,Advanced Biofuel,120,Remedial Action - Retire for Compliance,,8612,D5,2021-5
+2020,6,Renewable Fuel,80,Demonstrate annual compliance,Refiner,11671332085,D6,2020-6
+2015,4,Biomass-Based Diesel,70,Enforcement Obligation,,9725,D4,2015-4
+2015,4,Biomass-Based Diesel,160,Voluntary Retirement,,45209,D4,2015-4
+2017,4,Biomass-Based Diesel,120,Remedial Action - Retire for Compliance,,43234538,D4,2017-4
+2019,6,Renewable Fuel,80,Demonstrate annual compliance,Exporter,355149629,D6,2019-6
+2019,5,Advanced Biofuel,20,Contaminated or spoiled fuel,,137114,D5,2019-5
+2020,4,Biomass-Based Diesel,110,Remedial action - Retirement pursuant to 80.1431(c),,859926,D4,2020-4
+2025,5,Advanced Biofuel,50,Invalid RIN or Credit,,1291565,D5,2025-5
+2026,5,Advanced Biofuel,80,Demonstrate annual compliance,Exporter,28684072,D5,2026-5
+2013,4,Biomass-Based Diesel,30,Import volume correction,,4433491,D4,2013-4
+2016,4,Biomass-Based Diesel,110,Remedial action - Retirement pursuant to 80.1431(c),,315586,D4,2016-4
+2017,3,Cellulosic Biofuel,80,Demonstrate annual compliance,Importer,7691133,D3,2017-3
+2019,3,Cellulosic Biofuel,60,Volume error correction,,58206,D3,2019-3
+2017,3,Cellulosic Biofuel,110,Remedial action - Retirement pursuant to 80.1431(c),,1102074,D3,2017-3
+2020,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Exporter,511752623,D4,2020-4
+2021,5,Advanced Biofuel,50,Invalid RIN or Credit,,824414,D5,2021-5
+2012,6,Renewable Fuel,120,Remedial Action - Retire for Compliance,,464398,D6,2012-6
+2026,4,Biomass-Based Diesel,50,Invalid RIN or Credit,,10344057,D4,2026-4
+2010,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Importer,39785980,D4,2010-4
+2017,7,Cellulosic Diesel,80,Demonstrate annual compliance,Importer,60000,D7,2017-7
+2021,6,Renewable Fuel,20,Contaminated or spoiled fuel,,80910,D6,2021-6
+2022,3,Cellulosic Biofuel,110,Remedial action - Retirement pursuant to 80.1431(c),,184174,D3,2022-3
+2023,3,Cellulosic Biofuel,80,Demonstrate annual compliance,Refiner,717108943,D3,2023-3
+2024,6,Renewable Fuel,20,Contaminated or spoiled fuel,,74234,D6,2024-6
+2018,3,Cellulosic Biofuel,160,Voluntary Retirement,,5530,D3,2018-3
+2019,5,Advanced Biofuel,80,Demonstrate annual compliance,Importer,1919711,D5,2019-5
+2023,6,Renewable Fuel,80,Demonstrate annual compliance,Refiner,13846999698,D6,2023-6
+2026,5,Advanced Biofuel,20,Contaminated or spoiled fuel,,210032,D5,2026-5
+2025,7,Cellulosic Diesel,80,Demonstrate annual compliance,Refiner,224874,D7,2025-7
+2011,5,Advanced Biofuel,80,Demonstrate annual compliance,Importer,19047971,D5,2011-5
+2020,5,Advanced Biofuel,110,Remedial action - Retirement pursuant to 80.1431(c),,228092,D5,2020-5
+2016,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Exporter,245135392,D4,2016-4
+2017,6,Renewable Fuel,10,Reported spill,,18310,D6,2017-6
+2020,5,Advanced Biofuel,80,Demonstrate annual compliance,Refiner,301345947,D5,2020-5
+2022,6,Renewable Fuel,20,Contaminated or spoiled fuel,,39852,D6,2022-6
+2010,6,Renewable Fuel,60,Volume error correction,,5871570,D6,2010-6
+2011,6,Renewable Fuel,60,Volume error correction,,7707302,D6,2011-6
+2012,6,Renewable Fuel,60,Volume error correction,,1635835,D6,2012-6
+2013,4,Biomass-Based Diesel,60,Volume error correction,,933634,D4,2013-4
+2019,4,Biomass-Based Diesel,20,Contaminated or spoiled fuel,,344209,D4,2019-4
+2020,4,Biomass-Based Diesel,170,Feedstock using renewable fuel with RINs,,3334888,D4,2020-4
+2013,5,Advanced Biofuel,130,Remediation of Invalid RIN or Credit Use for Compliance,,98140,D5,2013-5
+2018,4,Biomass-Based Diesel,120,Remedial Action - Retire for Compliance,,12294997,D4,2018-4
+2020,4,Biomass-Based Diesel,50,Invalid RIN or Credit,,31448607,D4,2020-4
+2023,6,Renewable Fuel,150,2020 Small Refinery Alternative Compliance,,2808737,D6,2023-6
+2013,6,Renewable Fuel,130,Remediation of Invalid RIN or Credit Use for Compliance,,360,D6,2013-6
+2015,3,Cellulosic Biofuel,80,Demonstrate annual compliance,Importer,3685223,D3,2015-3
+2011,4,Biomass-Based Diesel,70,Enforcement Obligation,,582000,D4,2011-4
+2012,6,Renewable Fuel,10,Reported spill,,98707,D6,2012-6
+2018,3,Cellulosic Biofuel,50,Invalid RIN or Credit,,9969,D3,2018-3
+2019,6,Renewable Fuel,10,Reported spill,,719305,D6,2019-6
+2026,3,Cellulosic Biofuel,110,Remedial action - Retirement pursuant to 80.1431(c),,523672,D3,2026-3
+2021,3,Cellulosic Biofuel,50,Invalid RIN or Credit,,5206022,D3,2021-3
+2022,6,Renewable Fuel,50,Invalid RIN or Credit,,13290051,D6,2022-6
+2024,3,Cellulosic Biofuel,80,Demonstrate annual compliance,Refiner,975149280,D3,2024-3
+2014,4,Biomass-Based Diesel,130,Remediation of Invalid RIN or Credit Use for Compliance,,4514277,D4,2014-4
+2018,5,Advanced Biofuel,160,Voluntary Retirement,,24233,D5,2018-5
+2021,5,Advanced Biofuel,80,Demonstrate annual compliance,Exporter,487164,D5,2021-5
+2023,5,Advanced Biofuel,150,2020 Small Refinery Alternative Compliance,,0,D5,2023-5
+2017,3,Cellulosic Biofuel,50,Invalid RIN or Credit,,40073,D3,2017-3
+2020,4,Biomass-Based Diesel,20,Contaminated or spoiled fuel,,168622,D4,2020-4
+2010,5,Advanced Biofuel,80,Demonstrate annual compliance,Importer,1997710,D5,2010-5
+2011,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Exporter,87366593,D4,2011-4
+2013,3,Cellulosic Biofuel,80,Demonstrate annual compliance,Refiner,394163,D3,2013-3
+2021,6,Renewable Fuel,50,Invalid RIN or Credit,,11417351,D6,2021-6
+2024,3,Cellulosic Biofuel,50,Invalid RIN or Credit,,3958843,D3,2024-3
+2025,6,Renewable Fuel,60,Volume error correction,,104228,D6,2025-6
+2024,5,Advanced Biofuel,50,Invalid RIN or Credit,,10660,D5,2024-5
+2024,6,Renewable Fuel,160,Voluntary Retirement,,8008,D6,2024-6
+2021,5,Advanced Biofuel,80,Demonstrate annual compliance,Refiner,212887751,D5,2021-5
+2022,6,Renewable Fuel,80,Demonstrate annual compliance,Refiner,13379009357,D6,2022-6
+2023,4,Biomass-Based Diesel,50,Invalid RIN or Credit,,3985950,D4,2023-4
+2026,4,Biomass-Based Diesel,10,Reported spill,,22805,D4,2026-4
+2016,4,Biomass-Based Diesel,50,Invalid RIN or Credit,,5779755,D4,2016-4
+2018,6,Renewable Fuel,20,Contaminated or spoiled fuel,,91608,D6,2018-6
+2019,5,Advanced Biofuel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,477,D5,2019-5
+2020,6,Renewable Fuel,120,Remedial Action - Retire for Compliance,,2106793,D6,2020-6
+2023,5,Advanced Biofuel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,532728,D5,2023-5
+2011,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Importer,172688103,D4,2011-4
+2015,5,Advanced Biofuel,50,Invalid RIN or Credit,,262345,D5,2015-5
+2014,3,Cellulosic Biofuel,80,Demonstrate annual compliance,Refiner,32492377,D3,2014-3
+2017,3,Cellulosic Biofuel,60,Volume error correction,,5219,D3,2017-3
+2021,4,Biomass-Based Diesel,20,Contaminated or spoiled fuel,,170062,D4,2021-4
+2023,3,Cellulosic Biofuel,50,Invalid RIN or Credit,,1588183,D3,2023-3
+2024,5,Advanced Biofuel,20,Contaminated or spoiled fuel,,426829,D5,2024-5
+2025,3,Cellulosic Biofuel,50,Invalid RIN or Credit,,4189363,D3,2025-3
+2024,5,Advanced Biofuel,80,Demonstrate annual compliance,Importer,6823647,D5,2024-5
+2026,5,Advanced Biofuel,50,Invalid RIN or Credit,,2053929,D5,2026-5
+2012,6,Renewable Fuel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,1232868,D6,2012-6
+2011,4,Biomass-Based Diesel,120,Remedial Action - Retire for Compliance,,15130519,D4,2011-4
+2014,6,Renewable Fuel,110,Remedial action - Retirement pursuant to 80.1431(c),,11907196,D6,2014-6
+2018,5,Advanced Biofuel,120,Remedial Action - Retire for Compliance,,168452,D5,2018-5
+2025,5,Advanced Biofuel,80,Demonstrate annual compliance,Refiner,159596806,D5,2025-5
+2021,4,Biomass-Based Diesel,170,Feedstock using renewable fuel with RINs,,8179164,D4,2021-4
+2021,5,Advanced Biofuel,80,Demonstrate annual compliance,Importer,7841263,D5,2021-5
+2023,6,Renewable Fuel,60,Volume error correction,,1842201,D6,2023-6
+2023,4,Biomass-Based Diesel,130,Remediation of Invalid RIN or Credit Use for Compliance,,15388990,D4,2023-4
+2024,6,Renewable Fuel,110,Remedial action - Retirement pursuant to 80.1431(c),,2707966,D6,2024-6
+2013,7,Cellulosic Diesel,80,Demonstrate annual compliance,Importer,7553,D7,2013-7
+2013,4,Biomass-Based Diesel,110,Remedial action - Retirement pursuant to 80.1431(c),,515262,D4,2013-4
+2017,4,Biomass-Based Diesel,50,Invalid RIN or Credit,,16804657,D4,2017-4
+2017,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Importer,100044869,D4,2017-4
+2021,6,Renewable Fuel,130,Remediation of Invalid RIN or Credit Use for Compliance,,198545,D6,2021-6
+2025,3,Cellulosic Biofuel,40,Renewable fuel used in an ocean-going vessel,,1108,D3,2025-3
+2015,6,Renewable Fuel,110,Remedial action - Retirement pursuant to 80.1431(c),,2188598,D6,2015-6
+2015,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Importer,77920988,D4,2015-4
+2021,6,Renewable Fuel,80,Demonstrate annual compliance,Exporter,313025795,D6,2021-6
+2012,4,Biomass-Based Diesel,120,Remedial Action - Retire for Compliance,,53466,D4,2012-4
+2016,6,Renewable Fuel,130,Remediation of Invalid RIN or Credit Use for Compliance,,6591,D6,2016-6
+2016,6,Renewable Fuel,80,Demonstrate annual compliance,Importer,394478792,D6,2016-6
+2018,4,Biomass-Based Diesel,20,Contaminated or spoiled fuel,,185482,D4,2018-4
+2018,4,Biomass-Based Diesel,60,Volume error correction,,1698471,D4,2018-4
+2021,5,Advanced Biofuel,60,Volume error correction,,41338,D5,2021-5
+2015,4,Biomass-Based Diesel,130,Remediation of Invalid RIN or Credit Use for Compliance,,12029294,D4,2015-4
+2016,4,Biomass-Based Diesel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,36556846,D4,2016-4
+2019,4,Biomass-Based Diesel,160,Voluntary Retirement,,155435,D4,2019-4
+2011,4,Biomass-Based Diesel,110,Remedial action - Retirement pursuant to 80.1431(c),,221020,D4,2011-4
+2017,6,Renewable Fuel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,241551304,D6,2017-6
+2019,3,Cellulosic Biofuel,110,Remedial action - Retirement pursuant to 80.1431(c),,270776,D3,2019-3
+2023,6,Renewable Fuel,120,Remedial Action - Retire for Compliance,,1018,D6,2023-6
+2018,6,Renewable Fuel,10,Reported spill,,63489,D6,2018-6
+2018,6,Renewable Fuel,60,Volume error correction,,3482159,D6,2018-6
+2012,4,Biomass-Based Diesel,10,Reported spill,,525,D4,2012-4
+2012,5,Advanced Biofuel,10,Reported spill,,11,D5,2012-5
+2015,5,Advanced Biofuel,110,Remedial action - Retirement pursuant to 80.1431(c),,15781,D5,2015-5
+2014,6,Renewable Fuel,80,Demonstrate annual compliance,Refiner,13213183739,D6,2014-6
+2017,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Exporter,245171458,D4,2017-4
+2024,4,Biomass-Based Diesel,170,Feedstock using renewable fuel with RINs,,3012885,D4,2024-4
+2011,6,Renewable Fuel,50,Invalid RIN or Credit,,20308085,D6,2011-6
+2026,3,Cellulosic Biofuel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,54001663,D3,2026-3
+2020,6,Renewable Fuel,80,Demonstrate annual compliance,Exporter,311513241,D6,2020-6
+2021,3,Cellulosic Biofuel,110,Remedial action - Retirement pursuant to 80.1431(c),,188487,D3,2021-3
+2023,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Exporter,921794546,D4,2023-4
+2016,4,Biomass-Based Diesel,120,Remedial Action - Retire for Compliance,,322184,D4,2016-4
+2020,5,Advanced Biofuel,50,Invalid RIN or Credit,,15024,D5,2020-5
+2021,6,Renewable Fuel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,135074726,D6,2021-6
+2019,5,Advanced Biofuel,50,Invalid RIN or Credit,,196881,D5,2019-5
+2024,5,Advanced Biofuel,110,Remedial action - Retirement pursuant to 80.1431(c),,119726,D5,2024-5
+2024,5,Advanced Biofuel,80,Demonstrate annual compliance,Refiner,183288916,D5,2024-5
+2020,4,Biomass-Based Diesel,130,Remediation of Invalid RIN or Credit Use for Compliance,,4305,D4,2020-4
+2023,3,Cellulosic Biofuel,110,Remedial action - Retirement pursuant to 80.1431(c),,136542,D3,2023-3
+2025,5,Advanced Biofuel,80,Demonstrate annual compliance,Exporter,62972010,D5,2025-5
+2020,6,Renewable Fuel,20,Contaminated or spoiled fuel,,1546164,D6,2020-6
+2012,5,Advanced Biofuel,60,Volume error correction,,13963,D5,2012-5
+2017,6,Renewable Fuel,120,Remedial Action - Retire for Compliance,,79874230,D6,2017-6
+2023,6,Renewable Fuel,130,Remediation of Invalid RIN or Credit Use for Compliance,,24895,D6,2023-6
+2025,6,Renewable Fuel,70,Enforcement Obligation,,16639,D6,2025-6
+2025,5,Advanced Biofuel,10,Reported spill,,3667,D5,2025-5
+2026,3,Cellulosic Biofuel,60,Volume error correction,,550,D3,2026-3
+2011,5,Advanced Biofuel,60,Volume error correction,,778,D5,2011-5
+2013,3,Cellulosic Biofuel,80,Demonstrate annual compliance,Exporter,20069,D3,2013-3
+2019,7,Cellulosic Diesel,80,Demonstrate annual compliance,Importer,197470,D7,2019-7
+2023,6,Renewable Fuel,110,Remedial action - Retirement pursuant to 80.1431(c),,5072001,D6,2023-6
+2023,5,Advanced Biofuel,80,Demonstrate annual compliance,Exporter,65752652,D5,2023-5
+2011,4,Biomass-Based Diesel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,7502825,D4,2011-4
+2015,6,Renewable Fuel,60,Volume error correction,,1001385,D6,2015-6
+2026,6,Renewable Fuel,60,Volume error correction,,85403,D6,2026-6
+2014,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Exporter,122473882,D4,2014-4
+2017,4,Biomass-Based Diesel,110,Remedial action - Retirement pursuant to 80.1431(c),,934998,D4,2017-4
+2022,5,Advanced Biofuel,160,Voluntary Retirement,,3983943,D5,2022-5
+2024,6,Renewable Fuel,130,Remediation of Invalid RIN or Credit Use for Compliance,,137760,D6,2024-6
+2013,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Exporter,135486643,D4,2013-4
+2015,4,Biomass-Based Diesel,10,Reported spill,,1144,D4,2015-4
+2016,3,Cellulosic Biofuel,80,Demonstrate annual compliance,Refiner,183145903,D3,2016-3
+2019,4,Biomass-Based Diesel,60,Volume error correction,,628529,D4,2019-4
+2023,4,Biomass-Based Diesel,110,Remedial action - Retirement pursuant to 80.1431(c),,1845666,D4,2023-4
+2019,3,Cellulosic Biofuel,50,Invalid RIN or Credit,,1274223,D3,2019-3
+2023,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Refiner,6619237880,D4,2023-4
+2019,3,Cellulosic Biofuel,80,Demonstrate annual compliance,Importer,12719321,D3,2019-3
+2022,3,Cellulosic Biofuel,150,2020 Small Refinery Alternative Compliance,,1165933,D3,2022-3
+2026,4,Biomass-Based Diesel,70,Enforcement Obligation,,14450,D4,2026-4
+2019,4,Biomass-Based Diesel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,65921401,D4,2019-4
+2021,6,Renewable Fuel,110,Remedial action - Retirement pursuant to 80.1431(c),,7400179,D6,2021-6
+2026,6,Renewable Fuel,50,Invalid RIN or Credit,,1917279,D6,2026-6
+2014,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Importer,78071167,D4,2014-4
+2017,6,Renewable Fuel,130,Remediation of Invalid RIN or Credit Use for Compliance,,2114100,D6,2017-6
+2015,3,Cellulosic Biofuel,120,Remedial Action - Retire for Compliance,,511736,D3,2015-3
+2020,6,Renewable Fuel,60,Volume error correction,,3493966,D6,2020-6
+2024,3,Cellulosic Biofuel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,420102,D3,2024-3
+2016,4,Biomass-Based Diesel,160,Voluntary Retirement,,13348,D4,2016-4
+2017,6,Renewable Fuel,80,Demonstrate annual compliance,Importer,429050369,D6,2017-6
+2021,4,Biomass-Based Diesel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,47838602,D4,2021-4
+2022,5,Advanced Biofuel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,943395,D5,2022-5
+2013,5,Advanced Biofuel,80,Demonstrate annual compliance,Refiner,525788814,D5,2013-5
+2014,5,Advanced Biofuel,80,Demonstrate annual compliance,Importer,4229359,D5,2014-5
+2019,6,Renewable Fuel,60,Volume error correction,,6087150,D6,2019-6
+2018,6,Renewable Fuel,80,Demonstrate annual compliance,Importer,408096645,D6,2018-6
+2019,4,Biomass-Based Diesel,170,Feedstock using renewable fuel with RINs,,3187664,D4,2019-4
+2020,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Refiner,3588986829,D4,2020-4
+2021,6,Renewable Fuel,10,Reported spill,,15723,D6,2021-6
+2015,4,Biomass-Based Diesel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,29940361,D4,2015-4
+2018,3,Cellulosic Biofuel,120,Remedial Action - Retire for Compliance,,2340756,D3,2018-3
+2023,4,Biomass-Based Diesel,60,Volume error correction,,38565,D4,2023-4
+2024,6,Renewable Fuel,70,Enforcement Obligation,,20230860,D6,2024-6
+2010,4,Biomass-Based Diesel,130,Remediation of Invalid RIN or Credit Use for Compliance,,9539897,D4,2010-4
+2011,6,Renewable Fuel,80,Demonstrate annual compliance,Importer,1324299434,D6,2011-6
+2013,5,Advanced Biofuel,80,Demonstrate annual compliance,Importer,22877544,D5,2013-5
+2018,4,Biomass-Based Diesel,50,Invalid RIN or Credit,,16303582,D4,2018-4
+2018,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Exporter,245199991,D4,2018-4
+2018,7,Cellulosic Diesel,80,Demonstrate annual compliance,Refiner,2278194,D7,2018-7
+2022,4,Biomass-Based Diesel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,91500674,D4,2022-4
+2013,6,Renewable Fuel,80,Demonstrate annual compliance,Importer,457592216,D6,2013-6
+2019,4,Biomass-Based Diesel,50,Invalid RIN or Credit,,5858912,D4,2019-4
+2021,6,Renewable Fuel,80,Demonstrate annual compliance,Refiner,12731749028,D6,2021-6
+2015,4,Biomass-Based Diesel,50,Invalid RIN or Credit,,2604233,D4,2015-4
+2021,6,Renewable Fuel,150,2020 Small Refinery Alternative Compliance,,15251640,D6,2021-6
+2015,3,Cellulosic Biofuel,80,Demonstrate annual compliance,Refiner,135327420,D3,2015-3
+2017,6,Renewable Fuel,80,Demonstrate annual compliance,Exporter,403181427,D6,2017-6
+2018,5,Advanced Biofuel,80,Demonstrate annual compliance,Exporter,58659,D5,2018-5
+2020,6,Renewable Fuel,150,2020 Small Refinery Alternative Compliance,,69013076,D6,2020-6
+2022,3,Cellulosic Biofuel,80,Demonstrate annual compliance,Importer,26492184,D3,2022-3
+2025,6,Renewable Fuel,110,Remedial action - Retirement pursuant to 80.1431(c),,1485806,D6,2025-6
+2025,6,Renewable Fuel,50,Invalid RIN or Credit,,3895534,D6,2025-6
+2011,4,Biomass-Based Diesel,50,Invalid RIN or Credit,,42804235,D4,2011-4
+2016,6,Renewable Fuel,20,Contaminated or spoiled fuel,,246788,D6,2016-6
+2017,5,Advanced Biofuel,80,Demonstrate annual compliance,Importer,9395200,D5,2017-5
+2019,4,Biomass-Based Diesel,120,Remedial Action - Retire for Compliance,,45343619,D4,2019-4
+2020,3,Cellulosic Biofuel,110,Remedial action - Retirement pursuant to 80.1431(c),,192694,D3,2020-3
+2022,5,Advanced Biofuel,50,Invalid RIN or Credit,,6928395,D5,2022-5
+2024,6,Renewable Fuel,60,Volume error correction,,1175854,D6,2024-6
+2025,3,Cellulosic Biofuel,80,Demonstrate annual compliance,Exporter,806607,D3,2025-3
+2026,5,Advanced Biofuel,160,Voluntary Retirement,,410760,D5,2026-5
+2014,4,Biomass-Based Diesel,50,Invalid RIN or Credit,,6833365,D4,2014-4
+2015,6,Renewable Fuel,50,Invalid RIN or Credit,,3317742,D6,2015-6
+2021,4,Biomass-Based Diesel,70,Enforcement Obligation,,37458,D4,2021-4
+2025,4,Biomass-Based Diesel,60,Volume error correction,,6270,D4,2025-4
+2024,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Refiner,7824333721,D4,2024-4
+2024,7,Cellulosic Diesel,50,Invalid RIN or Credit,,23875,D7,2024-7
+2025,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Exporter,1167230984,D4,2025-4
+2022,5,Advanced Biofuel,130,Remediation of Invalid RIN or Credit Use for Compliance,,14180,D5,2022-5
+2012,5,Advanced Biofuel,120,Remedial Action - Retire for Compliance,,17627,D5,2012-5
+2023,6,Renewable Fuel,20,Contaminated or spoiled fuel,,505784,D6,2023-6
+2012,5,Advanced Biofuel,30,Import volume correction,,99695,D5,2012-5
+2019,5,Advanced Biofuel,80,Demonstrate annual compliance,Refiner,312437163,D5,2019-5
+2013,4,Biomass-Based Diesel,130,Remediation of Invalid RIN or Credit Use for Compliance,,4209831,D4,2013-4
+2022,4,Biomass-Based Diesel,60,Volume error correction,,3817,D4,2022-4
+2021,6,Renewable Fuel,80,Demonstrate annual compliance,Importer,566850198,D6,2021-6
+2016,6,Renewable Fuel,50,Invalid RIN or Credit,,14371253,D6,2016-6
+2025,6,Renewable Fuel,10,Reported spill,,166669,D6,2025-6
+2010,4,Biomass-Based Diesel,70,Enforcement Obligation,,6919575,D4,2010-4
+2015,6,Renewable Fuel,80,Demonstrate annual compliance,Exporter,409732534,D6,2015-6
+2015,3,Cellulosic Biofuel,110,Remedial action - Retirement pursuant to 80.1431(c),,100100,D3,2015-3
+2014,4,Biomass-Based Diesel,120,Remedial Action - Retire for Compliance,,1372052,D4,2014-4
+2017,6,Renewable Fuel,50,Invalid RIN or Credit,,14549117,D6,2017-6
+2019,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Importer,123027189,D4,2019-4
+2024,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Importer,251040648,D4,2024-4
+2026,5,Advanced Biofuel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,405532,D5,2026-5
+2013,7,Cellulosic Diesel,80,Demonstrate annual compliance,Refiner,376148,D7,2013-7
+2017,5,Advanced Biofuel,80,Demonstrate annual compliance,Refiner,135327591,D5,2017-5
+2025,4,Biomass-Based Diesel,20,Contaminated or spoiled fuel,,553749,D4,2025-4
+2016,5,Advanced Biofuel,70,Enforcement Obligation,,0,D5,2016-5
+2011,6,Renewable Fuel,20,Contaminated or spoiled fuel,,3466919,D6,2011-6
+2015,4,Biomass-Based Diesel,30,Import volume correction,,10416,D4,2015-4
+2019,3,Cellulosic Biofuel,80,Demonstrate annual compliance,Refiner,379018216,D3,2019-3
+2014,4,Biomass-Based Diesel,90,"Renewable fuel used or designated to be used in any application that is not transportation fuel, heating oil, or jet fuel",,81303420,D4,2014-4
+2019,6,Renewable Fuel,80,Demonstrate annual compliance,Refiner,13315758265,D6,2019-6
+2021,4,Biomass-Based Diesel,110,Remedial action - Retirement pursuant to 80.1431(c),,638669,D4,2021-4
+2026,4,Biomass-Based Diesel,40,Renewable fuel used in an ocean-going vessel,,197706,D4,2026-4
+2020,4,Biomass-Based Diesel,80,Demonstrate annual compliance,Importer,140255096,D4,2020-4
+2022,3,Cellulosic Biofuel,50,Invalid RIN or Credit,,5286255,D3,2022-3
+2020,7,Cellulosic Diesel,80,Demonstrate annual compliance,Refiner,55892,D7,2020-7
+2025,3,Cellulosic Biofuel,130,Remediation of Invalid RIN or Credit Use for Compliance,,20771,D3,2025-3
+2012,6,Renewable Fuel,50,Invalid RIN or Credit,,5317705,D6,2012-6
+2018,5,Advanced Biofuel,60,Volume error correction,,40170,D5,2018-5
+2018,5,Advanced Biofuel,50,Invalid RIN or Credit,,856210,D5,2018-5
+2019,5,Advanced Biofuel,110,Remedial action - Retirement pursuant to 80.1431(c),,29817,D5,2019-5
+2021,4,Biomass-Based Diesel,120,Remedial Action - Retire for Compliance,,940083,D4,2021-4

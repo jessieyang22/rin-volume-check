@@ -1,0 +1,428 @@
+rin_year,d_code,fuel,reason_code,reason,rins,d_code_txt,key
+2010,4,Biomass-Based Diesel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),160173026,D4,2010-4
+2010,4,Biomass-Based Diesel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),109860366,D4,2010-4
+2010,4,Biomass-Based Diesel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),10808105,D4,2010-4
+2010,4,Biomass-Based Diesel,40,Upstream Delegation for Blending as per 40 CFR 80.1440,369370,D4,2010-4
+2010,4,Biomass-Based Diesel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),11364313,D4,2010-4
+2010,4,Biomass-Based Diesel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),11679354,D4,2010-4
+2010,4,Biomass-Based Diesel,70,Use in a non-road engine or vehicle,4726943,D4,2010-4
+2010,4,Biomass-Based Diesel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),625042,D4,2010-4
+2010,4,Biomass-Based Diesel,90,Delayed RIN Separation per 40 CFR 80.1426(g)(8) only,6061590,D4,2010-4
+2010,5,Advanced Biofuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),4291939,D5,2010-5
+2010,5,Advanced Biofuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),3881692,D5,2010-5
+2010,5,Advanced Biofuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),43773,D5,2010-5
+2010,5,Advanced Biofuel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),115287,D5,2010-5
+2010,5,Advanced Biofuel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),2310464,D5,2010-5
+2010,5,Advanced Biofuel,70,Use in a non-road engine or vehicle,299482,D5,2010-5
+2010,5,Advanced Biofuel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),17600719,D5,2010-5
+2010,5,Advanced Biofuel,90,Delayed RIN Separation per 40 CFR 80.1426(g)(8) only,10400,D5,2010-5
+2010,6,Renewable Fuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),5715301290,D6,2010-6
+2010,6,Renewable Fuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),896403383,D6,2010-6
+2010,6,Renewable Fuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),31137164,D6,2010-6
+2010,6,Renewable Fuel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),99075488,D6,2010-6
+2010,6,Renewable Fuel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),2972,D6,2010-6
+2010,6,Renewable Fuel,70,Use in a non-road engine or vehicle,7737,D6,2010-6
+2010,6,Renewable Fuel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),8011,D6,2010-6
+2011,4,Biomass-Based Diesel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),1075151604,D4,2011-4
+2011,4,Biomass-Based Diesel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),455618134,D4,2011-4
+2011,4,Biomass-Based Diesel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),71090030,D4,2011-4
+2011,4,Biomass-Based Diesel,40,Upstream Delegation for Blending as per 40 CFR 80.1440,774551,D4,2011-4
+2011,4,Biomass-Based Diesel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),22487215,D4,2011-4
+2011,4,Biomass-Based Diesel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),16493920,D4,2011-4
+2011,4,Biomass-Based Diesel,70,Use in a non-road engine or vehicle,13154434,D4,2011-4
+2011,4,Biomass-Based Diesel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),21753922,D4,2011-4
+2011,5,Advanced Biofuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),177979941,D5,2011-5
+2011,5,Advanced Biofuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),13211508,D5,2011-5
+2011,5,Advanced Biofuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),361040,D5,2011-5
+2011,5,Advanced Biofuel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),10287755,D5,2011-5
+2011,5,Advanced Biofuel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),4534583,D5,2011-5
+2011,5,Advanced Biofuel,70,Use in a non-road engine or vehicle,133260,D5,2011-5
+2011,5,Advanced Biofuel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),18133562,D5,2011-5
+2011,6,Renewable Fuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),11862588480,D6,2011-6
+2011,6,Renewable Fuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),1315844089,D6,2011-6
+2011,6,Renewable Fuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),60179530,D6,2011-6
+2011,6,Renewable Fuel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),327446804,D6,2011-6
+2011,6,Renewable Fuel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),201334,D6,2011-6
+2011,6,Renewable Fuel,70,Use in a non-road engine or vehicle,7974,D6,2011-6
+2011,6,Renewable Fuel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),8824,D6,2011-6
+2012,4,Biomass-Based Diesel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),938811848,D4,2012-4
+2012,4,Biomass-Based Diesel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),614298488,D4,2012-4
+2012,4,Biomass-Based Diesel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),29632887,D4,2012-4
+2012,4,Biomass-Based Diesel,40,Upstream Delegation for Blending as per 40 CFR 80.1440,713648,D4,2012-4
+2012,4,Biomass-Based Diesel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),69444600,D4,2012-4
+2012,4,Biomass-Based Diesel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),12520015,D4,2012-4
+2012,4,Biomass-Based Diesel,70,Use in a non-road engine or vehicle,11650136,D4,2012-4
+2012,4,Biomass-Based Diesel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),14510189,D4,2012-4
+2012,5,Advanced Biofuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),297936198,D5,2012-5
+2012,5,Advanced Biofuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),281237625,D5,2012-5
+2012,5,Advanced Biofuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),11573756,D5,2012-5
+2012,5,Advanced Biofuel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),5342349,D5,2012-5
+2012,5,Advanced Biofuel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),57551,D5,2012-5
+2012,5,Advanced Biofuel,70,Use in a non-road engine or vehicle,16,D5,2012-5
+2012,5,Advanced Biofuel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),3824678,D5,2012-5
+2012,6,Renewable Fuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),11091669720,D6,2012-6
+2012,6,Renewable Fuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),1667028033,D6,2012-6
+2012,6,Renewable Fuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),37509741,D6,2012-6
+2012,6,Renewable Fuel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),170605738,D6,2012-6
+2012,6,Renewable Fuel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),1504003,D6,2012-6
+2012,6,Renewable Fuel,70,Use in a non-road engine or vehicle,72707,D6,2012-6
+2012,6,Renewable Fuel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),218996,D6,2012-6
+2012,7,Cellulosic Diesel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),1741,D7,2012-7
+2013,3,Cellulosic Biofuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),107821,D3,2013-3
+2013,3,Cellulosic Biofuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),281828,D3,2013-3
+2013,3,Cellulosic Biofuel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),33091,D3,2013-3
+2013,4,Biomass-Based Diesel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),1566016270,D4,2013-4
+2013,4,Biomass-Based Diesel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),879844023,D4,2013-4
+2013,4,Biomass-Based Diesel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),25543579,D4,2013-4
+2013,4,Biomass-Based Diesel,40,Upstream Delegation for Blending as per 40 CFR 80.1440,451733,D4,2013-4
+2013,4,Biomass-Based Diesel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),160543607,D4,2013-4
+2013,4,Biomass-Based Diesel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),7813063,D4,2013-4
+2013,4,Biomass-Based Diesel,70,Use in a non-road engine or vehicle,9558241,D4,2013-4
+2013,4,Biomass-Based Diesel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),9771305,D4,2013-4
+2013,5,Advanced Biofuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),297061167,D5,2013-5
+2013,5,Advanced Biofuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),232513411,D5,2013-5
+2013,5,Advanced Biofuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),25626991,D5,2013-5
+2013,5,Advanced Biofuel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),256241,D5,2013-5
+2013,5,Advanced Biofuel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),1277,D5,2013-5
+2013,6,Renewable Fuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),11123541562,D6,2013-6
+2013,6,Renewable Fuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),1912463107,D6,2013-6
+2013,6,Renewable Fuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),29831661,D6,2013-6
+2013,6,Renewable Fuel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),168526388,D6,2013-6
+2013,6,Renewable Fuel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),2181838,D6,2013-6
+2013,6,Renewable Fuel,70,Use in a non-road engine or vehicle,6376322,D6,2013-6
+2013,6,Renewable Fuel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),775090,D6,2013-6
+2013,7,Cellulosic Diesel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),216951,D7,2013-7
+2013,7,Cellulosic Diesel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),178826,D7,2013-7
+2014,3,Cellulosic Biofuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),712878,D3,2014-3
+2014,3,Cellulosic Biofuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),124882,D3,2014-3
+2014,3,Cellulosic Biofuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),32133362,D3,2014-3
+2014,3,Cellulosic Biofuel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),909,D3,2014-3
+2014,3,Cellulosic Biofuel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),359413,D3,2014-3
+2014,4,Biomass-Based Diesel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),1524181150,D4,2014-4
+2014,4,Biomass-Based Diesel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),939389085,D4,2014-4
+2014,4,Biomass-Based Diesel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),20222529,D4,2014-4
+2014,4,Biomass-Based Diesel,40,Upstream Delegation for Blending as per 40 CFR 80.1440,299207,D4,2014-4
+2014,4,Biomass-Based Diesel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),108662612,D4,2014-4
+2014,4,Biomass-Based Diesel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),7077718,D4,2014-4
+2014,4,Biomass-Based Diesel,70,Use in a non-road engine or vehicle,8940554,D4,2014-4
+2014,4,Biomass-Based Diesel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),8044082,D4,2014-4
+2014,5,Advanced Biofuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),70598527,D5,2014-5
+2014,5,Advanced Biofuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),50693235,D5,2014-5
+2014,5,Advanced Biofuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),20268112,D5,2014-5
+2014,5,Advanced Biofuel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),1746771,D5,2014-5
+2014,5,Advanced Biofuel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),114191,D5,2014-5
+2014,6,Renewable Fuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),11548595190,D6,2014-6
+2014,6,Renewable Fuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),2147494964,D6,2014-6
+2014,6,Renewable Fuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),118841474,D6,2014-6
+2014,6,Renewable Fuel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),245188772,D6,2014-6
+2014,6,Renewable Fuel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),13832768,D6,2014-6
+2014,6,Renewable Fuel,70,Use in a non-road engine or vehicle,133207,D6,2014-6
+2014,6,Renewable Fuel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),699622,D6,2014-6
+2014,7,Cellulosic Diesel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),8859,D7,2014-7
+2014,7,Cellulosic Diesel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),30084,D7,2014-7
+2014,7,Cellulosic Diesel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),15365,D7,2014-7
+2015,3,Cellulosic Biofuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),2090649,D3,2015-3
+2015,3,Cellulosic Biofuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),27137,D3,2015-3
+2015,3,Cellulosic Biofuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),137803991,D3,2015-3
+2015,3,Cellulosic Biofuel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),711165,D3,2015-3
+2015,4,Biomass-Based Diesel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),1444505834,D4,2015-4
+2015,4,Biomass-Based Diesel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),1110635778,D4,2015-4
+2015,4,Biomass-Based Diesel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),14779947,D4,2015-4
+2015,4,Biomass-Based Diesel,40,Upstream Delegation for Blending as per 40 CFR 80.1440,67771,D4,2015-4
+2015,4,Biomass-Based Diesel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),171092368,D4,2015-4
+2015,4,Biomass-Based Diesel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),7185495,D4,2015-4
+2015,4,Biomass-Based Diesel,70,Use in a non-road engine or vehicle,7359395,D4,2015-4
+2015,4,Biomass-Based Diesel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),9201957,D4,2015-4
+2015,5,Advanced Biofuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),112311787,D5,2015-5
+2015,5,Advanced Biofuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),32093643,D5,2015-5
+2015,5,Advanced Biofuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),5022,D5,2015-5
+2015,5,Advanced Biofuel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),1759858,D5,2015-5
+2015,5,Advanced Biofuel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),847149,D5,2015-5
+2015,6,Renewable Fuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),11675952759,D6,2015-6
+2015,6,Renewable Fuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),2564857979,D6,2015-6
+2015,6,Renewable Fuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),40164063,D6,2015-6
+2015,6,Renewable Fuel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),361459907,D6,2015-6
+2015,6,Renewable Fuel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),1890554,D6,2015-6
+2015,6,Renewable Fuel,70,Use in a non-road engine or vehicle,123073,D6,2015-6
+2015,6,Renewable Fuel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),533886,D6,2015-6
+2015,7,Cellulosic Diesel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),221705,D7,2015-7
+2015,7,Cellulosic Diesel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),43453,D7,2015-7
+2016,3,Cellulosic Biofuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),3738639,D3,2016-3
+2016,3,Cellulosic Biofuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),109704,D3,2016-3
+2016,3,Cellulosic Biofuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),186260277,D3,2016-3
+2016,3,Cellulosic Biofuel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),1099395,D3,2016-3
+2016,4,Biomass-Based Diesel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),1933538220,D4,2016-4
+2016,4,Biomass-Based Diesel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),1797937586,D4,2016-4
+2016,4,Biomass-Based Diesel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),19140476,D4,2016-4
+2016,4,Biomass-Based Diesel,40,Upstream Delegation for Blending as per 40 CFR 80.1440,627266,D4,2016-4
+2016,4,Biomass-Based Diesel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),188888587,D4,2016-4
+2016,4,Biomass-Based Diesel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),12063911,D4,2016-4
+2016,4,Biomass-Based Diesel,70,Use in a non-road engine or vehicle,7526857,D4,2016-4
+2016,4,Biomass-Based Diesel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),11054439,D4,2016-4
+2016,5,Advanced Biofuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),82864567,D5,2016-5
+2016,5,Advanced Biofuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),12187997,D5,2016-5
+2016,5,Advanced Biofuel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),1400001,D5,2016-5
+2016,5,Advanced Biofuel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),1522836,D5,2016-5
+2016,6,Renewable Fuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),11962327912,D6,2016-6
+2016,6,Renewable Fuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),2670997685,D6,2016-6
+2016,6,Renewable Fuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),35719041,D6,2016-6
+2016,6,Renewable Fuel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),270994771,D6,2016-6
+2016,6,Renewable Fuel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),1738109,D6,2016-6
+2016,6,Renewable Fuel,70,Use in a non-road engine or vehicle,24389,D6,2016-6
+2016,6,Renewable Fuel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),1520616,D6,2016-6
+2016,7,Cellulosic Diesel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),521671,D7,2016-7
+2017,3,Cellulosic Biofuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),11117551,D3,2017-3
+2017,3,Cellulosic Biofuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),209988,D3,2017-3
+2017,3,Cellulosic Biofuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),239863257,D3,2017-3
+2017,4,Biomass-Based Diesel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),1873180397,D4,2017-4
+2017,4,Biomass-Based Diesel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),1593384013,D4,2017-4
+2017,4,Biomass-Based Diesel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),19877884,D4,2017-4
+2017,4,Biomass-Based Diesel,40,Upstream Delegation for Blending as per 40 CFR 80.1440,420155,D4,2017-4
+2017,4,Biomass-Based Diesel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),326140261,D4,2017-4
+2017,4,Biomass-Based Diesel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),23842909,D4,2017-4
+2017,4,Biomass-Based Diesel,70,Use in a non-road engine or vehicle,6358161,D4,2017-4
+2017,4,Biomass-Based Diesel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),8576487,D4,2017-4
+2017,5,Advanced Biofuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),124906426,D5,2017-5
+2017,5,Advanced Biofuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),15652633,D5,2017-5
+2017,5,Advanced Biofuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),2017521,D5,2017-5
+2017,5,Advanced Biofuel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),535141,D5,2017-5
+2017,5,Advanced Biofuel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),14160,D5,2017-5
+2017,5,Advanced Biofuel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),1942591,D5,2017-5
+2017,6,Renewable Fuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),11887267041,D6,2017-6
+2017,6,Renewable Fuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),2894155738,D6,2017-6
+2017,6,Renewable Fuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),59581373,D6,2017-6
+2017,6,Renewable Fuel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),184567236,D6,2017-6
+2017,6,Renewable Fuel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),885266,D6,2017-6
+2017,7,Cellulosic Diesel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),459,D7,2017-7
+2017,7,Cellulosic Diesel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),282632,D7,2017-7
+2017,7,Cellulosic Diesel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),1385201,D7,2017-7
+2018,3,Cellulosic Biofuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),5948548,D3,2018-3
+2018,3,Cellulosic Biofuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),2562968,D3,2018-3
+2018,3,Cellulosic Biofuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),303975323,D3,2018-3
+2018,4,Biomass-Based Diesel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),1856468665,D4,2018-4
+2018,4,Biomass-Based Diesel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),1671704558,D4,2018-4
+2018,4,Biomass-Based Diesel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),28991578,D4,2018-4
+2018,4,Biomass-Based Diesel,40,Upstream Delegation for Blending as per 40 CFR 80.1440,93441,D4,2018-4
+2018,4,Biomass-Based Diesel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),229576733,D4,2018-4
+2018,4,Biomass-Based Diesel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),16265241,D4,2018-4
+2018,4,Biomass-Based Diesel,70,Use in a non-road engine or vehicle,5158375,D4,2018-4
+2018,4,Biomass-Based Diesel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),12018170,D4,2018-4
+2018,5,Advanced Biofuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),159754856,D5,2018-5
+2018,5,Advanced Biofuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),14198767,D5,2018-5
+2018,5,Advanced Biofuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),1160742,D5,2018-5
+2018,5,Advanced Biofuel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),748406,D5,2018-5
+2018,5,Advanced Biofuel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),2822612,D5,2018-5
+2018,6,Renewable Fuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),11841850625,D6,2018-6
+2018,6,Renewable Fuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),2687723981,D6,2018-6
+2018,6,Renewable Fuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),126163067,D6,2018-6
+2018,6,Renewable Fuel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),334885629,D6,2018-6
+2018,6,Renewable Fuel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),926803,D6,2018-6
+2018,6,Renewable Fuel,70,Use in a non-road engine or vehicle,7615,D6,2018-6
+2018,6,Renewable Fuel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),135800,D6,2018-6
+2018,7,Cellulosic Diesel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),11256,D7,2018-7
+2018,7,Cellulosic Diesel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),2440000,D7,2018-7
+2019,3,Cellulosic Biofuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),9608160,D3,2019-3
+2019,3,Cellulosic Biofuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),191012,D3,2019-3
+2019,3,Cellulosic Biofuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),403861251,D3,2019-3
+2019,4,Biomass-Based Diesel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),1849188588,D4,2019-4
+2019,4,Biomass-Based Diesel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),1860606680,D4,2019-4
+2019,4,Biomass-Based Diesel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),27482652,D4,2019-4
+2019,4,Biomass-Based Diesel,40,Upstream Delegation for Blending as per 40 CFR 80.1440,76796,D4,2019-4
+2019,4,Biomass-Based Diesel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),301705652,D4,2019-4
+2019,4,Biomass-Based Diesel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),25569105,D4,2019-4
+2019,4,Biomass-Based Diesel,70,Use in a non-road engine or vehicle,4417576,D4,2019-4
+2019,4,Biomass-Based Diesel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),2648580,D4,2019-4
+2019,5,Advanced Biofuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),289233257,D5,2019-5
+2019,5,Advanced Biofuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),21413253,D5,2019-5
+2019,5,Advanced Biofuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),3233027,D5,2019-5
+2019,5,Advanced Biofuel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),5040107,D5,2019-5
+2019,5,Advanced Biofuel,70,Use in a non-road engine or vehicle,13014,D5,2019-5
+2019,5,Advanced Biofuel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),3263006,D5,2019-5
+2019,6,Renewable Fuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),11425540301,D6,2019-6
+2019,6,Renewable Fuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),2819616688,D6,2019-6
+2019,6,Renewable Fuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),88623783,D6,2019-6
+2019,6,Renewable Fuel,40,Upstream Delegation for Blending as per 40 CFR 80.1440,69478,D6,2019-6
+2019,6,Renewable Fuel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),376136455,D6,2019-6
+2019,6,Renewable Fuel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),222729,D6,2019-6
+2019,6,Renewable Fuel,70,Use in a non-road engine or vehicle,2339,D6,2019-6
+2019,6,Renewable Fuel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),1133685,D6,2019-6
+2019,7,Cellulosic Diesel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),1315943,D7,2019-7
+2020,3,Cellulosic Biofuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),577213,D3,2020-3
+2020,3,Cellulosic Biofuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),719337,D3,2020-3
+2020,3,Cellulosic Biofuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),503602219,D3,2020-3
+2020,3,Cellulosic Biofuel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),754622,D3,2020-3
+2020,4,Biomass-Based Diesel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),1738527848,D4,2020-4
+2020,4,Biomass-Based Diesel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),2056449323,D4,2020-4
+2020,4,Biomass-Based Diesel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),17123147,D4,2020-4
+2020,4,Biomass-Based Diesel,40,Upstream Delegation for Blending as per 40 CFR 80.1440,43831,D4,2020-4
+2020,4,Biomass-Based Diesel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),497998902,D4,2020-4
+2020,4,Biomass-Based Diesel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),18991697,D4,2020-4
+2020,4,Biomass-Based Diesel,70,Use in a non-road engine or vehicle,2751199,D4,2020-4
+2020,4,Biomass-Based Diesel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),10576905,D4,2020-4
+2020,5,Advanced Biofuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),274563238,D5,2020-5
+2020,5,Advanced Biofuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),37769932,D5,2020-5
+2020,5,Advanced Biofuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),162562,D5,2020-5
+2020,5,Advanced Biofuel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),19872708,D5,2020-5
+2020,5,Advanced Biofuel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),2868136,D5,2020-5
+2020,6,Renewable Fuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),10027476312,D6,2020-6
+2020,6,Renewable Fuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),2299534389,D6,2020-6
+2020,6,Renewable Fuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),128530967,D6,2020-6
+2020,6,Renewable Fuel,40,Upstream Delegation for Blending as per 40 CFR 80.1440,94569,D6,2020-6
+2020,6,Renewable Fuel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),383319293,D6,2020-6
+2020,6,Renewable Fuel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),121564,D6,2020-6
+2020,6,Renewable Fuel,70,Use in a non-road engine or vehicle,276765,D6,2020-6
+2020,6,Renewable Fuel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),1554,D6,2020-6
+2020,7,Cellulosic Diesel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),55892,D7,2020-7
+2021,3,Cellulosic Biofuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),11788,D3,2021-3
+2021,3,Cellulosic Biofuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),563619897,D3,2021-3
+2021,3,Cellulosic Biofuel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),573311,D3,2021-3
+2021,4,Biomass-Based Diesel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),1745860459,D4,2021-4
+2021,4,Biomass-Based Diesel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),2540911779,D4,2021-4
+2021,4,Biomass-Based Diesel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),10585450,D4,2021-4
+2021,4,Biomass-Based Diesel,40,Upstream Delegation for Blending as per 40 CFR 80.1440,13070,D4,2021-4
+2021,4,Biomass-Based Diesel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),488853952,D4,2021-4
+2021,4,Biomass-Based Diesel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),11392569,D4,2021-4
+2021,4,Biomass-Based Diesel,70,Use in a non-road engine or vehicle,2138754,D4,2021-4
+2021,4,Biomass-Based Diesel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),9729088,D4,2021-4
+2021,5,Advanced Biofuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),170523506,D5,2021-5
+2021,5,Advanced Biofuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),38920731,D5,2021-5
+2021,5,Advanced Biofuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),2009005,D5,2021-5
+2021,5,Advanced Biofuel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),19867666,D5,2021-5
+2021,5,Advanced Biofuel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),2160903,D5,2021-5
+2021,6,Renewable Fuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),10386261531,D6,2021-6
+2021,6,Renewable Fuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),3251228675,D6,2021-6
+2021,6,Renewable Fuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),101491342,D6,2021-6
+2021,6,Renewable Fuel,40,Upstream Delegation for Blending as per 40 CFR 80.1440,64048,D6,2021-6
+2021,6,Renewable Fuel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),361458987,D6,2021-6
+2021,6,Renewable Fuel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),738210,D6,2021-6
+2021,7,Cellulosic Diesel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),60338,D7,2021-7
+2021,7,Cellulosic Diesel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),187180,D7,2021-7
+2022,3,Cellulosic Biofuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),51035,D3,2022-3
+2022,3,Cellulosic Biofuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),667172588,D3,2022-3
+2022,3,Cellulosic Biofuel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),1396503,D3,2022-3
+2022,4,Biomass-Based Diesel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),2667999090,D4,2022-4
+2022,4,Biomass-Based Diesel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),2331193181,D4,2022-4
+2022,4,Biomass-Based Diesel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),8616549,D4,2022-4
+2022,4,Biomass-Based Diesel,40,Upstream Delegation for Blending as per 40 CFR 80.1440,8208,D4,2022-4
+2022,4,Biomass-Based Diesel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),637662243,D4,2022-4
+2022,4,Biomass-Based Diesel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),7387845,D4,2022-4
+2022,4,Biomass-Based Diesel,70,Use in a non-road engine or vehicle,1295360,D4,2022-4
+2022,4,Biomass-Based Diesel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),9644182,D4,2022-4
+2022,5,Advanced Biofuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),279450997,D5,2022-5
+2022,5,Advanced Biofuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),25844370,D5,2022-5
+2022,5,Advanced Biofuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),4933338,D5,2022-5
+2022,5,Advanced Biofuel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),25897036,D5,2022-5
+2022,5,Advanced Biofuel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),3042574,D5,2022-5
+2022,6,Renewable Fuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),10955632270,D6,2022-6
+2022,6,Renewable Fuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),3029863497,D6,2022-6
+2022,6,Renewable Fuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),60013147,D6,2022-6
+2022,6,Renewable Fuel,40,Upstream Delegation for Blending as per 40 CFR 80.1440,208432,D6,2022-6
+2022,6,Renewable Fuel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),355390504,D6,2022-6
+2022,6,Renewable Fuel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),5423036,D6,2022-6
+2022,6,Renewable Fuel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),12311,D6,2022-6
+2022,7,Cellulosic Diesel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),236352,D7,2022-7
+2023,3,Cellulosic Biofuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),1598,D3,2023-3
+2023,3,Cellulosic Biofuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),772438384,D3,2023-3
+2023,3,Cellulosic Biofuel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),1236533,D3,2023-3
+2023,3,Cellulosic Biofuel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),1003399,D3,2023-3
+2023,4,Biomass-Based Diesel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),3432695543,D4,2023-4
+2023,4,Biomass-Based Diesel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),3369966263,D4,2023-4
+2023,4,Biomass-Based Diesel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),136122545,D4,2023-4
+2023,4,Biomass-Based Diesel,40,Upstream Delegation for Blending as per 40 CFR 80.1440,2985,D4,2023-4
+2023,4,Biomass-Based Diesel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),903262875,D4,2023-4
+2023,4,Biomass-Based Diesel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),9456773,D4,2023-4
+2023,4,Biomass-Based Diesel,70,Use in a non-road engine or vehicle,1373879,D4,2023-4
+2023,4,Biomass-Based Diesel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),9498211,D4,2023-4
+2023,5,Advanced Biofuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),193835154,D5,2023-5
+2023,5,Advanced Biofuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),21183908,D5,2023-5
+2023,5,Advanced Biofuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),6083603,D5,2023-5
+2023,5,Advanced Biofuel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),37939493,D5,2023-5
+2023,5,Advanced Biofuel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),3984191,D5,2023-5
+2023,6,Renewable Fuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),10750418179,D6,2023-6
+2023,6,Renewable Fuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),3288969523,D6,2023-6
+2023,6,Renewable Fuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),270415875,D6,2023-6
+2023,6,Renewable Fuel,40,Upstream Delegation for Blending as per 40 CFR 80.1440,240202,D6,2023-6
+2023,6,Renewable Fuel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),410072502,D6,2023-6
+2023,6,Renewable Fuel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),281140,D6,2023-6
+2023,6,Renewable Fuel,70,Use in a non-road engine or vehicle,2400,D6,2023-6
+2023,7,Cellulosic Diesel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),208643,D7,2023-7
+2024,3,Cellulosic Biofuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),35091373,D3,2024-3
+2024,3,Cellulosic Biofuel,110,Used as Transportation Fuel,8694035,D3,2024-3
+2024,3,Cellulosic Biofuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),1618967,D3,2024-3
+2024,3,Cellulosic Biofuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),963777084,D3,2024-3
+2024,3,Cellulosic Biofuel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),6378270,D3,2024-3
+2024,4,Biomass-Based Diesel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),4341226765,D4,2024-4
+2024,4,Biomass-Based Diesel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),3830706295,D4,2024-4
+2024,4,Biomass-Based Diesel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),61223722,D4,2024-4
+2024,4,Biomass-Based Diesel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),902875254,D4,2024-4
+2024,4,Biomass-Based Diesel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),6352557,D4,2024-4
+2024,4,Biomass-Based Diesel,70,Use in a non-road engine or vehicle,4518649,D4,2024-4
+2024,4,Biomass-Based Diesel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),15164899,D4,2024-4
+2024,5,Advanced Biofuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),181915262,D5,2024-5
+2024,5,Advanced Biofuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),19956866,D5,2024-5
+2024,5,Advanced Biofuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),4353447,D5,2024-5
+2024,5,Advanced Biofuel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),34020650,D5,2024-5
+2024,5,Advanced Biofuel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),4449630,D5,2024-5
+2024,6,Renewable Fuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),10977680181,D6,2024-6
+2024,6,Renewable Fuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),3312304829,D6,2024-6
+2024,6,Renewable Fuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),71454031,D6,2024-6
+2024,6,Renewable Fuel,40,Upstream Delegation for Blending as per 40 CFR 80.1440,210533,D6,2024-6
+2024,6,Renewable Fuel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),521098507,D6,2024-6
+2024,6,Renewable Fuel,70,Use in a non-road engine or vehicle,5057,D6,2024-6
+2024,7,Cellulosic Diesel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),283259,D7,2024-7
+2025,3,Cellulosic Biofuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),66686473,D3,2025-3
+2025,3,Cellulosic Biofuel,110,Used as Transportation Fuel,1121690609,D3,2025-3
+2025,3,Cellulosic Biofuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),6201058,D3,2025-3
+2025,3,Cellulosic Biofuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),1160942,D3,2025-3
+2025,3,Cellulosic Biofuel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),9513212,D3,2025-3
+2025,4,Biomass-Based Diesel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),3650920156,D4,2025-4
+2025,4,Biomass-Based Diesel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),2623121129,D4,2025-4
+2025,4,Biomass-Based Diesel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),4859499,D4,2025-4
+2025,4,Biomass-Based Diesel,40,Upstream Delegation for Blending as per 40 CFR 80.1440,77841,D4,2025-4
+2025,4,Biomass-Based Diesel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),817953434,D4,2025-4
+2025,4,Biomass-Based Diesel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),12821018,D4,2025-4
+2025,4,Biomass-Based Diesel,70,Use in a non-road engine or vehicle,3659490,D4,2025-4
+2025,4,Biomass-Based Diesel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),7256475,D4,2025-4
+2025,5,Advanced Biofuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),209349105,D5,2025-5
+2025,5,Advanced Biofuel,110,Used as Transportation Fuel,435391,D5,2025-5
+2025,5,Advanced Biofuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),18636302,D5,2025-5
+2025,5,Advanced Biofuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),4304849,D5,2025-5
+2025,5,Advanced Biofuel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),42071852,D5,2025-5
+2025,5,Advanced Biofuel,70,Use in a non-road engine or vehicle,30414,D5,2025-5
+2025,5,Advanced Biofuel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),3616032,D5,2025-5
+2025,6,Renewable Fuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),11253004962,D6,2025-6
+2025,6,Renewable Fuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),2895900625,D6,2025-6
+2025,6,Renewable Fuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),43610959,D6,2025-6
+2025,6,Renewable Fuel,40,Upstream Delegation for Blending as per 40 CFR 80.1440,163655,D6,2025-6
+2025,6,Renewable Fuel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),449092369,D6,2025-6
+2025,6,Renewable Fuel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),3400,D6,2025-6
+2025,6,Renewable Fuel,70,Use in a non-road engine or vehicle,17139,D6,2025-6
+2025,6,Renewable Fuel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),327774,D6,2025-6
+2025,7,Cellulosic Diesel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),224874,D7,2025-7
+2026,3,Cellulosic Biofuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),54002384,D3,2026-3
+2026,3,Cellulosic Biofuel,110,Used as Transportation Fuel,824337478,D3,2026-3
+2026,3,Cellulosic Biofuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),5456839,D3,2026-3
+2026,3,Cellulosic Biofuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),765553,D3,2026-3
+2026,3,Cellulosic Biofuel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),9428795,D3,2026-3
+2026,4,Biomass-Based Diesel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),3638959755,D4,2026-4
+2026,4,Biomass-Based Diesel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),2179307689,D4,2026-4
+2026,4,Biomass-Based Diesel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),8496955,D4,2026-4
+2026,4,Biomass-Based Diesel,40,Upstream Delegation for Blending as per 40 CFR 80.1440,76406,D4,2026-4
+2026,4,Biomass-Based Diesel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),611510312,D4,2026-4
+2026,4,Biomass-Based Diesel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),8926163,D4,2026-4
+2026,4,Biomass-Based Diesel,70,Use in a non-road engine or vehicle,451741,D4,2026-4
+2026,4,Biomass-Based Diesel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),2452873,D4,2026-4
+2026,5,Advanced Biofuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),164256841,D5,2026-5
+2026,5,Advanced Biofuel,110,Used as Transportation Fuel,388241,D5,2026-5
+2026,5,Advanced Biofuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),13897571,D5,2026-5
+2026,5,Advanced Biofuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),2585705,D5,2026-5
+2026,5,Advanced Biofuel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),27969411,D5,2026-5
+2026,5,Advanced Biofuel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),3860406,D5,2026-5
+2026,6,Renewable Fuel,10,Receipt of Renewable Fuel by Obligated Party as per 40 CFR 80.1429(b)(1),8749648611,D6,2026-6
+2026,6,Renewable Fuel,20,Blending to Produce a Transportation Fuel as per 40 CFR 80.1429(b)(2),2295209476,D6,2026-6
+2026,6,Renewable Fuel,30,Designation of Renewable Fuel and used without further blending as Transportation Fuel as per 40 CFR 80.1429(b)(4),31580104,D6,2026-6
+2026,6,Renewable Fuel,40,Upstream Delegation for Blending as per 40 CFR 80.1440,82482,D6,2026-6
+2026,6,Renewable Fuel,50,Export of Renewable Fuel as per 40 CFR 80.1429(b)(3),503884138,D6,2026-6
+2026,6,Renewable Fuel,60,Use as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(2),7597,D6,2026-6
+2026,6,Renewable Fuel,70,Use in a non-road engine or vehicle,9770,D6,2026-6
+2026,7,Cellulosic Diesel,80,Designation of Renewable Fuel and used without further blending as Heating Oil or Jet Fuel as per 40 CFR 80.1429(b)(4),9226,D7,2026-7
